@@ -1,0 +1,1001 @@
+Fecha,CodCliente,NombreCliente,TipoCliente,CodVendedor,NombreVendedor,CodProducto,NombreProducto,MarcaProducto,Categoria,CodSucursal,NombreSucursal,Region,Departamento,Unidades,PrecioUnitario
+13/10/2020,C0043,Lucía Claudio Valadez,Minorista,V0009,Reynaldo Mejía Guevara,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,6,966.32
+18/12/2024,C0033,Ilse Minerva Villaseñor Díaz,Mayorista,V0005,Emiliano Olivia Villarreal Dueñas,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,393,24.1
+30/08/2021,C0044,Ruby Estela Orozco,Minorista,V0010,Lic. Benito Collazo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,427,275.81
+26/04/2024,C0044,Mtro. Socorro Páez,Minorista,V0008,Mtro. Hugo Ruelas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,247,245.75
+07/05/2023,C0069,Lic. Augusto Campos,Minorista,V0008,Sr(a). Mario Henríquez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,428,788.79
+19/09/2020,C0087,Nadia Fuentes,Minorista,V0009,Arcelia Vega,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,107,872.44
+24/02/2024,C0046,Alejandra de Anda,Mayorista,V0003,Serafín Carvajal,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,174,1475.67
+05/05/2018,C0022,Alberto Carlos Peña,Minorista,V0003,Ing. Angélica Nieto,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,443,1176.78
+09/05/2018,C0041,Pascual Luz Madrigal Granado,Mayorista,V0005,Aurelio Prado Benavídez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,255,1317.42
+14/02/2019, C0039 ,Natividad Heredia,Mayorista,V0009,Evelio Rufino Bañuelos Espinal,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,58,570.71
+19/09/2022,C0012,Alfonso Urrutia Tafoya,Minorista,V0009,Mtro. Francisco Javier Gallardo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,464,757.58
+16/09/2021,C0062,Mercedes Zoé Ceja,Minorista,V0006,Ing. Adalberto Iglesias,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,421,1473.68
+08/09/2020,C0017,Wendolin Mena Montoya,Mayorista,V0001,Renato de León,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,366,1299.24
+22/01/2022,C0040,Elvira Ana María Lozano Portillo,Mayorista,V0010,Modesto Durán,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,240,1335.44
+16/10/2019,C0099,Isabela Laureano,Minorista,V0001,Sr(a). Raúl Hernandes,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,328,1339.82
+09/05/2023,C0025,Mario Amador,Minorista,V0005,Tomás Benjamín Maldonado Montez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,396,670.06
+27/12/2018,C0020,Jorge Luis Montez Terán,Mayorista,V0005,Irene Soria,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,491,940.07
+14/01/2023,C0027,Luis Miguel Antonia Negrón,Minorista,V0009,Alejandro Perla Archuleta,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,73,1415.77
+11/04/2021,C0074,Emiliano Tamayo,Mayorista,V0003,Sergio René Mares,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,314,1339.98
+05/10/2018,C0007,Gabino Perales Casas,Mayorista,V0001,Gregorio Aurora Salinas Osorio,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,55,584.65
+07/11/2023,C0051,Germán Alberto Iglesias,Mayorista,V0010,Cristina Elena Valdez Santiago,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,316,543.1
+16/08/2018,C0026,Sr(a). Celia Bahena,Mayorista,V0008,Alejandro Jacinto Melgar,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,48,1222.08
+25/11/2021,C0060,Leticia Hermelinda Gaona,Mayorista,V0008,Beatriz Villalobos Meraz,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,241,359.07
+02/02/2020,C0079,Martha Cervántez,Minorista,V0006,Adán Medrano Maldonado,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,359,1377.14
+25/04/2023,C0042,Modesto Ofelia Barraza,Minorista,V0008,Cornelio Méndez González,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,244,182.64
+12/05/2024,C0022,Leonel Figueroa,Minorista,V0006,Ing. Luisa Haro,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,261,167.85
+11/11/2020,C0014,Dr. Carolina Arguello,Minorista,V0009,Guillermo Reséndez Abreu,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,406,463.65
+22/08/2018,C0076,Federico Ivonne Narváez,Minorista,V0004,Santiago Fabiola Naranjo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,281,251.15
+24/07/2018,C0009,Cristian Regalado Negrete,Minorista,V0004,Araceli Silvia Ávila de la Rosa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,402,1470.6
+10/11/2023,C0044,Estela Medina de Jesús,Mayorista,V0003,Lorenzo Rael Altamirano,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,379,1397.33
+29/08/2023,C0063,Dr. Noemí Nazario,Mayorista,V0010,Alfredo Sergio Pineda,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,167,839.31
+18/10/2024,C0023,Amanda Esquivel,Minorista,V0007,Eugenio Correa,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,351,1223.89
+09/03/2020,C0049,Miriam Pascual Ortega Farías,Minorista,V0008,Ing. Celia Bañuelos,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,47,338.15
+07/04/2024,C0075,Raquel Felix Colunga Serrano,Mayorista,V0003,Ángela Anguiano,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,232,803.91
+25/05/2023,C0074,Sr(a). Omar Abreu,Minorista,V0004,Dr. Mitzy Arguello,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,154,861.86
+06/09/2022,C0039,Wilfrido Casillas,Minorista,V0006,Iván Cervantes,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,314,1479.84
+10/06/2020,C0017,Adán Wilfrido Laureano Duarte,Minorista,V0001,Juana Vera,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,1,1059.48
+26/04/2021,C0046,José Manuél Trinidad Mares Abreu,Mayorista,V0005,Dr. Carlota Orta,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,222,1057.8
+23/12/2024,C0041,Dr. Graciela Vera,Minorista,V0007,Gregorio Sofía Anaya Báez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,280,328.66
+18/11/2021,C0018,Gustavo Lucas Monroy,Mayorista,V0009,Ing. Roberto Samaniego,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,431,634.59
+30/06/2019,C0086,Gregorio María Candelaria,Mayorista,V0003,Elisa Valencia Ramón,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,332,38.33
+05/04/2024,C0063,Andrea Camilo Jurado Preciado,Minorista,V0003,Cornelio Chavarría Leiva,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,329,1211.82
+24/07/2019,C0090,Lic. Serafín de Anda,Minorista,V0010,Benjamín Contreras Villalobos,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,261,644.83
+26/10/2020,C0050,Barbara Sara Alemán,Minorista,V0004,Hilda Concepción Curiel Aguirre,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,310,26.03
+05/02/2018,C0094,Eva Pelayo,Mayorista,V0009,René Corrales Almonte,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,475,826.06
+12/12/2019,C0005,Ana Ofelia Serna,Minorista,V0006,Ing. Ana María Mejía,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,493,1040.39
+09/05/2021,C0094,Esparta Ana María Mercado Alonzo,Minorista,V0008,Sofía Inés Ochoa Bañuelos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,268,1336.52
+11/08/2024,C0061,Maximiliano Ozuna Bañuelos,Mayorista,V0009,Aurelio Nicolás Centeno Sauceda,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,314,93.37
+13/07/2021,C0100,Iván Gonzalo Barreto Ordóñez,Mayorista,V0008,Anel Morales,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,294,1104.71
+29/07/2024,C0038,Pedro Elvia Peralta Aparicio,Minorista,V0003,Pablo Eugenia Uribe,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,373,1180.76
+23/01/2019,C0081,Asunción Aldo Corrales Cadena,Minorista,V0010,Teodoro Coronado,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,337,1485.69
+28/12/2020,C0080,Gabino Montaño Benavídez,Mayorista,V0005,Sr(a). Delia Salazar,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,65,765.81
+Z8/09/2021,C0036,Sr(a). Hermelinda Madrid,Minorista,V0003,Rodolfo Nicolás Haro Estévez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,141,1288.92
+28/07/2024,C0078,Nancy Acevedo,Mayorista,V0010,Modesto Agustín Mejía,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,338,678.28
+21/03/2021,C0034,Conchita Melgar Montaño,Mayorista,V0008,Lic. Miriam Ordóñez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,176,1476.35
+05/02/2019,C0077,Dr. Gerardo Caldera,Mayorista,V0008,Teodoro Acosta,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,122,996.09
+02/08/2023,C0022,Alfredo Pichardo Molina,Mayorista,V0010,Estela Irma Terrazas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,28,968.76
+17/03/2020,C0015,Pedro Verdugo Zambrano,Mayorista,V0003,Conchita Karina Cabán,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,244,462.53
+25/01/2021,C0097,Ing. Liliana Sevilla,Mayorista,V0007,Arcelia Velásquez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,243,405.0
+05/06/2021,C0056,Alvaro Eva Sevilla Colunga,Mayorista,V0005,Mtro. Concepción Nieves,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,348,483.8
+12/06/2023,C0006,Alicia Fuentes Garza,Mayorista,V0009,Alejandro Díaz Iglesias,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,490,1268.7
+30/04/2022,C0084,Wendolin Ayala Dueñas,Minorista,V0006,Mauro Collado Olivas,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,411,160.94
+24/02/2020,C0051,Frida Núñez Pantoja,Minorista,V0004,Cornelio Lucía Rendón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,267,516.05
+16/07/2023,C0024,Asunción Arroyo,Minorista,V0009,Julio César Ortiz de la Rosa,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,426,115.91
+14/03/2024,C0068,Luis Manuel Rael Alvarez,Mayorista,V0008,Lic. Cornelio Villalobos,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,372,435.7
+03/08/2024,C0004,Patricio Almonte,Mayorista,V0001,Jonás Rivas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,487,905.09
+04/07/2021,C0016,Ing. Sessa Durán,Mayorista,V0010,Antonia Cristian Almonte Benítez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,337,1149.33
+28/09/2020,C0024,Violeta Martha Ayala,Mayorista,V0003,Gloria Elena Guerrero Méndez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,240,995.81
+08/10/2021,C0059,Eloisa Montez Valdés,Minorista,V0007,Judith Antonia Garibay Hinojosa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,132,255.52
+21/03/2022,C0100,Teresa Ramiro Acosta,Mayorista,V0007,Lic. Mercedes Parra,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,31,398.48
+01/06/2020,C0023,Mtro. Amador Niño,Minorista,V0002,Leonel Georgina Ornelas Naranjo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,313,598.06
+17/09/2021,C0014,Víctor López,Mayorista,V0009,Emilia Asunción Roldán Rojo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,315,970.36
+19/09/2021,C0092,Georgina Hidalgo Gracia,Minorista,V0002,Ignacio Indira Mayorga Saucedo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,37,863.45
+07/01/2019,C0058,Marco Antonio Eric Trejo,Mayorista,V0008,Daniel Quezada Bétancourt,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,478,71.19
+14/12/2024,C0020,Mtro. Patricio Viera,Minorista,V0007,Estela Gil Gaitán,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,264,1065.79
+31/01/2018,C0062,Hermelinda Mesa Bustos,Minorista,V0007,Lic. Yuridia Briseño,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,277,350.38
+03/07/2021,C0089,Antonio Rael,Minorista,V0002,Sr(a). Pablo Montaño,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,171,1027.53
+16/02/2019,C0081,David Arellano Ulibarri,Mayorista,V0006,Óscar Archuleta Lugo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,42,1264.15
+26/06/2023,C0038,Delia Alonso,Mayorista,V0003,Claudia Montalvo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,496,585.48
+15/10/2021,C0090,Juan Carlos Peres Barraza,Minorista,V0002,Emilia Cazares,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,250,141.02
+08/08/2024,C0095,Eloy Bianca Anaya,Mayorista,V0003,Sr(a). Hernán Leiva,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,13,1083.81
+19/05/2023,C0063,Sr(a). Augusto Laureano,Minorista,V0002,Anel Natalia Chavarría Loya,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,256,807.9
+30/08/Z019,C0058,Enrique Cornejo Tirado,Mayorista,V0001,Lic. Fidel Bonilla,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,173,1184.85
+04/08/2023,C0028,Mariana Raquel Acevedo,Minorista,V0009,Rocío Florencia Valle Téllez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,474,121.97
+05/05/2022,C0063,Fernando Roberto Calderón,Mayorista,V0008,Luis Valadez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,125,1056.43
+02/03/2024,C0023,Lic. Jaqueline Vigil,Mayorista,V0005,Abraham Negrón,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,313,268.47
+12/02/2019,C0014,Mtro. Mateo de Jesús,Mayorista,V0008,Sr(a). Isabel Pabón,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,33,1209.61
+10/01/2018,C0095,Mtro. José Eduardo Castillo,Minorista,V0006,Emiliano Barrios,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,165,1257.09
+24/11/2018,C0098,Pedro Linares,Mayorista,V0010,Sr(a). Teresa de la O,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,33,194.31
+19/08/2019,C0054,Sr(a). Gerardo Alcántar,Mayorista,V0006,Jonás Vela,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,225,376.81
+27/08/2022,C0018,Sr(a). Josefina Cano,Mayorista,V0010,Reina María Leiva Terrazas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,9,1321.25
+02/01/2024,C0001,Dr. Bernabé Ibarra,Mayorista,V0002,Ing. Elsa Gollum,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,214,1044.85
+09/01/2021,C0061,Ilse Irene Rolón,Mayorista,V0004,Ana Eugenia Montemayor,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,268,683.87
+28/09/2018,C0023,Celia Burgos,Mayorista,V0010,Eugenia Pantoja,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,314,1426.19
+05/11/2021,C0039,Anabel Fajardo,Minorista,V0007,Dr. Mateo Henríquez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,99,189.5
+14/04/2020,C0013,Ana Robles,Minorista,V0009,Cristian Montes Niño,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,238,1158.94
+10/02/2019,C0036,Israel Lebrón,Mayorista,V0004,Itzel Becerra,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,351,1268.02
+01/03/2021,C0064,Ángel Quiñones Contreras,Mayorista,V0003,Marisela Miramontes Cortez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,28,972.62
+26/09/2021,C0056,Mateo José Emilio Saucedo,Minorista,V0006,Eugenio Bernabé Lebrón Montes,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,-23,170.07
+28/06/2018,C0023,Salma Zavala,Mayorista,V0001,Mtro. Beatriz Jimínez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,37,1344.19
+20/05/2024,C0076,Ing. Fabiola de Anda,Minorista,V0007,Lourdes Sergio Bañuelos Matos,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,118,1171.78
+05/06/2020,C0013,Ruby Cotto,Mayorista,V0007,Amalia Emilio Luevano Bétancourt,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,457,342.68
+05/02/2022,C0063,Silvia Piña Arevalo,Mayorista,V0007,Pascual Caldera Vélez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,476,920.01
+07/10/2024,C0048,Armando María Elena Echeverría,Mayorista,V0008,Dr. Abril Villagómez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,324,547.51
+03/02/2021,C0043,Nancy Ramón Treviño,Mayorista,V0001,Genaro Ledesma,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,144,217.7
+20/08/2024,C0059,Micaela Adalberto Ceja,Minorista,V0003,Augusto Jorge Quezada Sandoval,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,454,453.31
+21/08/2022,C0082,Sr(a). Gloria Alba,Mayorista,V0010,Mtro. Ana María Segura,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,45,626.37
+25/06/2020,C0028,Natividad Rosales Garibay,Minorista,V0008,Camilo Amador,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,374,650.74
+20/11/2022,C0032,Ana Luisa Tórrez,Minorista,V0007,Fidel Salgado,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,457,1392.31
+25/01/2021,C0074,Dalia Ángel Ávila Crespo,Mayorista,V0007,Eduardo Cristina Segura,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,241,1104.21
+04/07/2024,C0055,Sessa Barrientos González,Minorista,V0008,Ana Luisa Andrea Rascón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,232,750.5
+14/12/2019,C0097,Israel Centeno Ochoa,Mayorista,V0007,Clara Salvador Carrión Alarcón,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,184,454.25
+29/03/2022,C0012,Esther Rojas,Mayorista,V0008,Amanda Batista,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,83,1059.41
+10/12/2020,C0096,Ing. Lucía Bonilla,Mayorista,V0008,Lic. Federico Jaime,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,448,1059.16
+06/01/2024,C0048,Abelardo Almonte Vaca,Minorista,V0001,Mtro. Iván Rincón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,198,1341.75
+20/09/2019,C0005,Dr. Teodoro Luevano,Minorista,V0007,Flavio Gabriela Sarabia Candelaria,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,404,1031.73
+13/09/2023,C0043,Perla Yuridia Acuña Perea,Mayorista,V0009,Francisco Candelaria,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,455,91.57
+11/10/2021,C0060,Ing. Mario Vergara,Mayorista,V0006,Rosario Bernal Jaimes,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,332,-844.8
+01/11/2020,C0100,Barbara Antonio Varela Soria,Mayorista,V0003,Ing. Magdalena Mondragón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,277,183.63
+12/03/2021,C0097,Rebeca Carmen Pacheco,Mayorista,V0004,Pedro Pilar Cano,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,460,412.03
+12/05/2024,C0036,Josefina Almonte,Mayorista,V0002,Israel Teodoro Robledo Rosado,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,232,737.05
+08/10/2023,C0016,Jaqueline Raúl Vaca Alcántar,Minorista,V0009,Karina Miguel Urías,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,232,937.11
+04/05/2020,C0089,Frida Casanova Escobar,Mayorista,V0004,Nadia Rodríquez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,42,595.16
+30/09/2024,C0010,Sara Guevara,Mayorista,V0003,René Navarro Longoria,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,357,234.71
+14/07/2024,C0027,Virginia Carolina Ocasio Molina,Mayorista,V0005,María Elena Felix Garica Serna,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,243,529.85
+22/06/2024,C0083,Dr. Daniel Benavides,Mayorista,V0005,Mtro. Esther Corona,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,12,1309.61
+03/04/2023,C0067,Ignacio Pablo Monroy Mendoza,Minorista,V0007,Mtro. Jacinto Grijalva,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,336,974.39
+24/02/2022,C0076,Amelia Zapata Ybarra,Minorista,V0008,Hermelinda Silvano Melgar,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,460,1187.18
+04/04/2021,C0034,Renato Torres,Mayorista,V0008,Jorge Salinas Rojas,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,395,1270.59
+11/02/2021,C0037,Sr(a). Lorenzo Serrano,Minorista,V0003,María José Griego Rivero,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,365,809.95
+19/03/2023,C0023,Sr(a). Salvador Valdez,Mayorista,V0003,Victoria Segovia,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,22,1490.75
+22/08/2024,C0057,Víctor Castillo,Minorista,V0006,Hernán Olvera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,288,1065.09
+25/04/2020,C0045,Francisco Javier Mateo Apodaca,Mayorista,V0006,Julio Hidalgo Montero,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,274,462.82
+03/07/2020,C0052,Sr(a). Ernesto Medina,Minorista,V0003,Catalina Luz Irizarry Varela,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,80,21.38
+15/02/2019,C0065,Armando Nancy Rubio Lemus,Minorista,V0005,Dr. Luis Manuel Balderas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,497,1416.85
+14/01/2024,C0074,Elisa Ángel Tijerina Tafoya,Mayorista,V0010,Dr. Cecilia Yáñez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,174,1038.38
+20/02/2024,C0006,Octavio Arriaga Mena,Mayorista,V0009,Rafaél Arreola,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,13,611.42
+04/07/2019,C0058,Reynaldo Magaña Balderas,Minorista,V0002,Mayte Saldivar Carreón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,312,967.35
+15/10/2019,C0029,Manuel Verdugo Aragón,Minorista,V0004,Mercedes Pantoja,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,276,1276.44
+05/10/2020,C0012,María Teresa Roldán Saldivar,Minorista,V0004,Guillermo Carmen Alemán García,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,309,913.54
+26/06/2018,C0086,Dr. Sergio Reynoso,Minorista,V0007,Mtro. Alfredo Sotelo,AC00002,CERVEZA HOFBRAU MUNCHEN,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,190,588.38
+18/01/2020,C0045,Ing. Adalberto Quintanilla,Minorista,V0008,Lic. Alejandro Sarabia,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,111,1095.86
+12/02/2023,C0054,Concepción Pascual Vanegas,Minorista,V0005,Mtro. Eloy Martínez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,374,1346.2
+01/03/2023,C0076,Flavio Cecilia Cardona Montes,Mayorista,V0003,Sonia León,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,244,1482.75
+17/01/2024,C0043,Rebeca Emiliano Reséndez Iglesias,Mayorista,V0010,Samuel Ojeda Maestas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,4,623.05
+16/05/2023,C0054,Rebeca Benito Badillo Zaragoza,Mayorista,V0009,Amador Asunción Lemus,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,103,291.22
+12/11/2023,C0071,Abelardo Diego Pizarro,Minorista,V0001,Graciela Karina de Anda,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,253,845.53
+27/12/2020,C0004,Jesús Horacio Moya Camacho,Mayorista,V0003,César Camila Alfaro,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,490,966.22
+06/05/2024,C0016,Dr. Manuel Aguirre,Minorista,V0007,Estela Cabán,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,465,1036.45
+10/07/2019,C0016,Julio Amador Altamirano,Minorista,V0008,Modesto Esther Tafoya,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,298,728.52
+19/08/2019,C0034,Elsa Carolina Tamez de León,Minorista,V0002,Abelardo Montes Ortega,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,433,400.41
+28/09/2020,C0019,María Luisa María Vaca Echeverría,Minorista,V0008,Cristobal Bétancourt Aragón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,183,257.51
+19/03/2023,C0054,Mtro. Cynthia Chacón,Minorista,V0001,Cristian de la Rosa Ayala,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,272,963.84
+10/08/2018,C0025,Isaac Mesa Salcedo,Mayorista,V0002,Berta David Galván Rosas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,279,494.07
+20/08/2020,C0088,Karla Viera,Minorista,V0005,Ing. Antonio Valles,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,50,808.61
+20/02/2021,C0019,María Elena Elvia Téllez Irizarry,Mayorista,V0003,Sr(a). Serafín Reyna,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,191,1171.53
+23/08/2021,C0021,Ing. Flavio Colunga,Mayorista,V0004,Ramiro Véliz Arroyo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,426,294.8
+10/06/2023,C0079,Alfredo Longoria,Mayorista,V0007,Julio Altamirano Quesada,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,60,1230.98
+13/08/2022,C0062,Abril Olivo Ruiz,Minorista,V0005,Felix Zacarías Reynoso Ortega,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,72,1228.3
+04/06/2024,C0077,Ing. Luis Miguel Preciado,Minorista,V0003,Gerardo Salma Beltrán,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,15,1120.52
+08/05/2019,C0017,Ángel Holguín,Mayorista,V0004,Javier Alvaro Ortiz,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,108,208.37
+19/11/2020,C0089,Federico Miguel Corona,Mayorista,V0002,Aldo Centeno,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,388,655.4
+04/04/2024,C0005,Sr(a). Berta Lemus,Mayorista,V0008,Ing. Estefanía Espinosa,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,23,113.38
+08/09/2019,C0097,Yeni Leonel Soria Ulloa,Mayorista,V0002,Elsa Nicolás Guzmán,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,301,1353.24
+27/08/2018,C0045,Andrea Felix Pichardo Villagómez,Mayorista,V0002,Lic. Marisol Armendáriz,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,486,875.93
+01/02/2022,C0065,Violeta Vicente Ceballos Aguilar,Mayorista,V0009,Judith Acuña,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,51,1232.09
+01/12/2022,C0068,José Manuél Alcaraz,Mayorista,V0004,Ing. Rubén Figueroa,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,462,-1134.72
+06/05/2024,C0013,Abril Nancy Aparicio,Mayorista,V0009,Ing. María Elena Rodarte,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,188,1051.73
+13/02/2023,C0087,Dr. Frida Pedroza,Mayorista,V0003,Bernabé Cavazos Ocampo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,218,333.2
+19/10/2021,C0015,Alicia Santacruz Mendoza,Minorista,V0002,Alvaro Cristian Rangel Espinal,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,267,216.83
+11/05/2018,C0091,Esparta Villa,Minorista,V0009,Amelia Zeferino Rosales Caraballo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,43,502.25
+10/06/2018,C0037,Ing. Federico Carranza,Minorista,V0010,Jesús Arevalo Guajardo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,352,1464.63
+13/02/2023,C0071,Roberto Nava,Minorista,V0005,Débora Garrido Galindo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,439,118.37
+17/11/2023,C0061,Ariadna Gallardo Rolón,Minorista,V0003,Juan Carlos Verdugo Velasco,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,345,171.18
+05/09/2021,C0085,Renato Caridad Matos Batista,Mayorista,V0002,Mariana Sara Irizarry,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,206,1047.13
+17/07/2020,C0095,Cornelio Benítez Nieves,Mayorista,V0002,Ofelia Munguía Jaramillo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,174,312.39
+01/12/2020,C0052,Asunción Tafoya,Mayorista,V0004,Luz Sevilla,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,143,1150.75
+10/01/2024,C0076,Andrea Zambrano,Minorista,V0007,Silvano Mojica Ybarra,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,342,910.7
+27/01/2022,C0063,Ofelia Zúñiga Viera,Minorista,V0003,Silvano Escobedo Alcala,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,63,387.27
+15/07/2018,C0081,Flavio Blanca Tejeda,Mayorista,V0001,Ing. Hugo Carrión,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,426,116.32
+23/12/2024,C0023,Gilberto Tijerina Saldaña,Minorista,V0010,Timoteo Valencia,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,79,464.59
+29/08/2018,C0098,Rolando Nájera Escalante,Mayorista,V0009,Leticia Dueñas Corona,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,104,450.94
+20/10/2023,C0065,Cristina Baeza,Minorista,V0009,Jonás Sanabria,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,488,1149.49
+30/03/2021,C0016,Sergio Noriega,Minorista,V0008,Nadia Marisela Ponce,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,-227,697.59
+24/09/2024,C0085,Sofía Angélica Lozano,Minorista,V0003,Minerva Rocío Córdova,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,69,479.0
+27/01/2021,C0098,Asunción Rodríguez,Mayorista,V0010,Dr. Sara Granado,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,338,837.37
+20/06/2019,C0061,Jerónimo Lugo Franco,Minorista,V0009,Ing. Olivia Robledo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,201,406.14
+27/11/2018,C0049,Leticia Armando Narváez,Minorista,V0005,Rosario Lourdes Mireles,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,15,891.84
+19/10/2021,C0047,Cecilia Malave,Minorista,V0010,Hermelinda Sosa Marrero,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,195,159.56
+25/04/2018,C0046,Dulce Micaela Vera,Minorista,V0006,Sr(a). Caridad Valdez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,127,363.41
+25/05/2024,C0011,Lic. Luz Carreón,Mayorista,V0005,Reynaldo Yeni Soliz Camarillo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,87,44.27
+03/08/2019,C0059,Zoé Elisa Regalado,Minorista,V0010,Horacio Ulibarri Granado,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,137,45.3
+05/06/2018,C0003,Silvia Santacruz,Minorista,V0007,José María Barreto Lemus,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,166,865.22
+01/02/2022,C0013,Ing. Cynthia Quiroz,Mayorista,V0006,Karla Nadia Barrios,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,86,928.02
+30/05/2019,C0056,Hugo Alonso,Mayorista,V0008,Itzel Rascón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,431,1277.75
+14/08/2020,C0034,Genaro Zapata,Mayorista,V0005,Ana Luisa Irizarry,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,412,350.44
+27/08/2021,C0012,Cristal Sauceda,Mayorista,V0010,Teresa Adán Miranda,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,35,856.15
+18/09/2018,C0055,Emiliano Cotto Domínguez,Mayorista,V0006,Jorge Luis José Luis Vargas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,259,1209.13
+25/05/2018,C0070,Francisca Valdez,Minorista,V0004,Esparta Lozano,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,129,943.07
+24/08/2019,C0098,Anel Navarrete Cervantes,Mayorista,V0001,Adán Bonilla Caldera,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,296,756.32
+02/02/2024,C0096,Patricia Martínez,Minorista,V0005,Citlali Ojeda Pabón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,479,855.68
+18/04/2018,C0067,Emiliano Ángela Véliz Ávila,Mayorista,V0006,Juan Estela Sandoval,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,124,238.45
+07/04/2023,C0039,Berta Gallardo,Minorista,V0007,Mercedes Irizarry,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,325,317.28
+17/08/2019,C0037,Isaac Isabela Maya,Mayorista,V0005,Ana Pelayo Tovar,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,208,369.15
+22/04/2018,C0004,Araceli Óliver Cadena,Mayorista,V0005,Alvaro Jaimes Sánchez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,287,1487.07
+15/09/2020,C0005,Timoteo Pamela de Anda,Mayorista,V0003,Sr(a). Nayeli Zarate,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,15,398.72
+16/01/2023,C0085,Sergio Concepción Orozco,Mayorista,V0001,Esther Gálvez Burgos,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,401,44.56
+10/11/2018,C0011,Mtro. Jaqueline Márquez,Minorista,V0010,Mtro. Ángela Contreras,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,462,1433.31
+07/11/2020,C0086,Jacinto Viera Cepeda,Mayorista,V0007,Ing. Minerva Cervantes,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,121,181.22
+02/01/2018,C0016,María Cristina Liliana Aguayo,Minorista,V0008,Indira Noemí Guardado Quesada,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,308,196.58
+04/10/2018,C0043,Mtro. Martín Lovato,Minorista,V0004,Leonardo Rodolfo Rosario,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,74,173.62
+05/03/2018,C0036,Dr. Salvador Patiño,Minorista,V0007,José Manuél Caraballo Cotto,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,252,807.2
+30/07/2021,C0015,Samuel Vanegas,Minorista,V0009,Ing. Alta  Gracia Romero,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,350,380.82
+09/06/2020,C0019,Esther Jurado Espinoza,Minorista,V0008,Amalia Gollum Anguiano,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,421,472.63
+18/05/2019,C0078,Cynthia Tovar,Mayorista,V0001,Sandra Rendón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,130,835.8
+25/09/2020,C0090,Ing. Ángel Vázquez,Minorista,V0002,Elisa Claudia Sáenz Rocha,AC00005,Servilletas Familia Max,ZORBA,Ninguna,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,440,671.97
+13/05/2018,C0033,Mtro. Antonio Barreto,Minorista,V0002,Wilfrido Enrique Jurado,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,108,1291.23
+17/03/2020,C0057,Luz Murillo,Minorista,V0007,Nadia Barreto,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,444,133.94
+08/06/2020,C0063,Mayte Carlos Collado,Minorista,V0007,Minerva Mariana Urías Leal,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,449,1379.04
+30/04/2018,C0021,Pascual Eugenio Carmona Olivas,Minorista,V0009,Pedro José Manuél Osorio de la Garza,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,216,909.14
+16/10/2022,C0095,Wilfrido Miguel Avilés,Minorista,V0008,Lic. Arturo Reséndez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,391,92.37
+20/10/2020,C0081,Sr(a). Cornelio Pabón,Minorista,V0003,Bruno Nájera,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,103,948.02
+29/12/2024,C0011,Ing. Amanda Casares,Mayorista,V0003,Magdalena Alvaro Almaraz Carbajal,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,434,897.11
+14/12/2020,C0041,David Salas Trejo,Minorista,V0008,Oswaldo Valdés,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,134,272.62
+13/09/2022,C0042,Leonardo Osorio Luna,Minorista,V0004,Dulce Araceli Romero Chacón,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,189,285.11
+01/06/2021,C0074,Germán Saiz Zelaya,Mayorista,V0001,Jacobo Ramírez Cepeda,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,465,147.13
+16/05/2019,C0034,Pablo Amador,Mayorista,V0001,Mtro. Aldonza del Río,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,308,401.33
+23/06/2018,C0048,Dr. Jonás Alba,Mayorista,V0010,Ing. Amalia Espino,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,368,795.87
+13/10/2021,C0059,Estela Emilia de la Torre,Minorista,V0002,Lic. Norma Arevalo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,98,1419.89
+13/05/2021,C0035,Anel Ricardo Palomino Montes,Minorista,V0008,Fernando Espinal Casillas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,221,1286.66
+26/04/2018,C0037,Ing. Leonor Verdugo,Mayorista,V0007,Eloy Ángela Gollum Rivas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,406,231.73
+10/07/2020,C0034,Camilo Yeni Sarabia,Mayorista,V0010,Aurelio Olga Corona Mendoza,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,190,880.61
+09/10/2019,C0011,Lic. María José Lara,Mayorista,V0008,Raúl Marisol Villareal,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,499,1044.14
+06/08/2023,C0092,Bruno Luis Castellanos,Minorista,V0007,Gabriel Palomino,AC00006,VINO ESPUMOSO ROTHBERG,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,38,156.49
+22/10/2018,C0031,Sr(a). Sessa Rivera,Minorista,V0006,Horacio Ybarra Guardado,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,3,391.68
+19/02/2023,C0039,Verónica Ángela Mireles,Minorista,V0006,Ing. Gabriel Armendáriz,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,298,281.37
+12/07/2020,C0064,Lic. Noelia Llamas,Minorista,V0008,Aldonza Caraballo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,163,1069.73
+01/11/2023,C0034,Lic. Reynaldo Ramón,Mayorista,V0006,Eloy Zacarías Rojas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,256,1309.44
+03/08/2018,C0096,Enrique Alfredo Ceballos,Minorista,V0007,Arturo Samaniego Rosario,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,314,1246.94
+31/05/2022,C0067,Daniel Angélica Munguía Alva,Minorista,V0007,Germán Ibarra Ávila,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,378,1491.93
+19/03/2019,C0020,Óliver Roldán,Minorista,V0001,Bernardo René Ulloa,AC00002,CERVEZA HOFBRAU MUNCHEN,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,28,356.34
+18/10/2022,C0021,Amalia Manuel Portillo Galván,Minorista,V0007,Irma Villaseñor,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,21,670.66
+28/12/2020,C0072,Ana María Jorge Toro Méndez,Minorista,V0008,Luis Manuel Adame,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,434,1083.85
+10/01/2022,C0045,Ing. Evelio Valdés,Mayorista,V0004,Israel Abrego Rodríquez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,428,264.92
+25/04/2021,C0035,Sr(a). María José Ledesma,Mayorista,V0010,Ing. Marcos Nevárez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,214,1381.81
+15/10/2024,C0064,Eloy Arias Orosco,Mayorista,V0006,Cornelio Franco,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,349,1472.28
+16/09/2021,C0048,Sr(a). Miguel Villanueva,Mayorista,V0006,Hermelinda Francisco Javier Montaño,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,42,698.45
+12/03/2022,C0062,Lic. Marisela Tejada,Minorista,V0005,Dr. Noelia Gamboa,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,169,1455.11
+23/09/2024,C0058,Felipe Guzmán,Minorista,V0010,Lic. Verónica Espinoza,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,442,87.29
+17/12/2023,C0042,Ramiro Cardona Menchaca,Mayorista,V0002,Esteban Juana Guzmán Casárez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,48,607.3
+11/04/2020,C0099,Paulina Arturo Arroyo Fuentes,Minorista,V0002,Carolina Adame,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,84,591.93
+20/12/2019,C0083,Sr(a). Felipe Roldán,Mayorista,V0002,Clemente Alfredo Mojica Linares,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,411,657.05
+31/05/2019,C0040,Cristian Irma Perales,Mayorista,V0006,Clara Loera,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,427,560.67
+14/01/2020,C0058,Elvira Rodríquez,Minorista,V0008,Alma Judith Ybarra Raya,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,47,1138.39
+02/08/2019,C0079,José María Villanueva Cadena,Mayorista,V0007,Jos Sisneros,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,48,75.05
+22/05/2021,C0060,Ing. Raúl Palacios,Mayorista,V0003,María del Carmen Meléndez Zambrano,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,149,710.31
+07/09/2021,C0062,Lucas Jiménez,Minorista,V0003,Antonio Castro,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,431,384.25
+29/08/2020,C0073,Mariano López,Mayorista,V0009,Felix Marisol González,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,263,174.83
+03/07/2021,C0013,Felipe Pizarro Orta,Minorista,V0010,David Montero,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,131,884.57
+05/09/2021,C0003,Virginia Violeta Lucero,Mayorista,V0008,Sr(a). Dalia Bustos,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,432,598.54
+25/07/2018,C0091,Clara Rebeca Villanueva,Minorista,V0006,Cynthia Lucas Barragán Borrego,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,388,1010.34
+20/06/2018,C0034,Sr(a). Fabiola Montalvo,Minorista,V0003,Natividad Mercado,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,41,1124.34
+06/12/2018,C0087,Natividad Gabriel Magaña Grijalva,Mayorista,V0007,Ernesto de la Crúz Llamas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,3,-601.48
+18/07/2018,C0062,Ing. Nicolás Morales,Minorista,V0007,Ilse Preciado Hinojosa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,156,933.47
+10/09/2019,C0047,Jaime Montaño Lira,Minorista,V0005,Dr. Pedro Matos,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,70,35.61
+03/04/2022,C0003,Arturo Saucedo Lucio,Mayorista,V0001,Sr(a). Ricardo Tamez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,333,230.55
+28/09/2023, C0081 ,Ángel Guajardo Ybarra,Mayorista,V0002,Elena Manzanares Nazario,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,76,718.87
+20/11/2024,C0020,Gerardo Citlali Benítez Bonilla,Minorista,V0008,Elsa Lovato Mares,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,441,682.53
+04/07/2023,C0038,Carlota Modesto Campos,Minorista,V0001,Raquel Socorro Cintrón Miranda,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,53,951.16
+08/09/2020,C0054,Cynthia Pulido,Minorista,V0010,Vicente Pizarro Serrato,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,19,738.93
+30/09/2024,C0076,Ing. Abril Cantú,Minorista,V0004,Lic. Soledad Cantú,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,271,43.24
+20/01/2022,C0071,Eugenio Carlos Portillo Godínez,Mayorista,V0005,Minerva Hernán Aguilar,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,456,717.91
+24/04/2018,C0083,Eugenia Noemí Salgado,Minorista,V0008,Julio Serna,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,11,254.58
+29/07/2021,C0061,Juan Carlos Isabel Sotelo López,Minorista,V0008,Jaqueline Patricio Ontiveros,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,301,1364.97
+15/09/2018,C0078,Luisa Villanueva Robledo,Minorista,V0003,Karla Esteban Pineda Véliz,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,492,634.04
+21/08/2022,C0084,Sr(a). Armando Durán,Minorista,V0008,Elias Israel Montaño,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,145,1040.69
+15/04/2024,C0062,Cristobal María Luisa Lucio Cuellar,Mayorista,V0003,Mtro. Sessa Cazares,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,311,745.9
+21/07/2022,C0064,Amelia Angélica Benítez Rosas,Minorista,V0004,David José Luis Osorio Peralta,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,10,547.8
+02/07/2024,C0087,Miguel Ángel Marisol Sáenz,Mayorista,V0003,Lic. Gloria Adame,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,414,109.54
+04/01/2020,C0080,Leonardo Barragán,Mayorista,V0002,Tomás Felipe Valle,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,250,397.87
+03/09/2020,C0046,Alejandro Rebeca Lemus Villalpando,Mayorista,V0009,Óliver Vázquez Coronado,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,437,1039.85
+08/10/2019,C0086,Benjamín Valle Zapata,Mayorista,V0001,Armando Fidel Hurtado Ceja,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,493,1264.77
+08/10/2022,C0014,Mtro. Isabela Vergara,Mayorista,V0009,Carolina Tania Berríos,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,86,950.44
+09/07/2020,C0047,Lic. Abraham Puga,Mayorista,V0005,Guillermo Raquel Collado,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,391,766.26
+15/09/2020,C0013,Carla Ariadna Díaz Ojeda,Mayorista,V0006,Jaime Esparza,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,63,1275.16
+22/05/2019,C0054,Noelia Ivonne Valverde Cabrera,Mayorista,V0004,Mtro. Martha Moya,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,147,764.96
+09/07/2023,C0048,Mtro. José Zelaya,Minorista,V0006,Ana Luisa Clara Crespo Baca,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,78,1133.51
+01/06/2024,C0030,Olga Riojas Solís,Mayorista,V0007,Beatriz Cazares Munguía,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,460,696.25
+30/12/2023,C0088,Irene José Manuél Menchaca Orozco,Minorista,V0001,Gustavo Valencia Carranza,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,395,29.77
+Z2/08/2024,C0009,Nancy Estefanía Candelaria Llamas,Mayorista,V0006,María Gonzalo Maestas Gaitán,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,396,259.02
+24/09/2018,C0085,Gilberto Murillo Zedillo,Mayorista,V0010,Modesto Gonzales,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,215,611.97
+01/10/2023,C0071,Ing. Omar Solorzano,Minorista,V0006,Genaro Minerva Meléndez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,424,430.47
+22/07/2018,C0019,Emilio Perales,Minorista,V0008,Carolina Saavedra Zaragoza,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,455,823.47
+28/01/2024,C0084,Alicia Gómez,Minorista,V0006,Oswaldo Leticia Ortega Fierro,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,398,307.98
+02/06/2018,C0005,Modesto Gregorio Bonilla,Minorista,V0007,Cornelio Reynaldo Blanco Granado,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,267,1488.01
+05/11/2023,C0012,Sr(a). Fidel Laureano,Minorista,V0009,Emilio Pabón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,12,56.42
+07/06/2021,C0076,Dr. Nadia Treviño,Minorista,V0004,Mtro. Nayeli Moreno,AC00003,QUESO CAMEMBERT,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,259,179.01
+18/07/2021,C0034,Mtro. Hermelinda Bustos,Minorista,V0002,Manuel Otero,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,230,457.47
+15/05/2022,C0059,Gregorio Alta  Gracia Negrete Ledesma,Minorista,V0004,Sessa Hermelinda Lucero,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,180,459.31
+13/01/2019,C0092,Diego Jaime Montes Vallejo,Mayorista,V0007,Fernando Valencia Cavazos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,54,501.85
+17/07/2023,C0100,Ing. Jacobo Carrión,Minorista,V0008,Delia Sosa,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,365,647.15
+13/10/2019,C0012,Anabel Eloisa Villalobos Olivárez,Mayorista,V0007,Linda Porras,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,110,677.55
+28/08/2018,C0068,María Cristina Rufino Barragán Alonzo,Minorista,V0010,Julio Víctor Balderas Santiago,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,447,406.59
+01/01/2023,C0055,Beatriz Carrillo,Minorista,V0008,Sr(a). Bianca Sáenz,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,422,256.82
+07/07/2019,C0063,Aurora Arturo Alvarado,Minorista,V0003,Gloria Elena Frías Santana,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,356,330.77
+03/06/2022,C0096,Ana María Sonia Núñez,Mayorista,V0009,José Manuél Otero,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,309,1280.69
+02/01/2021,C0048,Celia Ignacio Bermúdez Osorio,Minorista,V0001,Dr. Lucía Solorzano,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,61,566.63
+21/11/2018,C0039,María José Saucedo Carrasco,Minorista,V0008,Abraham Camilo Nieto,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,73,1178.93
+09/09/2022,C0040,Paulina Chávez Ortiz,Minorista,V0004,Margarita Virginia Farías Alemán,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,2,196.66
+31/03/2018,C0006,Bianca Nájera,Minorista,V0008,Pascual Pedroza,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,290,686.78
+11/08/2021,C0049,Francisco Javier Horacio Matías,Minorista,V0010,Dr. Ana María Méndez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,259,960.14
+23/03/2019,C0086,Estefanía Rincón Barrios,Minorista,V0003,José Emilio de Anda,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,46,1202.72
+31/01/2020,C0053,Patricia Gamez,Minorista,V0004,Leonardo Alejandra Benavides,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,277,83.04
+24/12/2021,C0057,José María Zacarías Gutiérrez,Minorista,V0002,Guillermina Zúñiga,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,293,950.71
+13/06/2019,C0040,Salma Espartaco Corona Hurtado,Mayorista,V0009,Estefanía Corrales,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,490,933.78
+30/12/2024,C0007,Sr(a). María Gonzales,Mayorista,V0008,Julio César Madrigal,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,62,992.51
+04/10/2020,C0003,Mtro. Alfredo Otero,Minorista,V0004,Juan Carlos Bañuelos Robles,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,44,1213.28
+03/06/2020,C0052,Sr(a). Andrés Luna,Mayorista,V0008,Francisco Zúñiga,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,-224,283.05
+09/04/2024,C0041,Bruno Menchaca Urrutia,Minorista,V0005,Mauro Armas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,51,819.54
+07/09/2019,C0024,Blanca Rolón Pedroza,Minorista,V0002,Adriana Mares,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,488,619.81
+20/08/2020,C0079,Sessa Ornelas Badillo,Minorista,V0003,Ing. Abraham Barela,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,153,594.06
+01/12/2019,C0053,Lorena Flavio Zedillo,Minorista,V0005,Emilio Noelia Montemayor,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,27,315.8
+27/08/2020,C0076,Caridad Hernandes Nevárez,Mayorista,V0008,Ing. Estela de la Crúz,AC00005,Servilletas Familia Max,ZORBA,Ninguna,S0004,Sucursal Oeste,Occidente,Huehuetenango,487,185.9
+31/12/2021,C0071,Amalia Josefina Segovia,Minorista,V0002,Sr(a). Zacarías Barela,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,209,955.81
+21/05/2022,C0003,Ángel Benjamín Córdova,Minorista,V0009,Israel David Zedillo Viera,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,127,1148.02
+04/09/2020,C0017,Martín Regalado Mireles,Minorista,V0010,Sofía Alfredo Olivárez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,43,1271.72
+23/03/2019,C0019,Inés López Herrera,Minorista,V0009,Ing. Concepción Solorio,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,276,1429.63
+21/05/2021,C0072,Mónica Cardenas,Minorista,V0001,Jaime Arias Canales,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,493,1246.62
+01/06/2020,C0022,Antonia José Eduardo Alvarado de la O,Mayorista,V0001,Blanca Espino Fuentes,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,307,387.57
+04/06/2021,C0045,Gonzalo Marín Olivárez,Mayorista,V0010,Claudio Menchaca,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,24,254.7
+08/06/2018,C0009,Dr. Diego Vázquez,Minorista,V0002,Sergio Piña Gonzales,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,426,222.38
+22/09/2019,C0036,Mitzy Frías Correa,Minorista,V0004,Jacinto Molina,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,453,1027.92
+12/01/2023,C0034,Liliana Jacinto Apodaca,Minorista,V0005,Victoria de Jesús,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,175,327.78
+02/06/2020,C0043,Zoé Rufino Mireles,Mayorista,V0003,Karina León Batista,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,312,722.65
+05/03/2019,C0087,Benjamín Rosalia Prieto,Mayorista,V0007,Sr(a). Óliver Curiel,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,391,598.29
+09/01/2020,C0084,Dr. Rodolfo Esparza,Mayorista,V0009,Lic. Bernabé Bustamante,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,345,198.27
+13/11/2019,C0049,Luis Manuel Vigil,Minorista,V0007,Sr(a). Estefanía de la Garza,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,64,702.1
+06/11/2021,C0057,Cristina Madrigal Olivárez,Mayorista,V0004,María Eugenia Toro Muro,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,389,432.48
+04/02/2018,C0046,Modesto José Orosco,Mayorista,V0002,Guadalupe Pascual Partida Mendoza,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,414,1080.95
+24/07/2021,C0064,Lic. Yuridia Meza,Minorista,V0001,Elvira Salazar,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,464,1060.51
+05/10/2024,C0001,Abril Quezada,Mayorista,V0007,Indira Soledad Segovia Patiño,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,292,757.98
+02/02/2018,C0025,Mtro. Vicente Adame,Mayorista,V0002,Ariadna Bahena,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,382,111.6
+04/09/2020,C0073,Iván Blanca Jaime Torres,Mayorista,V0009,Iván Castañeda,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,99,-1273.79
+20/03/2023,C0087,Amalia Páez,Minorista,V0009,Lic. Mónica Quintanilla,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,481,649.26
+05/02/2023,C0084,Rufino Arturo Otero Gaitán,Mayorista,V0006,Irene Alonzo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,141,195.75
+11/04/2022,C0064,Dr. Reina Partida,Minorista,V0009,Rodolfo Alba,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,25,427.73
+27/08/2019,C0058,Luz Jorge Miranda,Minorista,V0001,Adriana Alfonso Badillo Lomeli,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,172,136.49
+13/08/2019,C0004,Teodoro Rosario Tapia Velasco,Mayorista,V0007,Dr. Fidel Acevedo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,101,259.26
+10/06/2021,C0081,Carlos Ilse Ordóñez Preciado,Mayorista,V0001,Marco Antonio Grijalva,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,414,50.67
+21/11/2023,C0043,Catalina Reina Roldán Samaniego,Minorista,V0004,Nayeli Saiz Saldaña,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,123,1438.82
+24/11/2020,C0043,Alfonso Quezada,Mayorista,V0002,Israel Gallegos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,392,157.07
+03/07/2020,C0016,Ruby Hermelinda Fernández,Mayorista,V0001,Abel Cisneros,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,161,1336.77
+28/04/2019,C0017,Olga Mojica,Mayorista,V0008,Amalia Correa,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,313,-944.89
+11/01/2024,C0008,Armando Guardado Estévez,Mayorista,V0005,Tomás Mojica Jasso,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,50,931.69
+20/03/2018,C0077,Úrsula Rodríguez Casas,Mayorista,V0008,María del Carmen Noemí Valverde,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,408,650.74
+11/05/2022,C0013,Andrés Arriaga Vélez,Minorista,V0001,Carla Gamez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,301,300.83
+30/01/2021,C0077,Abel Zambrano,Mayorista,V0010,Alfonso José Luis Chavarría Lerma,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,327,770.71
+05/01/2018,C0062,Zeferino Mojica Archuleta,Minorista,V0003,Alejandra Treviño Cardona,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,409,80.45
+06/11/2019,C0075,Cynthia Feliciano,Minorista,V0009,Ricardo Saucedo Madrid,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,160,881.74
+06/12/2020,C0019,Alfonso Acevedo,Mayorista,V0008,Abel Rael Piña,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,-150,562.71
+01/03/2020,C0085,María Cristina Moya,Mayorista,V0001,Susana Chapa,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,217,525.57
+19/02/2018,C0082,Silvano María José Flores,Mayorista,V0002,Sr(a). Tomás Collado,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,342,721.45
+25/10/2022,C0060,Patricia Marín Ceballos,Minorista,V0010,Luis Manuel Silvano Torres Pineda,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,316,459.95
+09/02/2018,C0014,Mtro. Clemente Abreu,Minorista,V0001,Miriam Celia Delgadillo Bustamante,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,472,20.49
+21/06/2023,C0030,Sr(a). Marisol Mota,Minorista,V0010,Dr. Genaro Sierra,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,247,1105.86
+06/05/2022,C0043,Lic. Benito Frías,Minorista,V0004,Karla Arteaga,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,423,1484.97
+04/08/2024,C0010,Dr. Helena Quezada,Minorista,V0001,Lorenzo Barajas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,73,446.51
+04/12/2022,C0075,Elias Elvira Riojas Rincón,Minorista,V0001,Leonor Meraz Alva,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,102,436.89
+26/10/2023,C0034,Barbara Marín Zedillo,Mayorista,V0006,Lic. Cristobal Ávila,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,92,306.04
+19/10/2020,C0034,Sr(a). Eloy Rangel,Mayorista,V0001,Oswaldo de Jesús,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,195,987.48
+20/02/2024,C0044,Germán Iván Ochoa,Mayorista,V0005,Indira Alba,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,190,1217.09
+23/07/2020,C0068,Silvano Serrano Guerrero,Minorista,V0002,María Luisa Ignacio Rael Ybarra,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,452,1387.37
+07/06/2024,C0025,Alejandra Alcala Fajardo,Minorista,V0006,Antonio Briones,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,-326,378.16
+30/04/2020,C0076,Amalia Aurora Soliz Alvarez,Mayorista,V0009,Mateo Jasso Mercado,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,168,382.05
+01/12/2021,C0036,Amelia Iván Jaimes,Mayorista,V0009,Javier Minerva Enríquez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,108,1095.04
+30/05/2020,C0085,Mercedes Flavio Lozano,Mayorista,V0003,Felix Mitzy Calvillo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,385,1325.4
+20/03/2023,C0048,Leonardo Ángel Gamez Morales,Minorista,V0009,Pascual Lorena Villalobos,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,165,1073.04
+18/02/2018,C0062,Renato Borrego Godínez,Minorista,V0008,Sr(a). Rufino Alejandro,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,327,1382.96
+15/03/2018,C0005,Angélica Cristal Fonseca,Mayorista,V0004,Ing. José Emilio Murillo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,442,363.06
+15/04/2023,C0055,Marcela Modesto Villaseñor,Minorista,V0010,Eric Carlota Balderas Vázquez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,131,832.57
+01/06/2022,C0011,Paola Ignacio Valle,Minorista,V0008,Ing. Magdalena Acuña,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,118,882.18
+31/10/2024,C0080,Adán Cardona Roybal,Minorista,V0007,Zoé Montañez Quiroz,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,222,622.29
+02/10/2020,C0041,Beatriz Alonso de la Crúz,Minorista,V0007,Cynthia Medina,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,227,362.18
+18/01/2019,C0046,Ing. Hermelinda Toro,Mayorista,V0005,Lic. Cristina Chacón,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,403,425.49
+30/10/2018,C0016,Ing. Agustín Cardona,Mayorista,V0006,Jacobo Ángel Orta Holguín,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,171,307.02
+22/07/2020,C0039,Judith Bernabé Rosario,Minorista,V0004,Ing. Perla Arredondo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,438,1132.29
+14/03/2020,C0034,Jos Gálvez,Mayorista,V0005,Nayeli Estela Casares,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,401,1495.31
+22/06/2022,C0075,Jaime Leal,Mayorista,V0008,Daniel Esquibel Vanegas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,444,605.3
+10/04/2022,C0096,Ernesto Garza,Mayorista,V0008,Esperanza Santana Olivas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,370,1224.38
+14/04/2022,C0011,Ing. Elvira Balderas,Minorista,V0004,Yolanda Sanabria,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,108,666.44
+03/01/2019,C0004,Alejandro Trinidad Bétancourt,Minorista,V0003,Virginia Gabino Escobedo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,157,-1415.88
+08/03/2020,C0046,Genaro Montez,Minorista,V0004,Aurora Armendáriz,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,352,1132.65
+16/10/2024,C0089,Pedro Antonio Marroquín Lomeli,Minorista,V0006,Marcela María José Velázquez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,291,1181.26
+05/06/2021,C0020,Asunción Augusto Quiñones,Minorista,V0010,Jacinto Loera Leal,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,196,318.24
+14/09/2018,C0069,Rosario Jacobo Zapata Collazo,Minorista,V0004,Ariadna Orta Fuentes,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,169,860.73
+06/05/2022,C0039,Raúl Carrera Navarro,Mayorista,V0003,Mariana Tejeda Bahena,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,17,1242.32
+22/05/2021,C0004,Zeferino Rocío Rosas,Mayorista,V0004,Aldonza Barraza,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,146,320.75
+22/10/2018,C0068,Sr(a). Jaime Urrutia,Mayorista,V0008,Ing. Joaquín de Anda,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,266,31.4
+13/07/2020,C0053,Alicia Miramontes,Minorista,V0003,Ing. Nayeli Ruelas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,275,636.34
+05/01/2021,C0050,Mtro. Gustavo Castellanos,Mayorista,V0003,Flavio Chapa Ocasio,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,222,1229.58
+07/07/2018,C0021,Beatriz Hilda Villareal,Minorista,V0010,Esmeralda Darío Carreón Pelayo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,142,314.53
+22/06/2020,C0058,Ing. Socorro Báez,Mayorista,V0007,Nelly Teodoro Caldera Sepúlveda,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,270,503.4
+25/07/2020,C0063,Amelia Hernán Vela Hernandes,Minorista,V0008,María Eugenia Orta,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,378,150.29
+06/07/2023,C0059,Ing. Isabel Mena,Minorista,V0005,Dolores Ceballos Coronado,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,213,384.97
+06/09/2023,C0094,Soledad Emilia Alcala Botello,Minorista,V0008,Lic. Gabriel Sevilla,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,358,859.39
+26/07/2020,C0006,Leonel Menchaca,Mayorista,V0003,Ing. Reynaldo Cepeda,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,342,1375.7
+21/09/2018,C0093,Octavio Víctor Olivo Delgadillo,Mayorista,V0008,Alta  Gracia Miguel Ángel Velásquez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,189,128.65
+Z3/08/2018,C0099,Daniela Arredondo,Minorista,V0007,Judith Agustín Acuña Alejandro,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,130,322.95
+07/07/2018,C0010,Isaac Julio Pérez,Minorista,V0007,Antonia Luis Miguel Sevilla Hinojosa,AC00003,QUESO CAMEMBERT,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,439,303.69
+21/01/2020,C0015,Manuel Eugenio Avilés,Mayorista,V0006,Lic. Anabel Villegas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,249,700.12
+20/02/2024,C0085,Tania Antonia Villaseñor Adame,Mayorista,V0008,Ignacio Padilla Nájera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,421,429.53
+10/05/2022,C0003,Benito Vega Robledo,Mayorista,V0003,Dr. Isaac Rincón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,274,1116.05
+07/04/2021,C0086,Dr. Margarita Martínez,Mayorista,V0005,Juana Leonardo Bravo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,184,279.24
+01/06/2024,C0087,María Eugenia Heredia Curiel,Mayorista,V0008,Rosa Villegas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,429,957.66
+31/10/2019,C0085,Augusto Padrón,Mayorista,V0007,María Cristina Jorge Campos,AC00006,Vino espumoso Rothberg,SINFONIA,Ninguna,S0003,Sucursal Este,Nororiente,Zacapa,228,92.84
+09/06/2020,C0099,Ing. Zoé Acevedo,Mayorista,V0004,Ing. Ofelia Santana,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,103,150.71
+26/08/2023,C0002,Sr(a). Eduardo Arias,Minorista,V0004,Ángela Coronado,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,113,1438.74
+21/09/2020,C0086,Linda Valle,Mayorista,V0003,Elvia Maldonado Ayala,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,263,174.91
+24/02/2022,C0072,Armando Montañez Leiva,Mayorista,V0010,Dr. Leonor Rico,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,481,650.4
+24/04/2024, C0014 ,Ramón Abril Ávila Bañuelos,Minorista,V0006,Augusto Farías Escobedo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,206,986.18
+27/10/2021, C0059 ,Gilberto Jerónimo Cisneros Cruz,Mayorista,V0002,Pablo Rodrigo Amador Ulloa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,333,941.51
+23/02/2020,C0053,Dr. Sofía Bañuelos,Minorista,V0010,Cornelio Cervántez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,365,811.23
+22/05/2022,C0073,Clemente Gerónimo Raya Valdivia,Mayorista,V0005,Dr. Agustín Prado,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,324,1049.03
+06/1Z/2020,C0099,Yeni Páez Lugo,Mayorista,V0006,Sandra Juan Carlos Tórrez Valenzuela,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,436,1004.56
+29/04/2020,C0078,Lic. Mauricio Vélez,Minorista,V0007,Ruby Diego Ulibarri,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,258,887.39
+02/06/2024,C0030,Ramón Ramón Ureña Adame,Mayorista,V0010,Manuel Alta  Gracia Colón,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,122,1110.8
+16/12/2023,C0080,Zoé Alba,Mayorista,V0001,Zacarías Serafín Villa Esparza,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,256,455.47
+24/07/2020,C0027,Nayeli Irizarry Urrutia,Mayorista,V0004,Citlali Zambrano Colón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,379,1317.84
+19/01/2023,C0041,Guadalupe Palomo Quezada,Mayorista,V0009,Víctor Ceja,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,385,50.18
+17/01/2024,C0043,Gustavo Alberto Tejada Santillán,Minorista,V0004,Santiago Héctor Hernádez Adame,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,465,1377.75
+12/11/2018,C0088,Noemí Varela,Mayorista,V0010,Felix Camila Esquivel Barrera,AC00004,Vino Gato Blanco,CREM HELADO,Ninguna,S0003,Sucursal Este,Nororiente,Zacapa,94,671.91
+27/11/2023,C0009,Leonel Amador Salazar Zamudio,Mayorista,V0001,Antonio Griego Cabán,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,481,318.27
+28/03/2019,C0076,Adalberto Villareal,Mayorista,V0004,Julio Julia Jimínez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,219,1091.61
+19/03/2019,C0093,Sr(a). Dolores Luna,Mayorista,V0004,Nelly Cynthia Marrero,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,311,384.72
+23/09/2018,C0058,Victoria Delgadillo Vallejo,Mayorista,V0005,Gerónimo Arevalo Heredia,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,487,1459.24
+15/02/2023,C0022,Ing. Eduardo Saiz,Minorista,V0008,Sr(a). Hugo Marroquín,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,390,246.48
+15/04/2022,C0062,Manuel Mitzy Escamilla,Mayorista,V0007,Fernando Toro,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,389,1361.09
+26/07/2019,C0069,Norma María Frías Gaytán,Mayorista,V0009,Salvador Gurule Sepúlveda,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,132,579.97
+15/06/2024,C0037,Luis Camarillo,Minorista,V0009,David Lugo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,37,509.85
+30/06/2022,C0026,Sr(a). Ricardo Pedroza,Mayorista,V0004,Karina Nelly Rivera,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,442,758.54
+17/08/2018,C0063,Mtro. Ana María Roybal,Minorista,V0007,Cristal Gracia Santiago,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,197,741.98
+28/03/2022,C0076,Sr(a). Samuel Melgar,Mayorista,V0007,Mtro. David Ayala,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,198,1399.21
+25/08/2023,C0098,Luis Nieto Barreto,Minorista,V0005,Norma Saiz Montemayor,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,261,1068.06
+15/02/2024,C0048,Marisela Robles,Mayorista,V0007,Eugenio Abigail Córdova Calvillo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,125,724.42
+25/06/2024,C0047,Bernardo Salas Aparicio,Mayorista,V0003,Cornelio Almanza,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,484,1026.38
+05/07/2021,C0078,Gustavo Luis Colunga Lucero,Mayorista,V0001,Dr. María Eugenia Abrego,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,330,1071.74
+17/12/2022,C0091,Mauro Concepción Arce,Mayorista,V0009,Mercedes Iván Palacios Matos,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,85,1247.18
+07/04/2023,C0039,Linda Huerta,Minorista,V0010,Óscar Amador,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,386,1316.45
+16/09/2024,C0012,Cornelio Cruz Gonzales,Mayorista,V0010,Mtro. Roberto Canales,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,138,1126.86
+29/09/2024,C0051,Sr(a). Claudia Gutiérrez,Minorista,V0001,Bruno Gurule de León,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,1,158.85
+11/11/2020,C0054,Ing. Victoria Dávila,Minorista,V0005,Karla Zoé Valdivia,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,88,276.96
+19/06/2022,C0018,Perla María del Carmen Zaragoza,Mayorista,V0008,Abril Paola Orosco,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,231,857.13
+09/03/2022,C0026,Sr(a). Wilfrido de la O,Mayorista,V0003,Víctor Guillen Valdés,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,462,1309.35
+09/03/2021,C0080,Cynthia Samuel Palomo,Mayorista,V0003,Pamela Tomás Rosado Ávila,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,44,575.93
+30/01/2020,C0044,Pamela Bustos Márquez,Mayorista,V0010,Sr(a). María Barajas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,249,1014.11
+10/11/2024,C0008,Ing. Nadia Escobedo,Minorista,V0001,Elsa Bianca Rolón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,50,328.44
+22/12/2023,C0049,Sr(a). Barbara Rivas,Minorista,V0008,Concepción Domínguez Ceballos,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,310,652.74
+14/03/2020,C0044,Pamela Arias Meza,Minorista,V0004,Tania Ontiveros,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,194,922.05
+12/05/2022,C0043,Teresa Paola de Jesús,Mayorista,V0001,Hermelinda Herrera Hinojosa,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,372,1255.6
+27/07/2021,C0004,Eugenio Salas Guajardo,Mayorista,V0009,Francisca Itzel Orosco,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,189,686.1
+02/08/2024,C0061,Sessa Regalado Huerta,Minorista,V0004,Uriel Rolón Terán,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,9,956.16
+28/07/2020,C0095,Dr. Rodolfo Venegas,Minorista,V0008,Modesto Marco Antonio Serna,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,205,1112.72
+15/06/2022,C0045,Dr. Alberto Castañeda,Minorista,V0008,Cristian Ulloa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,376,586.51
+07/05/2018,C0092,Rubén Avilés Ávila,Mayorista,V0009,Lic. Aldo Olivares,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,66,754.42
+15/09/2020,C0087,María Eugenia Omar Trejo,Minorista,V0003,Arcelia Domínguez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,247,999.02
+12/12/2021,C0028,Mauricio Trinidad Grijalva,Mayorista,V0002,Ing. José María Camacho,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,367,58.39
+20/10/2018,C0042,Juana Rebeca Valencia,Minorista,V0005,Ariadna Palacios,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,341,722.31
+28/07/2022,C0016,Lic. José Carlos Curiel,Mayorista,V0009,Dalia Cynthia Casárez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,47,1196.38
+23/03/2019,C0029,Serafín Samuel Córdova Ortega,Mayorista,V0006,Sr(a). Beatriz Casas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,335,968.52
+15/06/2024,C0056,Dr. Cynthia Irizarry,Mayorista,V0004,Aida Briones Quesada,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,149,145.21
+07/07/2020,C0095,Camilo Negrón,Mayorista,V0002,Dr. Iván Menéndez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,66,1282.2
+17/11/2021,C0074,Florencia Lozano Cazares,Mayorista,V0005,Adán Orellana Navarrete,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,434,591.4
+24/03/2021,C0099,Carla Vanesa García Jasso,Minorista,V0003,Gregorio Saldaña,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,55,602.04
+18/08/2019,C0059,Lic. Silvia Villagómez,Minorista,V0003,Dr. Anabel Briones,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,256,1024.77
+07/09/2018,C0037,Marcela Octavio Valentín,Mayorista,V0001,Sr(a). David Mercado,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,159,761.03
+21/09/2020,C0036,Pascual Leonor Samaniego Villagómez,Minorista,V0004,Cynthia Modesto Córdova,AC00004,VINO GATO BLANCO,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,361,1450.25
+23/08/2023,C0020,Roberto Rosado,Mayorista,V0004,Sr(a). Clara Padilla,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,473,1300.17
+25/01/2018,C0063,Mauro Ávalos Gamez,Minorista,V0005,Andrés Solís Posada,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,12,828.7
+21/08/2019,C0087,Berta Pedro Arce,Minorista,V0006,Ing. Beatriz Holguín,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,37,798.85
+02/02/2018,C0090,Alma Virginia Peres,Mayorista,V0009,Celia Felix Rosas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,68,495.28
+07/09/2018,C0007,Mtro. Mariano Saldaña,Minorista,V0008,Armando Martín Mascareñas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,296,219.28
+14/12/2020,C0038,Vicente Pacheco,Mayorista,V0004,Mario Espinosa de Anda,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,377,982.09
+12/08/2022,C0074,Ing. Carolina Padrón,Mayorista,V0003,Hernán Silvia Cano,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,348,1264.87
+29/06/2022,C0013,Maximiliano Romo Montañez,Minorista,V0008,Pablo Augusto Santacruz,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,61,1470.71
+28/01/2018,C0076,Virginia Marín Raya,Minorista,V0003,Concepción María del Carmen Fonseca Godoy,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,126,65.48
+02/05/2022,C0063,Alicia Ana Alcaraz Almaraz,Minorista,V0010,Alejandro Castro,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,398,1042.32
+01/07/2019,C0085,Lic. Aurelio Mesa,Mayorista,V0008,Salvador Javier Orosco,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,141,954.02
+21/06/2022,C0002,Ing. Alfredo Téllez,Mayorista,V0002,Jorge Uriel Toledo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,251,967.49
+09/09/2020,C0029,Ing. Cornelio Galindo,Mayorista,V0010,Amalia Adela Arroyo Murillo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,141,1045.18
+01/05/2024,C0076,Francisca Negrón,Mayorista,V0007,Lic. Laura Heredia,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,153,863.56
+28/02/2018,C0009,Dr. Florencia Arce,Mayorista,V0007,Cristal Patricio Perea Borrego,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,202,840.75
+08/11/2024,C0068,Débora Leonor de la Rosa,Minorista,V0002,Lic. Camilo Esquivel,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,386,1133.19
+23/11/2020,C0016,Cristina Villalobos Salinas,Mayorista,V0010,Darío Luis Candelaria,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,3,838.76
+08/11/2023,C0016,Diego Montero,Mayorista,V0003,Jos Zapata,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,335,254.4
+25/03/2021,C0097,Bernardo Cisneros Díaz,Mayorista,V0002,Sr(a). Linda Galván,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,187,1449.92
+20/06/2018,C0085,Dr. Adalberto Alcaraz,Mayorista,V0004,Camilo Linda Vélez Saiz,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,485,1419.5
+10/08/2021,C0038,Florencia Lucas Estévez,Minorista,V0003,Norma Zúñiga Valverde,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,356,479.71
+07/05/2024,C0046,Claudio Romero Acosta,Mayorista,V0002,Camilo Madrid Casares,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,122,69.55
+25/03/2022,C0028,Mtro. Alma Lara,Mayorista,V0010,Agustín Joaquín Barreto Guevara,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,303,548.21
+11/12/2018,C0080,Marcos Valle,Minorista,V0002,Miguel Ángel Bétancourt Barrera,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,134,581.95
+31/10/2023,C0052,Francisco Javier Espinosa Espinoza,Minorista,V0002,Adela Lorenzo Luna Merino,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,482,1046.36
+14/03/2024,C0010,Ing. Karina Barragán,Minorista,V0004,Antonio Anabel Gil Polanco,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,289,991.12
+24/05/2020,C0078,Clara Baca,Mayorista,V0007,Tania Gaona Ferrer,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,-404,658.94
+24/10/2022,C0032,Elisa Juan Jiménez Briones,Mayorista,V0005,Julio Almaraz,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,351,-829.33
+22/11/2022,C0012,Magdalena Quiroz,Minorista,V0006,Rosalia Marcela de la Rosa,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,445,1200.17
+18/04/2021,C0013,Rafaél Yáñez Osorio,Minorista,V0004,Ing. Celia Barreto,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,401,1389.57
+30/06/2019,C0094,Lorenzo Durán,Minorista,V0010,Trinidad Caldera Narváez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,271,533.12
+27/03/2019,C0037,Ramón Fernández Samaniego,Minorista,V0010,Dr. Ilse Batista,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,88,487.22
+04/08/2020,C0024,Ing. Irene Romero,Minorista,V0009,Socorro Berríos Alcaraz,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,245,894.58
+11/02/2020,C0088,Antonio Isaac Romo Niño,Mayorista,V0003,Timoteo Vallejo Coronado,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,291,-1107.1
+13/06/2018,C0082,Margarita Abrego Tello,Minorista,V0004,Germán Germán Orellana,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,362,694.81
+17/06/2023,C0046,Antonia Débora Ozuna,Minorista,V0009,Maximiliano Corrales Sandoval,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,488,650.23
+30/04/2021,C0030,José Carlos Riojas,Minorista,V0002,Lic. Gerónimo Huerta,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,395,479.41
+05/11/2020,C0011,Conchita Genaro Escamilla,Mayorista,V0004,Asunción Darío Franco,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,295,100.26
+22/09/2018,C0071,Lic. Modesto Carrillo,Minorista,V0001,Mtro. Jorge Luis Mojica,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,246,754.24
+12/07/2022,C0087,Caridad Eric Bustos Mena,Mayorista,V0007,Alicia Alfredo Elizondo,AC00001,Gaseosa Postobon Uva,POSTOBON,Ninguna,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,467,1249.63
+19/02/2021,C0090,Mtro. Laura Gonzales,Minorista,V0004,Sr(a). Sergio Romero,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,311,681.25
+11/11/2018,C0098,Caridad Miriam Gamboa Ornelas,Mayorista,V0003,Gloria Sanches,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,430,212.98
+23/03/2022,C0007,Silvia Cardenas Romero,Minorista,V0008,Mtro. Helena Juárez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,192,1455.05
+21/07/2021,C0087,Mario Villalpando,Mayorista,V0009,Israel Salazar,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,154,732.44
+01/07/2020,C0001,Carmen Velázquez Carrera,Minorista,V0004,Conchita Andrea Guerra Pelayo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,479,702.64
+05/10/2018,C0063,Sr(a). Augusto Mayorga,Mayorista,V0006,Cornelio Horacio Hernandes,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,169,458.05
+13/09/2020,C0045,Adalberto Mario Ruelas Espinal,Mayorista,V0007,Lic. Adán Muñiz,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,52,654.74
+04/03/2018,C0068,Dalia Galarza,Mayorista,V0007,Jonás Marco Antonio Acosta Raya,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,4,246.11
+14/09/2018,C0029,Elisa Ávila Heredia,Minorista,V0007,Aldonza Jerónimo Centeno,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,187,651.09
+29/05/2019,C0035,Marcela Dueñas,Mayorista,V0008,Conchita Trejo Ramírez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,83,222.71
+16/11/2024,C0001,Flavio Pineda Gamboa,Minorista,V0004,Irma Dulce María Verduzco,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,146,74.78
+22/10/2018,C0096,Ivonne Itzel de la Garza,Minorista,V0001,Leonor Samuel Montez Toledo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,486,726.75
+10/02/2023,C0035,Mariana Vela,Mayorista,V0007,Pilar Abraham Maya,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,410,1027.38
+25/01/2021,C0097,Sr(a). Clara Santana,Minorista,V0009,Caridad Dávila,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,68,177.95
+18/10/2018,C0003,Guillermina Rodríquez,Mayorista,V0003,Mtro. Ofelia Ballesteros,AC00003,QUESO CAMEMBERT,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,393,1031.39
+08/02/2021,C0055,Estela Aragón González,Mayorista,V0007,Nayeli Mayorga Castañeda,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,145,736.6
+20/08/2020,C0032,Rafaél Esperanza Salcido Fonseca,Mayorista,V0009,Berta Gurule,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,144,1153.59
+31/05/2019,C0090,Miguel Ángel Zacarías Portillo,Mayorista,V0007,Camilo Rodrígez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,362,1177.33
+28/10/2020,C0094,Modesto Esther Puga Ramón,Mayorista,V0004,Linda Morales,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,118,193.88
+24/06/2018,C0036,Josefina Mejía Arenas,Mayorista,V0003,Cornelio Natalia Mondragón Gamez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,316,311.47
+29/04/2024,C0049,Yolanda Polanco,Minorista,V0009,Ing. Florencia Almonte,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,114,514.22
+11/01/2018,C0066,Citlali Baca,Minorista,V0001,Magdalena Benavídez Godínez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,138,554.91
+11/03/2021,C0092,Esperanza Cazares Haro,Minorista,V0004,Emilia Jáquez Peralta,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,94,-75.72
+18/01/2020,C0042,Clemente Espinosa,Mayorista,V0005,Lucas Amaya Saiz,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,466,915.68
+29/07/2021,C0033,Lic. Lourdes Pizarro,Minorista,V0006,Noemí Socorro del Valle,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,-58,158.88
+24/06/2023,C0099,Claudio Martín de León,Mayorista,V0006,Mtro. Vicente Marín,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,381,1171.53
+24/04/2019,C0048,Margarita Daniela Naranjo,Mayorista,V0005,Eva Chávez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,45,1332.48
+08/06/2022,C0096,Jesús Bustos,Mayorista,V0001,Sr(a). Bianca Meraz,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,99,1061.42
+23/05/2018,C0010,Estela Martín Zaragoza,Minorista,V0005,Enrique Ordóñez Garica,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,390,314.97
+10/01/2020,C0006,René Rocío Polanco Covarrubias,Mayorista,V0004,Oswaldo Alonzo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,457,1317.46
+15/01/2020,C0072,Mtro. Maximiliano Menchaca,Minorista,V0006,Adalberto Sepúlveda Alvarado,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,467,662.65
+26/05/2018,C0068,Hilda Dávila,Mayorista,V0003,Mtro. Uriel Peralta,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,357,1451.72
+14/03/2019,C0073,Juan Carlos Karina Partida Jaramillo,Mayorista,V0004,Darío Acevedo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,254,1031.77
+02/04/2019,C0010,Ángel Esperanza Luevano,Mayorista,V0008,Patricio Mondragón Rentería,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,288,1172.37
+02/06/2022,C0035,Mtro. Abel Corona,Mayorista,V0003,José Luis Lorenzo Parra,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,293,338.44
+06/12/2019,C0066,Dr. Abigail Cavazos,Minorista,V0009,Lic. Andrés Saldaña,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,156,1280.93
+24/03/2024, C0035 ,María Teresa Torres,Mayorista,V0003,Mtro. Omar Rascón,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,274,368.75
+26/02/2024,C0036,Dr. Mariano Lugo,Mayorista,V0005,Micaela Sevilla,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,422,326.81
+22/03/2021,C0084,Aurelio Curiel,Minorista,V0010,Ana Luisa Matos,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,43,1420.45
+27/05/2019,C0034,Patricia Montaño Barrientos,Mayorista,V0007,Esteban Elias Santiago Olmos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,167,1478.11
+13/11/2023,C0002,Virginia Alejandro Zapata,Minorista,V0004,Gabriel Hernandes Riojas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,91,-395.14
+23/12/2018,C0100,Julio César Saucedo Escamilla,Mayorista,V0007,Olga Bianca Murillo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,446,944.95
+28/02/2023,C0027,Sergio Antonia Marrero,Minorista,V0004,Abraham Estefanía Núñez Balderas,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,105,878.77
+01/11/2024,C0097,Rubén Madera Sandoval,Minorista,V0003,Lic. Gonzalo Casárez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,374,1093.53
+26/09/2021,C0062,Ing. Noemí Raya,Mayorista,V0008,Julio César Sofía de la Torre Vallejo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,95,1226.16
+16/04/2018,C0073,Mario Anabel Cabrera,Minorista,V0003,Elias Rincón Morales,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,11,475.59
+15/09/2022,C0051,Jos Lourdes Jurado Palomino,Mayorista,V0002,Laura Estela Nájera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,219,379.2
+07/03/2018,C0052,Sr(a). Indira Toro,Mayorista,V0009,Lorenzo Castellanos Galindo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,309,163.1
+16/05/2018,C0015,Israel Alicia Urías Aragón,Mayorista,V0001,Zoé Ruelas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,395,139.14
+11/11/2019,C0081,Lorenzo Rodrigo Cotto Madrigal,Mayorista,V0001,Sr(a). Estela Cabán,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,437,1065.57
+06/08/2020,C0062,Mariana Aurelio del Valle,Minorista,V0003,Omar Benítez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,246,-244.45
+15/10/2020,C0035,María Eugenia Arenas,Mayorista,V0001,Gilberto Baeza,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,279,455.66
+06/08/2020,C0054,Bernardo Amador,Mayorista,V0001,Sr(a). Arturo Zayas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,117,649.3
+25/02/2018,C0084,Gustavo Pamela Sierra,Minorista,V0004,Daniel Chávez Aragón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,352,1328.07
+12/11/2022,C0015,Dr. Luisa Verdugo,Minorista,V0003,Sr(a). Helena Almonte,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,53,1435.35
+15/08/2020,C0010,Mtro. Esmeralda Mendoza,Minorista,V0002,Ing. Teodoro Armenta,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,459,79.37
+01/03/2020,C0055,Miguel Velásquez,Minorista,V0010,Mtro. Liliana Montez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,77,1341.28
+14/09/2022,C0080,Sr(a). Ana María Hernandes,Minorista,V0006,Nadia Vela,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,470,756.39
+26/10/2019,C0034,Sandra Castañeda,Mayorista,V0001,Juana Aguilera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,164,234.45
+01/11/2023,C0062,Pilar Espinosa Nazario,Mayorista,V0002,Eduardo Antonia Arellano,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,492,1094.16
+17/02/2019,C0042,Juan Carlos Tello,Mayorista,V0003,Claudio Gabino Ordóñez Zepeda,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,164,748.9
+29/03/2024,C0053,Blanca Alfaro,Minorista,V0003,Sr(a). Ariadna Zaragoza,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,197,636.71
+26/12/2019,C0069,Caridad Helena Naranjo Tafoya,Minorista,V0009,Lic. Benjamín Castellanos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,197,139.17
+03/07/2024,C0068,Anabel Marcos Alva,Mayorista,V0002,Samuel Celia Rocha Zayas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,2,316.87
+28/10/2020,C0047,Dr. Alejandra Arenas,Minorista,V0003,Ernesto Jorge Luis Lemus,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,467,533.78
+30/07/2019,C0100,Josefina Aparicio,Mayorista,V0005,Soledad Indira Quiñónez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,428,1282.17
+01/11/2021,C0054,Sr(a). Berta Benavides,Mayorista,V0004,José María Julio Palacios,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,383,219.63
+09/02/2021,C0091,Julio Rojo,Mayorista,V0007,Sr(a). Ilse Abreu,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,357,1447.9
+23/06/2019,C0090,Emilio Véliz Montoya,Mayorista,V0010,Luis Miguel Olivo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,429,896.98
+29/11/2021,C0019,Cristal Ceja,Minorista,V0003,Mtro. Judith Vélez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,40,33.53
+14/04/2024,C0054,Gregorio Espinal,Mayorista,V0003,Enrique Conchita Valdez Hernádez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,384,798.26
+26/11/2024,C0061,Patricia Manzanares Maya,Minorista,V0006,Hilda Mercedes Hurtado,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,147,-180.23
+21/02/2023,C0005,Citlali Orta Gálvez,Mayorista,V0009,Ing. Leticia de la Torre,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,203,1251.53
+29/05/2019,C0059,César Marisol Zayas,Minorista,V0010,Lic. Jerónimo Sanabria,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,364,352.56
+19/04/2018,C0035,Yolanda Manuel Madera Sandoval,Mayorista,V0009,Elvia Cervantes,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,381,329.62
+13/11/2019,C0029,Rebeca Villagómez,Minorista,V0003,Graciela Ángel Patiño,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,419,1043.25
+15/07/2023,C0084,Cynthia Antonia Ramos Bueno,Minorista,V0007,Mariana Domínguez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,412,566.65
+20/04/2023,C0035,Ramón Villa Villalobos,Mayorista,V0002,Gloria Delia Arevalo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,309,1171.51
+30/09/2022,C0031,Patricio Griego,Minorista,V0003,María Elena Rojo Ybarra,AC00005,SERVILLETAS FAMILIA MAX,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,34,329.69
+24/02/2020,C0025,Carmen Jaimes,Mayorista,V0001,Fidel Zaragoza,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,44,1465.34
+11/05/2022,C0073,Citlali Mata Solís,Minorista,V0001,Juan Cotto,AC00001,GASEOSA POSTOBON UVA,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,48,1416.11
+10/03/2021,C0097,Eugenia Zaragoza,Minorista,V0007,Yeni Páez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,162,1131.49
+05/11/2023,C0017,Benjamín Frías,Mayorista,V0006,Mtro. Ofelia Carrera,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,258,1214.13
+30/11/2023,C0076,Noemí José Casas Medrano,Minorista,V0008,Isabel César Ponce Romo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,149,254.42
+03/04/2021,C0011,Espartaco Granado Luna,Mayorista,V0004,Indira Chávez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,394,1082.05
+23/12/2023,C0065,Antonia Andrea Alonso Casanova,Minorista,V0008,Humberto Jacinto Arroyo Zambrano,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,149,550.07
+19/04/2021,C0056,Leonor Francisco Javier Esquibel,Mayorista,V0007,Ing. Guadalupe Curiel,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,313,916.21
+25/12/2021,C0073,Humberto Mariana Valdez González,Minorista,V0002,Omar Armas Sisneros,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,393,1307.63
+22/12/2022,C0012,Dr. Karina Medina,Minorista,V0002,Blanca Indira Guajardo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,87,1402.07
+11/03/2018,C0036,Martín Salazar Treviño,Minorista,V0006,Lic. Mayte Barela,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,92,1070.32
+28/04/2023,C0061,Mtro. Minerva Mayorga,Minorista,V0008,José Emilio Salma Cuellar,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,482,199.09
+27/08/2018,C0006,Dr. Mariana Espinal,Minorista,V0005,Dr. Concepción Alarcón,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,439,935.23
+29/11/2021,C0057,Pamela Pantoja Madrid,Minorista,V0009,Daniel Adán de la Garza,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,192,138.98
+31/05/2023,C0058,Pamela de la Rosa,Minorista,V0001,Virginia René Esquivel,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,380,1189.03
+27/06/2021,C0072,Jesús Montenegro Almanza,Mayorista,V0003,Lourdes Diana Fonseca Soria,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,193,249.94
+20/03/2019,C0010,Wilfrido Frida Peres,Mayorista,V0007,Mtro. Abraham Tamayo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,179,706.83
+25/08/2020,C0060,Hernán Hermelinda Vera Morales,Mayorista,V0002,Arturo Alcántar Murillo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,470,1439.93
+29/05/2021,C0056,Dolores Cristobal Perea Rodrígez,Mayorista,V0007,Sr(a). Pamela Mena,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,163,523.5
+21/09/2024,C0028,Sr(a). Claudio Alvarado,Minorista,V0002,Tania Concepción Zelaya,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,20,824.45
+19/05/2021,C0019,Lic. Yeni Razo,Mayorista,V0006,Ing. Miriam Montero,AC00005,SERVILLETAS FAMILIA MAX,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,308,1164.7
+13/10/2021,C0056,Mtro. Jorge Dávila,Minorista,V0004,Lic. Salma Lugo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,445,49.07
+02/01/2024,C0055,Lorenzo Ocasio Maya,Minorista,V0005,Dr. Óscar Lira,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,43,225.48
+05/10/2018,C0011,Eva Susana Brito,Minorista,V0008,Dr. Rosalia Gastélum,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,343,1341.21
+25/05/2021,C0007,Rosa Ramón,Mayorista,V0007,Micaela Guajardo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,85,309.93
+28/06/2022,C0062,Genaro Bravo Aguayo,Minorista,V0009,Emiliano de la Rosa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,495,1049.58
+16/08/2022,C0089,Rodolfo Gaona Jasso,Minorista,V0001,Ing. Elvia Solano,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,40,1088.24
+05/12/2022,C0019,Timoteo Alva,Minorista,V0006,Caridad Jacobo Mendoza,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,460,696.11
+02/09/2018,C0041,Sr(a). Hilda Perea,Mayorista,V0007,Victoria Grijalva Madera,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,231,1415.84
+14/05/2021,C0082,Noemí Olivas Barela,Minorista,V0010,Eloisa Adalberto Laboy,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,112,1122.38
+15/06/2020,C0090,Sr(a). Fernando Sanches,Mayorista,V0010,Aldonza Correa,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,179,326.5
+27/12/2020,C0087,Mtro. Espartaco Ávalos,Mayorista,V0006,Mtro. David Parra,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,155,1346.53
+15/01/2020,C0016,Lic. Samuel Marroquín,Minorista,V0008,Noelia Serafín Acevedo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,181,538.03
+02/07/2020,C0067,Elias Córdova Jaimes,Minorista,V0002,Nadia Porfirio Chávez Sotelo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,220,569.09
+16/10/2019,C0021,Antonio Toro Dueñas,Minorista,V0007,Marisol Corona Cuellar,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,325,435.62
+04/05/2018,C0013,Patricia Nelly Tamayo Castillo,Mayorista,V0002,Alejandra Citlali Olmos Velázquez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,316,1399.76
+01/01/2020,C0096,Florencia Quiñones,Mayorista,V0008,Lic. Mateo Rosado,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,342,445.51
+09/10/2020,C0029,Jorge Luis Mateo Meléndez Rincón,Minorista,V0009,Omar Isabel Palomino,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,101,1286.67
+22/05/2020,C0045,Flavio Reynoso Santacruz,Minorista,V0007,Renato Orta,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,4,1410.33
+13/01/2019,C0065,Lic. Ramiro Uribe,Minorista,V0005,Sr(a). Dalia Carreón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,158,1260.15
+22/01/2022,C0054,Violeta Teresa Segura,Mayorista,V0001,Sr(a). Patricia Arevalo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,8,53.98
+29/08/2021,C0067,Mateo Santiago Ceja,Minorista,V0006,Ángel González,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,124,840.27
+11/04/2024,C0079,Lic. Conchita Villareal,Minorista,V0001,Pilar Mercedes Aguilar Palomo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,66,1410.0
+04/02/2019,C0094,Omar Cristal Urrutia,Mayorista,V0007,Tomás de la Fuente Miramontes,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,224,357.99
+17/09/2021,C0017,Germán Rocío Venegas,Mayorista,V0010,Isaac Preciado,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,429,836.06
+28/05/2021,C0027,Sr(a). Bruno Feliciano,Mayorista,V0002,Mtro. Abraham Carrillo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,6,948.91
+05/12/2018,C0004,Jesús Dalia Jasso,Mayorista,V0010,Víctor Alonzo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,381,1105.24
+24/03/2021,C0082,Alejandra Juan Carlos Hernandes Linares,Minorista,V0003,Jacobo Reynaldo Ávalos Henríquez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,153,302.84
+09/03/2019,C0093,Dr. Alma Rodríquez,Minorista,V0005,Blanca Zarate Bustamante,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,141,138.2
+02/10/2018,C0003,Ing. Asunción Varela,Mayorista,V0002,Hugo Méndez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,55,225.63
+28/07/2024,C0024,David Tello,Mayorista,V0002,Luis Manuel Felix Soto Arroyo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,468,1259.9
+16/04/2018,C0063,Ana Luisa Amador Miramontes Salcido,Mayorista,V0007,Jesús Isabela Madrid Cazares,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,492,944.14
+03/05/2018,C0054,Nicolás Samaniego Verduzco,Minorista,V0006,Lourdes Gallardo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,414,254.24
+18/05/2024,C0023,Elias Ramón Galarza,Mayorista,V0002,Abigail Delia Corona,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,248,1492.45
+16/09/2020,C0001,Eugenia Benito Zambrano Mata,Mayorista,V0009,Manuel Galindo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,475,195.57
+18/10/2023,C0069,Lourdes Blanca Preciado Esquivel,Mayorista,V0009,Darío Noemí Espino,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,111,1302.31
+29/03/2024,C0028,Elias Caridad Benítez Medrano,Mayorista,V0006,Yolanda Cardenas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,43,1095.7
+15/12/2021,C0035,Nayeli Eloy Ochoa,Minorista,V0008,Uriel Amelia Zayas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,179,1066.5
+14/04/2021,C0060,Ing. Gabriel Nava,Minorista,V0007,Esmeralda Gustavo Anguiano Cabán,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,473,301.69
+25/08/2020,C0088,Arcelia Paola Aguilar Cepeda,Minorista,V0007,Julia Darío Rojas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,85,1194.24
+15/10/2020,C0063,Augusto Báez Menéndez,Minorista,V0008,Adalberto Adán Montes,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,418,488.34
+05/05/2021,C0050,Rubén José Carlos Jasso Esquivel,Minorista,V0004,Julio Ozuna Laboy,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,192,1348.37
+08/04/2023,C0058,Camilo Regalado Cano,Mayorista,V0001,Eric Ortega,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,301,623.57
+24/02/2022,C0083,Débora María Pedroza Alvarado,Minorista,V0007,Mtro. Héctor Haro,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,93,1216.43
+05/12/2018,C0024,Rosalia Quintanilla Jaimes,Minorista,V0004,Rosa Arevalo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,337,566.92
+11/05/2022,C0041,Lorenzo Jos Tamez,Mayorista,V0001,David Abreu Bermúdez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,368,503.37
+02/06/2018,C0042,Gerardo Bernabé Altamirano,Mayorista,V0009,Mtro. Ignacio Rivera,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,146,908.68
+12/07/2020,C0014,Ilse Fierro Alonzo,Minorista,V0010,Ing. Raúl Casárez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,294,1340.61
+29/09/2022,C0097,Ricardo Joaquín Aguayo Frías,Minorista,V0006,Esmeralda Segovia,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,101,88.74
+27/05/2018,C0006,Fabiola Zarate,Minorista,V0007,Asunción Zeferino Bravo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,232,269.14
+14/05/2019,C0050,Mtro. Eduardo Jimínez,Mayorista,V0010,Dr. Darío Puga,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,10,970.84
+11/05/2024,C0001,Sr(a). Gabriel Heredia,Minorista,V0005,Mtro. Cecilia Montemayor,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,19,1345.31
+02/02/2021,C0006,Fernando Aponte,Minorista,V0001,Karina Mateo de la Rosa,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,49,1247.33
+08/10/2020,C0039,Lic. Cristal Godínez,Minorista,V0006,Cristobal Leyva,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,41,841.33
+26/06/2022,C0079,Mtro. Yeni Aguilera,Mayorista,V0007,Rodolfo Adán Velasco,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,253,1275.28
+Z6/07/2018,C0016,Yeni Delia Peralta,Minorista,V0010,René Cardenas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,115,86.03
+07/11/2019,C0042,Graciela Carlota Ureña,Minorista,V0004,Margarita Rosario Godoy,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,98,1090.3
+21/11/2019,C0069,Miriam Aldonza Sanches,Mayorista,V0001,Lic. Armando Godoy,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,57,86.29
+21/12/2018,C0034,Camilo Sanabria Villa,Minorista,V0010,Guadalupe Leonor de la Torre Pedraza,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,358,267.95
+29/02/2024,C0059,Alta  Gracia Herrera,Mayorista,V0003,Modesto José Montes,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,386,882.43
+22/08/2023,C0053,José Emilio Cardona Almanza,Minorista,V0002,Rocío Gaytán,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,296,724.72
+01/03/2022,C0036,José Eloisa Ceja,Minorista,V0008,Ing. Humberto Caldera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,136,1152.81
+03/04/Z018,C0046,Laura Zepeda,Mayorista,V0004,Armando Cortés Murillo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,39,1458.07
+05/10/2019,C0086,Helena Arcelia Mondragón,Mayorista,V0008,Rufino Cardenas,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,250,170.23
+24/09/2023,C0076,Claudio Alma Segovia Baeza,Minorista,V0005,Porfirio Linda Mata Collado,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,336,243.69
+02/06/2018,C0017,Sessa Elsa Tórrez Bravo,Mayorista,V0006,Lucía Altamirano Lerma,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,445,936.41
+01/12/2019,C0052,Micaela Covarrubias,Mayorista,V0002,Emilio Fuentes Alcala,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,85,1034.11
+17/10/2019,C0074,Abigail Leonor Fonseca,Mayorista,V0003,Magdalena Espino Nava,AC00004,Vino Gato Blanco,CREM HELADO,Ninguna,S0001,Sucursal Norte,Metropolitana,Guatemala,382,178.65
+15/07/2019,C0024,Mariano Farías,Minorista,V0001,Francisca Zoé Arellano Rael,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,181,409.38
+26/05/2021,C0011,Ing. Mariana Casas,Minorista,V0007,Micaela Mauricio Heredia,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,204,760.75
+15/03/2022,C0007,Gonzalo Griego Valentín,Minorista,V0005,Abril Carmona,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,26,978.2
+25/05/2023,C0055,Gonzalo Modesto Sauceda Pichardo,Mayorista,V0005,Sr(a). Emiliano Garrido,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,91,897.16
+31/12/2023,C0064,Mtro. Ramiro Escobar,Minorista,V0002,Amador Carolina Batista Tijerina,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,331,384.68
+11/01/2022,C0015,Ramiro Olivia Garibay,Mayorista,V0001,Ing. Raúl Colunga,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,123,112.78
+30/06/2020,C0029,Lic. Diana de la Crúz,Minorista,V0007,Patricia García,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,113,1104.88
+26/10/2020,C0035,Sr(a). Reynaldo Gastélum,Minorista,V0004,Flavio Orta,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,178,960.8
+19/02/2023,C0037,Camila Vanesa Crespo,Mayorista,V0002,Salvador Conchita Gutiérrez Pichardo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,379,468.41
+27/08/2022,C0031,Jacinto Yeni Polanco Baeza,Mayorista,V0006,Juan Carlos Suárez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,86,293.21
+03/08/2022,C0019,Sr(a). Arcelia Orta,Mayorista,V0008,Socorro Alfonso Granado Rodríquez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,11,278.61
+03/02/2024, C0010 ,Andrea Lilia de la O,Mayorista,V0001,Sr(a). Olivia Sánchez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,497,718.64
+28/11/2020,C0061,Linda Flórez,Mayorista,V0001,Lic. Ricardo Valenzuela,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,428,354.01
+16/10/2020,C0097,Horacio Daniel Velasco,Mayorista,V0002,Aida José Luis Murillo Garrido,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,412,1108.24
+10/04/2024,C0095,Frida Menchaca Zamora,Minorista,V0009,Lorenzo Heredia González,AC00003,QUESO CAMEMBERT,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,130,555.97
+02/08/2020,C0039,Nadia Henríquez González,Minorista,V0009,Cristobal Modesto Polanco Valle,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,58,415.86
+15/08/2019,C0082,Rafaél Oquendo,Mayorista,V0003,Leonor Marcela Borrego,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,338,1491.22
+08/04/2022,C0004,Leticia Karina Casillas Cabán,Mayorista,V0010,Angélica Leonel Quintana Balderas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,185,321.37
+11/02/2019,C0049,Eduardo Eugenio Zavala,Mayorista,V0005,Magdalena Manuel Chapa,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,491,1316.0
+25/03/2024,C0087,Sr(a). Jorge Gollum,Minorista,V0006,Mauro Centeno,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,484,1491.01
+08/04/2021,C0006,José Batista de Anda,Minorista,V0010,Marcela Virginia Munguía,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,408,690.72
+29/05/2023,C0045,Berta José Aguayo,Minorista,V0002,René Fajardo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,475,1033.01
+02/01/2020,C0020,Augusto Irene Monroy,Minorista,V0010,Ing. Jorge Leal,AC00005,SERVILLETAS FAMILIA MAX,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,156,737.93
+17/11/2022,C0002,Virginia Indira Chávez,Minorista,V0001,Adalberto Mateo Valladares Gastélum,AC00002,CERVEZA HOFBRAU MUNCHEN,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,423,895.71
+26/07/2018,C0001,Dr. Concepción Reyna,Minorista,V0006,Gustavo Elsa Pichardo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,26,388.38
+05/11/2024,C0037,Darío Julio Acevedo Mojica,Mayorista,V0002,Uriel Leonardo Porras Espinal,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,74,1493.93
+22/12/2023,C0075,Gregorio Casares,Mayorista,V0005,Sr(a). Jonás Valle,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,243,1400.41
+30/10/2021,C0087,Raquel Reséndez,Minorista,V0007,Linda Quiroz Velázquez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,458,402.97
+01/08/2022,C0040,Mtro. Óscar Pantoja,Mayorista,V0010,Anabel Manuel Esquivel,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,412,873.58
+28/12/2023,C0026,Lic. Abelardo Abrego,Minorista,V0003,Germán Lugo Guillen,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,155,467.92
+03/10/2019,C0081,Fidel Ilse Fierro Esquivel,Minorista,V0009,Dulce Ocasio Salinas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,401,1315.74
+01/01/2020,C0018,Sr(a). Helena Figueroa,Minorista,V0006,Sessa Vega Lemus,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,240,540.98
+12/10/2020,C0053,Dr. Reynaldo Salinas,Minorista,V0001,Maximiliano Avilés,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,491,1153.65
+25/05/2019,C0018,José Bruno Vélez,Minorista,V0004,Jos Benavides,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,66,937.02
+20/03/2024,C0038,Eugenia Mota,Mayorista,V0007,Francisco Javier Emilia Linares,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,344,23.84
+16/07/2023,C0067,Sessa Matías Berríos,Minorista,V0001,Rosario Arcelia Balderas Mojica,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,139,1247.39
+04/12/2022,C0043,Sr(a). Anabel Vergara,Mayorista,V0005,Manuel Mendoza,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,354,-506.99
+13/04/2020,C0075,Mauricio Eloy Niño,Mayorista,V0004,Bernardo Enrique Treviño,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,288,1114.53
+15/04/2019,C0029,Manuel Alarcón,Mayorista,V0005,Rosalia Beatriz Villagómez,AC00006,Vino espumoso Rothberg,SINFONIA,Ninguna,S0003,Sucursal Este,Nororiente,Zacapa,369,1483.9
+08/06/2021,C0080,Marcos Jorge Gaytán,Mayorista,V0002,Sr(a). Guillermo Barela,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,79,911.63
+20/01/2024,C0013,Arturo Tovar,Mayorista,V0004,Esteban Narváez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,13,1251.6
+26/12/2019,C0008,Delia Arriaga,Mayorista,V0005,Verónica Ponce Olmos,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,95,1233.1
+28/01/2018,C0070,Espartaco Gonzalo Mena,Minorista,V0010,Fabiola Timoteo Estévez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,440,992.37
+05/09/2024,C0019,Ing. Jesús Rodrígez,Mayorista,V0003,Dr. Benito Ozuna,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,88,774.6
+30/08/2021,C0026,Israel Romero,Minorista,V0008,Reina Alta  Gracia Noriega,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,342,163.53
+22/04/2020,C0048,Omar Alfredo Almaraz,Minorista,V0007,Blanca Salgado Chávez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,238,634.09
+04/09/2019,C0004,Ofelia Silvano Corral Chacón,Minorista,V0008,Estela Silvano Valle Candelaria,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,6,-877.1
+19/01/2022,C0085,María Cristina Víctor Candelaria,Minorista,V0001,Guillermina Uriel Mateo Gómez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,240,1325.4
+02/08/2019,C0002,Octavio Virginia Arce,Mayorista,V0006,María Luisa Jacobo Carrillo Soria,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,179,1355.29
+11/07/2021,C0066,Gustavo Cristal Sisneros Villalobos,Mayorista,V0003,Dolores Leticia Flórez Armenta,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,181,989.06
+06/06/2020,C0059,Alonso Menchaca,Mayorista,V0005,Ing. Ramón Cedillo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,473,599.98
+01/10/2022,C0083,María Cristina Anabel Aguilar,Minorista,V0007,Benjamín Torres,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,295,1067.12
+26/07/2023,C0085,Antonio Claudio Quezada Terán,Minorista,V0003,Anabel Natividad Carrero Candelaria,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,302,1433.46
+05/11/2021,C0080,Enrique María Feliciano Báez,Minorista,V0002,Sr(a). Alicia Cotto,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,437,1103.32
+05/07/2021,C0086,Alfonso Tijerina,Mayorista,V0008,Ing. Arturo Orta,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,166,1143.47
+08/08/2024,C0094,Sr(a). Georgina Garibay,Mayorista,V0002,Sr(a). Ernesto Preciado,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,387,1460.38
+11/05/2021,C0008,Amalia Elisa Cepeda Tovar,Minorista,V0002,Sandra Lozano,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,227,1148.58
+15/10/2022,C0004,Barbara Caldera,Mayorista,V0006,Lic. Araceli Arreola,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,194,212.83
+03/01/2024,C0072,Ing. José Manuél Murillo,Mayorista,V0004,Elvia Andrea Peres,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,225,1023.09
+25/12/2021,C0095,Zoé Úrsula Quintana Valadez,Mayorista,V0007,Paola Castro,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,45,879.43
+09/08/2019,C0086,Ángel Loya de la Fuente,Mayorista,V0004,Lourdes Homero Monroy,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,458,22.78
+21/04/2021,C0073,Andrés Ávila,Mayorista,V0006,Sergio Claudia Rivas Nieto,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,98,1251.12
+03/06/2021,C0061,Rosa Robles,Minorista,V0006,Ing. Reina Saucedo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,411,114.72
+28/07/2022,C0049,Juan Rosa Peralta,Mayorista,V0010,Horacio Pantoja,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,401,783.11
+30/08/2022,C0064,Sr(a). Tomás Lozada,Mayorista,V0001,Luis Manuel Orellana Meléndez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,12,347.67
+20/07/2020,C0033,Lic. Diana Maya,Minorista,V0006,Wilfrido Dávila,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,496,442.78
+16/02/2019,C0031,Lic. Soledad de la Fuente,Minorista,V0007,Araceli Amador Posada,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,280,1050.81
+24/02/2023,C0061,Alicia Carla Salazar Valencia,Minorista,V0001,Margarita Carrillo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,216,402.41
+07/07/2021,C0098,Rafaél Luisa Salas,Mayorista,V0003,Lic. Pascual Olivo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,474,1139.66
+04/05/2022,C0008,Silvano Reynaldo Medrano Garza,Mayorista,V0008,José Emilio Jacobo Rodarte Cervantes,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,178,1471.87
+13/10/2019,C0077,Luis Tamayo,Mayorista,V0009,Ing. Reina Galván,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,139,1089.14
+10/05/2021,C0064,Josefina Irizarry,Mayorista,V0006,Aldonza Caraballo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,156,1175.59
+21/12/2020,C0030,Aida Menéndez Jasso,Mayorista,V0001,Aurelio Guillermina Alvarado,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,274,918.09
+09/09/2018,C0088,Fabiola Yuridia Bonilla,Mayorista,V0009,Guillermina Genaro Altamirano Guerra,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,199,1152.04
+28/12/2024,C0056,Irene Rosales,Minorista,V0009,Silvano Carlos Rodríquez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,225,190.22
+17/04/2022,C0048,Dr. Sara Quiñónez,Minorista,V0004,Raúl Marcos Aparicio,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,471,101.01
+26/09/2020,C0076,Sr(a). Olga Salcedo,Mayorista,V0004,Asunción Carlos Segovia,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,411,37.12
+31/12/2018,C0008,Dulce Gallardo Saiz,Mayorista,V0001,Karina Rodrigo Piña Granados,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,93,434.66
+08/03/2023,C0078,Elias Luis Manuel Urrutia Armenta,Mayorista,V0005,Amanda Georgina Olvera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,246,991.51
+30/10/2019,C0010,Sr(a). Amelia Sepúlveda,Minorista,V0009,Sessa Mojica,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,362,1106.8
+04/01/2024,C0029,Teresa Soledad Gálvez,Minorista,V0005,Jaime Isabela Gurule Cadena,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,445,985.66
+18/09/2020,C0035,Lucía Grijalva Anguiano,Minorista,V0009,Sara Lemus Covarrubias,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,28,529.75
+12/07/2021,C0080,Ing. José María Tamez,Minorista,V0005,Mtro. Esteban Jurado,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,467,218.64
+21/01/2018,C0030,Camila Humberto Segura Quiñones,Minorista,V0009,Homero Armas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,191,1091.49
+24/12/2020,C0005,Anel Mario Verduzco Avilés,Mayorista,V0008,Lic. Luis Miguel Muro,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,488,184.64
+05/01/2019,C0005,Raquel Helena Godínez,Minorista,V0005,Rafaél Robledo Mascareñas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,154,1243.36
+30/05/2021,C0036,Julia Micaela Perales,Minorista,V0008,Dr. Dalia Lugo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,197,674.37
+04/02/2023,C0049,Jaime Alicia Vanegas Lara,Mayorista,V0007,Tania Cristobal Varela Marroquín,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,339,468.14
+31/07/2021,C0045,Alejandro Arredondo,Mayorista,V0010,Claudia José María Mesa Zelaya,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,415,1133.68
+24/08/2023,C0004,Eloisa Porfirio Lerma Riojas,Minorista,V0010,José Emilio Niño Pedroza,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,401,1097.9
+25/09/2022,C0008,Abril Lerma Acosta,Mayorista,V0009,Jonás Arguello,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,440,1486.47
+10/11/2024,C0055,Ing. Felipe Rodríguez,Minorista,V0003,Hilda Díaz,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,382,1489.03
+25/01/2020,C0002,Sr(a). Alta  Gracia Verduzco,Minorista,V0005,Francisco Javier Luis Jimínez Pelayo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,395,821.06
+07/08/2018,C0051,Yeni Anel Cordero Quintanilla,Mayorista,V0010,Emiliano Montañez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,138,993.96
+20/06/2020,C0099,Ariadna Madrigal Olivárez,Mayorista,V0002,Ing. Jorge Rojas,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,429,407.81
+05/06/2018,C0060,Estela Carla Olivo Muñoz,Mayorista,V0008,Reynaldo Holguín Sanches,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,19,1449.34
+24/02/2021,C0072,Lic. Aldonza Torres,Mayorista,V0007,Martín Arturo Alarcón Díaz,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,142,1347.11
+09/12/2019,C0009,Mtro. Manuel Campos,Minorista,V0003,Dr. Zeferino de León,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,133,1305.55
+22/06/2018,C0081,Ing. Citlali Concepción,Mayorista,V0003,Sr(a). Aida Meza,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,120,-184.95
+27/09/2018,C0065,Marisol Quiñones Carrera,Minorista,V0010,Julio Amelia Franco,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,284,-1080.28
+13/06/2024,C0034,Magdalena Pilar Fernández Toro,Minorista,V0001,Amanda Lerma,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,277,1081.7
+17/03/2023,C0045,Marisol Marroquín,Mayorista,V0002,Ariadna Pascual Acuña Tejada,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,58,773.89
+28/12/2021,C0042,Dr. Miguel Ángel Velasco,Minorista,V0007,Hermelinda Cristina Casanova,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,-449,435.38
+13/12/2021,C0047,Lourdes Sisneros Garay,Minorista,V0007,Mtro. Zeferino Hernádez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,241,1414.58
+14/11/2018,C0004,Alvaro Casares,Mayorista,V0006,Soledad María José Miramontes Limón,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,477,237.84
+01/11/2023,C0014,Graciela Anabel Sepúlveda Gómez,Mayorista,V0006,Dr. Miguel Ángel Aguirre,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,482,334.08
+06/06/2021,C0005,Agustín Ricardo Valdivia Alvarez,Mayorista,V0007,Ilse Carrión Vargas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,490,129.81
+02/05/2020,C0029,Lic. María Cristina Orellana,Minorista,V0009,Dr. Mariano Rodríquez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,434,1319.54
+17/07/2021,C0078,Sandra Salazar,Minorista,V0009,Reynaldo Madrid Saavedra,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,163,414.74
+22/11/2018,C0038,Dulce María Camilo de la Crúz,Mayorista,V0006,Lic. Teodoro Bustamante,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,119,691.89
+03/08/2018,C0015,María Cristina María Luisa Zelaya Bernal,Mayorista,V0008,Virginia Silvia Lira,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,186,133.34
+06/03/2021,C0010,Amalia José Eduardo Morales,Minorista,V0008,Ing. Minerva Hidalgo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,230,1182.66
+16/10/2020,C0017,Rufino Arredondo,Mayorista,V0007,Ariadna Concepción,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,311,401.51
+26/07/2020,C0041,Norma Piña Linares,Mayorista,V0002,Wilfrido Soledad Alcala,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,259,1475.12
+06/09/2024,C0081,Vanesa Martínez,Mayorista,V0003,Mtro. Noemí Nieves,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,86,194.37
+21/08/2018,C0071,Estefanía Valdez,Minorista,V0002,Mtro. Amador Domínguez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,427,655.66
+06/04/2022,C0010,José Luis Carlota García Arreola,Mayorista,V0009,Juan Carlos Linda Urías Dávila,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,463,642.2
+16/08/2019,C0090,Clemente Uriel Nájera Salcedo,Mayorista,V0005,Alberto Rebeca Portillo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,460,1239.7
+09/08/2018,C0078,Daniela Regalado Vallejo,Mayorista,V0001,Isaac Andrés Aguirre,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,487,681.61
+10/12/2018,C0058,Mtro. Evelio Caraballo,Minorista,V0005,Alfonso Violeta Rojas Arce,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,376,287.42
+09/02/2020,C0066,Dr. Cecilia Aguilera,Mayorista,V0003,Joaquín Alvaro Longoria Linares,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,346,979.37
+21/01/2021,C0057,Martín Ana María Rodarte,Mayorista,V0009,Flavio José Manuél Viera Herrera,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,484,1162.91
+18/11/2023,C0064,Violeta Terrazas Villarreal,Minorista,V0001,Pascual Ulloa Valencia,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,147,494.36
+05/02/2021,C0023,Jacobo Ángela Chacón Arce,Mayorista,V0001,Angélica Anguiano Montalvo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,221,785.92
+22/12/2024,C0079,Guillermo Santiago Tórrez,Minorista,V0002,Ing. Sergio Bustos,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,85,191.05
+22/08/2019,C0057,Santiago Hidalgo Campos,Mayorista,V0003,Micaela Grijalva,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,311,1133.9
+26/06/2018,C0086,Luz Carolina Mejía Gurule,Minorista,V0003,Laura Concepción Corral,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,283,1260.6
+17/03/2019,C0004,Arturo Aldonza Adame Becerra,Mayorista,V0009,Rodrigo Lilia Piña,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,4,740.22
+22/10/2022,C0048,Gerardo Cortés,Mayorista,V0005,Estefanía Juana del Río Lucio,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,375,675.56
+20/02/2023,C0059,Socorro Olga Sierra Peres,Minorista,V0002,Jerónimo Raquel Cruz Cadena,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,228,1334.99
+06/09/2020,C0012,Jerónimo Marcos Rivas,Mayorista,V0005,Luisa Frida Olivo Cano,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,496,540.28
+26/09/2019,C0029,Emilio Andrea Salas Trujillo,Mayorista,V0006,Ing. Dulce María Rodrígez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,142,688.39
+19/06/2018,C0087,Asunción Balderas,Mayorista,V0006,Débora Bernabé Viera Solorio,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,52,1399.57
+04/11/2023, C0041 ,Rubén Eugenio Ávila Espinal,Mayorista,V0009,Fidel Guadalupe Zarate López,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,486,957.23
+30/01/2022,C0076,Miguel Madrigal Jurado,Minorista,V0004,Eduardo Úrsula Cordero,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,136,713.12
+01/08/2021,C0024,Ing. Pedro Villanueva,Minorista,V0005,Elsa Díaz,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,326,1315.66
+07/04/2022,C0093,María Cristina Montaño Montoya,Mayorista,V0001,Ramón Aldo Ríos Montenegro,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,252,843.24
+15/06/2019,C0023,Luis Armando Quiñones Navarro,Mayorista,V0007,Luis Eugenio Mena de la Garza,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,315,579.73
+18/05/2020,C0082,Jorge Luis Rincón Calderón,Minorista,V0008,José Manuél Morales,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,450,460.65
+09/07/2022,C0038,Mtro. Carlos Véliz,Minorista,V0008,Anel Ilse Ramírez Dueñas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,307,545.33
+10/10/2023,C0013,José Eduardo Solís,Mayorista,V0002,Beatriz Robledo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,497,679.05
+16/08/2024,C0055,Lic. Sergio Madera,Mayorista,V0003,Jorge Luis Paz,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,339,183.6
+22/09/2022,C0091,Laura Isabela Alba,Mayorista,V0008,Adela Esther Apodaca,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,352,363.77
+20/10/2024,C0065,Ing. Ricardo Fierro,Mayorista,V0007,Rocío Eugenia Madrigal Lebrón,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,134,1017.36
+31/10/2020,C0057,Adalberto Cadena Garza,Minorista,V0007,Ing. Jonás Mendoza,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,138,735.98
+17/03/2020,C0082,Flavio Aguayo Ojeda,Mayorista,V0005,Eloisa Héctor Menchaca Roldán,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,114,865.17
+23/09/2021,C0027,Silvia Emilio Mateo Rodríguez,Mayorista,V0010,María Cristina Zedillo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,67,-913.37
+04/06/2020,C0003,Asunción Escamilla Coronado,Minorista,V0002,Lic. Rosario Dávila,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,468,538.76
+06/02/2018,C0009,Sr(a). Susana Henríquez,Mayorista,V0009,Lorena Montenegro Botello,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,275,309.68
+22/03/2018,C0069,Dr. Rodolfo Saldivar,Minorista,V0004,Indira Lorenzo Arevalo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,467,570.21
+01/08/2019,C0071,María Luis Manuel Altamirano,Mayorista,V0001,Susana Caballero,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,387,1411.43
+29/09/2022,C0051,Porfirio Jorge Luis Carrera de la Crúz,Minorista,V0001,Gerardo Frida Garibay Sierra,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,155,51.0
+26/03/2023,C0089,Marisol Marín Gil,Mayorista,V0001,Camilo Frida Barrera Lovato,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,417,1179.32
+03/02/2024,C0017,Marco Antonio Andrés Aguilar Orellana,Minorista,V0002,Carlota Amanda Maldonado Sepúlveda,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,259,1087.34
+25/04/2019,C0054,Mtro. Alfonso Velásquez,Mayorista,V0001,Virginia Mayte Mondragón,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,49,1107.77
+07/09/2019,C0025,Ruby María Teresa Laboy,Minorista,V0006,Pascual Lucas Monroy Cadena,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,155,421.96
+13/06/2024,C0034,Hugo Matos Sánchez,Minorista,V0007,Hernán Mitzy Matos Valladares,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,48,345.05
+11/08/2021,C0036,Zacarías Rosa Lomeli,Minorista,V0005,Verónica Horacio Arevalo López,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,196,40.56
+02/09/2019,C0051,Martín Ruiz Palomino,Minorista,V0009,Bruno Reynoso,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,232,347.73
+30/06/2018,C0051,Wilfrido Jorge Luis Echeverría,Mayorista,V0008,Ángel Zarate,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,289,176.79
+31/07/2018,C0019,Luz Prieto,Mayorista,V0002,Alfredo Wendolin Rascón,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,107,1299.27
+22/05/2022,C0032,Mariano Garrido Sierra,Mayorista,V0003,Oswaldo Liliana Griego,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,268,1088.7
+16/09/2018,C0030,Miriam Menchaca Hinojosa,Mayorista,V0008,Adriana Coronado,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,160,1114.66
+02/10/2019,C0005,Luisa Francisco Cotto Cotto,Minorista,V0010,Florencia Arellano,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,447,23.27
+21/02/2023,C0097,Humberto Varela Segura,Minorista,V0009,Esther Caridad Rocha Lomeli,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,492,983.23
+29/08/2019,C0091,Mariano Carreón,Minorista,V0009,Daniel Cardenas Bustos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,472,170.99
+26/04/2023,C0049,Roberto Socorro Cortez Vélez,Mayorista,V0001,Aldo Rufino Almanza Zamudio,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,86,308.09
+28/05/2019,C0015,Indira Velasco,Mayorista,V0007,Felix Blanca Botello,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,321,1207.68
+14/08/2023,C0096,Miriam Josefina Rico Miranda,Minorista,V0007,Nicolás Rosario Abrego,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,61,661.69
+12/07/2021,C0087,Espartaco Adalberto Puente,Minorista,V0009,Eloisa Caraballo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,289,980.58
+22/10/2024,C0067,Bernardo Solorio,Mayorista,V0010,Isabela Dulce María Concepción Peña,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,266,912.71
+02/10/2018,C0027,Sr(a). Luz Morales,Minorista,V0003,Ing. Carlota Dueñas,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,6,486.77
+11/10/2023,C0061,Eduardo Rangel Carrión,Mayorista,V0001,Esperanza Joaquín Reynoso,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,103,1045.66
+22/10/2021,C0043,Armando Solorio Vallejo,Mayorista,V0001,Lic. Verónica Quiñones,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,305,247.33
+24/11/2020,C0072,Teresa Hidalgo Solorzano,Mayorista,V0006,Sr(a). Hilda Archuleta,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,476,301.07
+15/09/2021,C0055,Samuel Ariadna Verdugo Acevedo,Minorista,V0006,Karla Hernández,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,479,393.3
+12/09/2022,C0085,Cornelio Mauricio Campos Menéndez,Mayorista,V0002,Rosario Meza,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,53,1100.03
+20/08/2020,C0034,Patricio Esperanza García,Mayorista,V0003,Maximiliano Orozco Barajas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,170,869.85
+02/02/2024,C0078,Catalina Gabino Munguía Loera,Minorista,V0010,Linda Soledad Rivera Aguilera,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,108,264.63
+Z1/01/2020,C0028,Gustavo Carrero Pedroza,Mayorista,V0010,Dr. Felix Valles,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,85,721.06
+19/09/2021,C0007,Zacarías Matos Rolón,Mayorista,V0009,Timoteo Rafaél Rico,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,341,715.46
+09/03/2019,C0098,Helena Baca,Mayorista,V0004,Caridad Miriam Ponce Heredia,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,194,1164.27
+27/06/2019,C0046,Francisco Javier Susana Apodaca,Minorista,V0009,Violeta Flores Rolón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,453,913.99
+23/09/2023,C0022,Maximiliano Ordóñez,Minorista,V0003,Perla Guajardo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,251,1047.22
+12/02/2024,C0016,Arcelia Malave,Minorista,V0006,Israel Espinoza Espinoza,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,444,558.05
+20/02/2018,C0086,Bernardo Ariadna Vargas Montoya,Minorista,V0007,Rosalia Guajardo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,196,570.7
+31/12/2019,C0002,Angélica Silvia Bañuelos,Mayorista,V0008,Sr(a). Margarita Leal,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,3,885.49
+15/02/2019,C0048,Sr(a). Silvano Aragón,Minorista,V0009,Gonzalo José María Almonte Paredes,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,18,976.12
+05/10/2023,C0051,Roberto Correa Gastélum,Mayorista,V0005,Amador Cornejo Rolón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,498,-864.69
+14/07/2022,C0061,Abel Carlota Zamora Arevalo,Minorista,V0008,Elias Miramontes Anguiano,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,384,1314.28
+17/02/2021,C0014,Isabela María Luisa Miranda,Mayorista,V0006,Santiago Orta,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,362,1108.25
+11/07/Z022,C0017,Dr. José Luis del Valle,Mayorista,V0007,Patricia Aldo Crespo,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,228,961.66
+05/12/2020,C0070,Lic. Leticia Arteaga,Minorista,V0004,Karla Esperanza Huerta,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,171,1258.35
+07/02/2019,C0041,Ángela Tamez Galarza,Mayorista,V0010,Jesús Almaraz Galindo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,265,36.04
+10/04/2023,C0054,Sr(a). Martín Monroy,Mayorista,V0002,Hernán Delgadillo Rodríguez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,374,410.95
+14/01/2019,C0006,Inés Mauricio Perales,Minorista,V0010,Bernabé Díaz Olmos,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,89,958.42
+02/04/2021,C0001,Nelly Avilés,Minorista,V0005,Mitzy Lucio Benítez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,61,522.06
+10/03/2020,C0090,Rafaél Longoria Ocampo,Mayorista,V0010,Lorena Dulce María Miranda Saldivar,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,60,1378.25
+28/04/2022,C0012,Evelio Rufino Guerrero,Mayorista,V0006,Abraham Ávalos Solís,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,393,-266.46
+01/02/2019,C0048,Liliana Antonia Madrigal,Minorista,V0002,Abel Rascón Caballero,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,158,1258.4
+12/11/2019,C0025,Dr. Oswaldo Olmos,Mayorista,V0005,Héctor Loya,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,362,441.31
+09/08/2021,C0073,Ramón Aguirre Urías,Minorista,V0007,Diego Aldonza Benavídez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,140,1327.1
+07/07/2023,C0038,María Elena Claudia Ibarra Lerma,Minorista,V0008,Salma Agustín Guerra,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,251,542.4
+24/02/2021,C0099,Dr. Sonia Zamudio,Minorista,V0003,Mtro. Elvira Sierra,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,80,813.85
+13/08/2019,C0090,Jonás Rascón Mena,Minorista,V0006,Elvira Gómez,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,107,523.14
+24/05/2024,C0071,Ofelia Segovia,Minorista,V0002,Fidel Ceballos Mesa,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,133,339.11
+27/11/2018,C0015,Delia Yuridia Nieves Zambrano,Mayorista,V0008,Julio César Carrasco Herrera,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,301,494.64
+23/07/2019,C0085,Dr. Úrsula Olmos,Mayorista,V0006,Yeni Magdalena Perales,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,323,547.94
+17/08/2021,C0021,Lic. Roberto Rodríquez,Minorista,V0008,Gilberto Morales,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,332,1355.93
+20/05/2019,C0046,Sr(a). Eva Sierra,Minorista,V0003,Germán Armas Herrera,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,386,47.3
+14/04/2023,C0059,Ing. Yeni Miranda,Minorista,V0007,Alfredo Trujillo,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,130,1089.21
+02/10/2020,C0062,Germán Cotto,Minorista,V0005,Dr. Sergio Raya,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,391,1403.11
+10/05/2024,C0014,Sergio Guzmán,Minorista,V0007,María Felipe Granados,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,304,57.4
+15/07/2020,C0039,Cecilia Lebrón Pizarro,Mayorista,V0010,Ernesto Leticia Calderón Tovar,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,340,509.72
+07/11/2021, C0012 ,Dalia Arroyo,Minorista,V0003,Magdalena Zavala,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,203,260.53
+01/09/2020,C0026,Uriel Enrique Gil Gastélum,Mayorista,V0005,Isaac Cornejo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,95,365.73
+28/08/2020,C0012,Julio Zelaya,Mayorista,V0003,Jesús Benjamín Maya Naranjo,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,3,723.86
+18/07/2022,C0061,Jesús Elvira Orta,Minorista,V0004,Lic. Gabriela Espinal,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,426,703.27
+28/07/2024,C0013,Roberto Gregorio Montemayor Batista,Minorista,V0003,Luis Miguel Adán Benítez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,205,1163.29
+17/02/2019,C0087,Lic. Isabel Montenegro,Minorista,V0010,Noelia Collado Matías,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,178,740.14
+23/03/2024,C0076,Modesto Valadez Abreu,Mayorista,V0004,Ing. Jacinto Maya,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,394,364.21
+14/03/2023,C0065,Margarita Esmeralda Benavídez Valdivia,Mayorista,V0010,Daniela Muro Sandoval,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,469,129.75
+01/10/2023,C0064,Dr. Araceli Zarate,Mayorista,V0001,Eloisa Amalia Blanco,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,223,152.88
+09/06/2022,C0024,Dolores Véliz Reséndez,Minorista,V0003,Bernardo Montes Cardenas,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,199,1017.78
+29/10/2024,C0034,Ariadna Zapata González,Minorista,V0003,Liliana Colón Urrutia,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,350,783.26
+22/02/2021,C0011,Silvia Tello,Minorista,V0002,Eduardo Sandoval Nieves,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,412,1213.27
+02/05/2024,C0017,Mercedes Alberto Jimínez Guillen,Minorista,V0008,Esparta Pedroza Sepúlveda,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,335,1440.48
+02/11/2024,C0099,Mtro. Camilo Suárez,Mayorista,V0005,Esperanza Ana Luisa Gallegos,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,380,956.66
+28/09/2021,C0058,Mitzy Alfonso Ozuna Hurtado,Minorista,V0008,Estela Karla Villanueva,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,433,809.51
+15/03/2024,C0023,Sr(a). Reynaldo Orta,Minorista,V0009,Jorge Luis Delia Abreu,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,77,25.33
+05/06/2024,C0091,Francisca Micaela Pacheco,Minorista,V0004,Clara Villa Flórez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,223,87.09
+03/11/2023,C0016,Sr(a). Abel Hinojosa,Minorista,V0008,Elsa Arevalo Casárez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,456,905.0
+21/09/2018,C0055,Renato Esmeralda Negrón Sanabria,Minorista,V0005,Israel Federico Lomeli Pedraza,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,92,450.46
+11/10/2020,C0058,Eloisa Flavio Camacho Gómez,Minorista,V0005,Paola Ruiz,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,306,180.85
+01/09/2021,C0069,Mercedes Alvaro Ybarra Partida,Minorista,V0004,Jerónimo Robledo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,274,155.44
+30/11/2021,C0082,Sr(a). Rosalia Yáñez,Minorista,V0007,Ing. Paulina Patiño,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,498,695.18
+19/09/2020,C0094,Josefina Altamirano,Minorista,V0001,Adela Teresa Prieto Salinas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,191,71.86
+12/04/2024,C0093,Mónica Patricia de la O,Mayorista,V0007,Gustavo Benjamín Cortés,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,173,1392.25
+22/03/2020,C0055,Alfonso Fernández Mondragón,Minorista,V0001,Minerva Velázquez Gaitán,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,370,984.55
+20/08/2019,C0056,Benito Mariano Gaitán Mercado,Mayorista,V0004,Gerardo Pantoja,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,156,929.14
+09/02/2019,C0032,Noemí Araceli Mora Lugo,Mayorista,V0006,Eugenia Soledad Jaimes,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,111,1144.67
+25/01/2021,C0096,Mtro. Rodolfo Sotelo,Mayorista,V0005,Lic. Jacobo Ozuna,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,310,607.03
+01/02/2023,C0037,Abril Fidel Borrego,Minorista,V0001,Antonio Zoé Cordero Mora,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,10,1176.35
+14/03/2024,C0036,Carlota Quiñones Arreola,Minorista,V0008,Sandra Israel Granados,AC00005,SERVILLETAS FAMILIA MAX,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,50,343.67
+10/12/2023,C0029,Ing. Cristobal Carbajal,Mayorista,V0010,Esmeralda Ramón Corral Lozano,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,302,639.84
+03/05/2022,C0070,Mtro. Mauro Rojas,Minorista,V0008,Emilio Nájera Olivares,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,176,520.79
+01/11/2022,C0057,Lucía Rosario Mena,Mayorista,V0008,Clara Briones Granados,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,108,805.38
+14/10/2024,C0050,Bruno Noelia Pineda Rodrígez,Minorista,V0007,Sr(a). Araceli Dueñas,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,324,737.51
+20/03/2022,C0011,Margarita Aguayo Ornelas,Mayorista,V0009,Daniela Evelio Garay Frías,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,150,1130.02
+07/05/2020,C0060,Miguel Caraballo Caldera,Mayorista,V0003,Olga Sessa Badillo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,320,537.17
+05/12/2019,C0098,Anel Ramírez Garza,Mayorista,V0005,Sr(a). Aurelio Moya,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,121,572.3
+11/05/2019,C0049,Paola Raúl Lovato,Mayorista,V0002,Mauro Salma Hernández Gutiérrez,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,109,1488.31
+27/07/2020,C0023,Sr(a). Débora Valadez,Mayorista,V0007,Irene Otero Caraballo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,181,1130.65
+19/02/2023,C0077,Alfredo Calvillo Esquivel,Minorista,V0006,Ing. Patricio Benítez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,341,1328.87
+25/05/2020,C0098,Cristobal Óliver Narváez,Minorista,V0009,Aida Bianca Almaraz Prado,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,116,1290.7
+01/12/2023,C0060,Dr. José Calderón,Minorista,V0008,Ing. Cecilia Orosco,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,205,443.29
+29/11/2019,C0043,Esther Fernando Alonzo Sierra,Minorista,V0003,Sr(a). Natividad Valenzuela,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,197,876.53
+24/05/2020,C0054,Lourdes Nelly Arellano,Minorista,V0004,Mariana Elvia Alejandro,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,317,347.93
+22/04/2022,C0065,Homero Serrano Briseño,Mayorista,V0010,Gabriel Esteban del Río Garica,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,485,48.91
+13/04/2024,C0022,Juana Marisela Ruelas,Minorista,V0002,Sr(a). José Padrón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,381,907.99
+09/02/2024,C0050,Débora Collado,Mayorista,V0003,Lic. Marisol Ybarra,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,371,1313.86
+02/01/2018,C0092,Leonor Magaña Sarabia,Mayorista,V0006,Socorro Rincón Jurado,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,34,1343.25
+12/06/2019,C0060,María Elena Girón,Minorista,V0004,Nelly María Teresa Ornelas,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,124,1198.18
+16/06/2023,C0065,Renato Blanco,Mayorista,V0010,Bianca Carlota Chavarría Carreón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,126,701.39
+18/09/2021,C0001,Jaqueline Balderas Centeno,Mayorista,V0007,Angélica Véliz,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,442,587.19
+23/11/2023,C0034,David Collado,Mayorista,V0010,Bianca Rojas Briseño,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0001,Sucursal Norte,Metropolitana,Guatemala,225,729.0
+01/12/2022,C0038,Ing. Sandra Saldivar,Minorista,V0001,María Luisa Nicolás Puente Arreola,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,367,1392.17
+29/01/2022,C0057,Gabriela Octavio Collazo,Minorista,V0002,Óscar Santiago,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,434,404.81
+02/08/2018,C0097,Ing. Leonor Pantoja,Mayorista,V0003,Lourdes Liliana Báez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,337,519.65
+19/01/2024,C0062,Margarita Eloy Barrios Aguilar,Mayorista,V0005,Agustín Jacinto Caldera Ramos,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,329,1045.17
+29/03/2019,C0091,Victoria Bonilla,Minorista,V0004,Augusto Fidel Aponte Segura,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,152,1038.45
+19/01/2022,C0058,Alfredo Tejada Mascareñas,Minorista,V0010,Micaela Gallardo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,390,222.93
+18/09/2024,C0004,Andrés Vega Anaya,Mayorista,V0006,José Carlos Hernán Ávalos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,366,447.46
+08/10/2019,C0021,Gustavo Castro,Minorista,V0008,Débora Julio César Cintrón Torres,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,345,452.9
+24/11/2019,C0089,Ing. Claudia Bueno,Mayorista,V0003,Javier Razo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,440,585.58
+17/08/2024,C0004,Estefanía Jaime Gaytán Garrido,Mayorista,V0010,Dr. Salvador Chacón,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,300,32.92
+14/09/2021,C0066,Alonso Margarita Sarabia Espino,Minorista,V0008,Mauricio Vallejo,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,498,526.16
+15/09/2019,C0065,Hernán Casárez,Minorista,V0009,Sr(a). César Yáñez,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,444,1390.23
+28/11/2024, C0068 ,Elias Marcos Rodríguez,Minorista,V0003,Alonso Campos,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,8,1008.09
+29/09/2021,C0040,Miguel Ángel Mario Sáenz Nájera,Mayorista,V0004,Ángel José Carlos Pérez Zaragoza,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,312,1170.35
+20/01/2024,C0084,Gregorio Limón Armas,Mayorista,V0006,Dulce Martínez Macías,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,292,1370.36
+27/07/2018,C0096,Sonia Gregorio Fernández,Mayorista,V0004,Noemí Benjamín Vergara,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,205,945.21
+27/11/2019,C0065,Lic. Vicente Batista,Mayorista,V0005,Sr(a). Wilfrido Alba,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,497,1199.91
+03/03/2024,C0067,Enrique Lozada,Mayorista,V0004,Natalia Munguía,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,354,1405.46
+28/08/2019,C0030,Zacarías Soledad de la Torre,Minorista,V0003,Estela Lucas Menéndez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0003,Sucursal Este,Nororiente,Zacapa,283,427.05
+22/12/2020,C0094,José María Laureano Tejada,Mayorista,V0003,Mariano Estela Marroquín,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,32,323.48
+14/03/2023,C0098,Claudio Jaime Nieves,Minorista,V0008,Wendolin Ofelia Leiva,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,164,1188.17
+10/11/2022,C0062,Rosario Mayte Ramos Ceballos,Mayorista,V0008,Enrique Correa Benítez,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,102,163.32
+18/05/2023,C0077,Úrsula Ariadna Guardado Galván,Minorista,V0005,Rodrigo Lucero Anaya,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,298,653.19
+29/01/2024,C0093,José Emilio Domínguez Lemus,Minorista,V0004,Asunción Cortés Castro,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,1,388.85
+13/03/2023,C0035,Leticia Arredondo Pedroza,Minorista,V0003,Natalia Jaramillo,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,264,436.38
+30/03/2023,C0034,René Anabel Porras Calvillo,Mayorista,V0006,Raquel Cristobal Mireles,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,321,668.47
+26/08/2023,C0024,Cristina Pedraza Niño,Minorista,V0001,Lorena Gaytán,AC00003,Queso Camembert,MONTICELLO,Ninguna,S0004,Sucursal Oeste,Occidente,Huehuetenango,254,257.25
+25/01/2019,C0087,Ilse Caridad Aragón de la Rosa,Minorista,V0002,Beatriz Jaime Aponte,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,327,1035.13
+01/06/2018,C0025,Minerva Reynaldo Enríquez Malave,Mayorista,V0004,Anabel Clara Hernádez,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,257,468.49
+10/12/2023,C0061,Rolando Héctor Flores,Mayorista,V0005,José Carlos Paredes,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,293,1012.75
+28/04/2018,C0025,Nelly Zamora Ávila,Minorista,V0003,Aldonza Rosalia Rocha,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,167,1435.71
+27/07/2024,C0084,Frida Martín Ramos,Minorista,V0005,Diana Mateo Gallegos,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,242,1402.48
+04/03/2024,C0048,María Luisa Benito Arenas,Mayorista,V0005,José David Esquibel de la O,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0003,Sucursal Este,Nororiente,Zacapa,425,1121.64
+15/10/2023,C0055,Dr. Javier Espino,Minorista,V0007,Citlali Anaya Camacho,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0004,Sucursal Oeste,Occidente,Huehuetenango,29,1453.49
+07/11/2023,C0018,Ángel Ozuna Molina,Minorista,V0005,Marisol Pascual Gonzales,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,107,998.15
+28/04/2024,C0048,Violeta Terán Montemayor,Mayorista,V0006,Luis Miguel Luis Manuel Quiroz Negrete,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,167,843.73
+22/05/2020,C0028,Socorro Pelayo,Minorista,V0005,Fidel Sanabria Abrego,AC00001,Gaseosa Postobon Uva,POSTOBON,Bebidas,S0001,Sucursal Norte,Metropolitana,Guatemala,125,253.22
+03/12/2019,C0093,Mtro. René Munguía,Minorista,V0001,Sr(a). Jorge Paz,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0004,Sucursal Oeste,Occidente,Huehuetenango,353,1440.2
+12/02/2023,C0032,Mtro. Olga Rico,Minorista,V0010,Sr(a). María Eugenia Soria,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,31,165.64
+19/04/2020,C0036,Bernabé Cano,Minorista,V0008,José Luis Samaniego Chavarría,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0001,Sucursal Norte,Metropolitana,Guatemala,242,214.41
+22/07/2019,C0042,Sr(a). César Ozuna,Minorista,V0003,Dr. Eloy Calvillo,AC00002,Cerveza Hofbrau Munchen,ZENU,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,294,311.99
+03/06/2023,C0032,Elena Eric Paz,Minorista,V0010,Genaro Tamez Bañuelos,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,286,803.58
+19/02/2018,C0003,Arcelia Preciado,Mayorista,V0002,Horacio Melgar Regalado,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0003,Sucursal Este,Nororiente,Zacapa,491,1282.35
+15/12/2024,C0058,Alicia del Río Carmona,Mayorista,V0003,Gloria Bernal,AC00003,Queso Camembert,MONTICELLO,Charcutería,S0004,Sucursal Oeste,Occidente,Huehuetenango,117,699.29
+17/05/2024,C0087,Germán Alfonso Carrero Ozuna,Minorista,V0005,Sr(a). Judith Salas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,72,192.0
+23/07/2023,C0051,Dr. Aurelio Pineda,Minorista,V0001,Ignacio Mariana Mascareñas,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,468,1484.62
+14/12/2023,C0073,Mtro. Leonel Castellanos,Minorista,V0001,Yeni Ana Luisa Henríquez,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0003,Sucursal Este,Nororiente,Zacapa,405,815.13
+11/12/2021,C0043,Soledad Citlali Espinal Batista,Mayorista,V0002,Rosa Raúl Zavala,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0001,Sucursal Norte,Metropolitana,Guatemala,499,844.06
+21/05/2021,C0021,Leonor Escamilla,Mayorista,V0010,Rocío Trinidad Iglesias Rael,AC00004,Vino Gato Blanco,CREM HELADO,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,385,123.53
+25/04/2023,C0036,Eloisa Curiel,Minorista,V0008,Emilia Adame Luevano,AC00006,Vino espumoso Rothberg,SINFONIA,Vinos y Licores,S0002,Sucursal Sur,Suroccidente,Quetzaltenango,334,505.69
+26/12/2019,C0074,Ing. Judith Valdés,Minorista,V0008,Violeta Julio César Carreón,AC00005,Servilletas Familia Max,ZORBA,Limpieza de cocina,S0004,Sucursal Oeste,Occidente,Huehuetenango,456,46.9
