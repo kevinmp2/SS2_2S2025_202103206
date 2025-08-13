@@ -1,11 +1,13 @@
-USE [SG-FOOD];
+USE [SG_Food];
 GO
 
 -- Tabla de Dimensión: Proveedor
 CREATE TABLE Proveedor (
-    CodProveedor NVARCHAR(10) PRIMARY KEY,
-    NombreProveedor NVARCHAR(100)
+    CodProveedor VARCHAR(200) PRIMARY KEY,
+    NombreProveedor VARCHAR(200)
 );
+
+SELECT * FROM Proveedor;
 
 -- Tabla de Dimensión: Cliente
 CREATE TABLE Cliente (
@@ -22,33 +24,37 @@ CREATE TABLE Vendedor (
 
 -- Tabla de Dimensión: Producto
 CREATE TABLE Producto (
-    CodProducto NVARCHAR(10) PRIMARY KEY,
-    NombreProducto NVARCHAR(100),
-    MarcaProducto NVARCHAR(50),
-    Categoria NVARCHAR(50)
+    CodProducto VARCHAR(200) PRIMARY KEY,
+    NombreProducto VARCHAR(200),
+    MarcaProducto VARCHAR(200),
+    Categoria VARCHAR(200)
 );
+
+SELECT * FROM Producto;
 
 -- Tabla de Dimensión: Sucursal
 CREATE TABLE Sucursal (
-    CodSucursal NVARCHAR(10) PRIMARY KEY,
-    NombreSucursal NVARCHAR(100),
-    Region NVARCHAR(50),
-    Departamento NVARCHAR(50)
+    CodSucursal VARCHAR(200) PRIMARY KEY,
+    NombreSucursal VARCHAR(200),
+    Region VARCHAR(200),
+    Departamento VARCHAR(200)
 );
 
+SELECT * FROM Sucursal;
+
+
 -- Tabla de Hechos: Compra
-CREATE TABLE Compra (
+CREATE TABLE Hecho_Compra (
     IdCompra INT IDENTITY(1,1) PRIMARY KEY,
-    Fecha DATE,
-    CodProveedor NVARCHAR(10),
-    CodProducto NVARCHAR(10),
-    CodSucursal NVARCHAR(10),
+    Fecha DATETIME,
+    CodProveedor VARCHAR(200),
+    CodProducto VARCHAR(200),
+    CodSucursal VARCHAR(200),
     Unidades INT,
-    CostoUnitario DECIMAL(18,2),
-    FOREIGN KEY (CodProveedor) REFERENCES Proveedor(CodProveedor),
-    FOREIGN KEY (CodProducto) REFERENCES Producto(CodProducto),
-    FOREIGN KEY (CodSucursal) REFERENCES Sucursal(CodSucursal)
+    CostoUnitario DECIMAL(10,2),
 );
+
+SELECT * FROM Hecho_Compra;
 
 -- Tabla de Hechos: Venta
 CREATE TABLE Venta (
