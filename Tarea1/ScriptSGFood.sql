@@ -11,16 +11,21 @@ SELECT * FROM Proveedor;
 
 -- Tabla de Dimensión: Cliente
 CREATE TABLE Cliente (
-    CodCliente NVARCHAR(10) PRIMARY KEY,
-    NombreCliente NVARCHAR(100),
-    TipoCliente NVARCHAR(20)
+    CodCliente VARCHAR(200) PRIMARY KEY,
+    NombreCliente VARCHAR(200),
+    TipoCliente VARCHAR(200)
 );
+
+
+SELECT * FROM Cliente;
 
 -- Tabla de Dimensión: Vendedor
 CREATE TABLE Vendedor (
-    CodVendedor NVARCHAR(10) PRIMARY KEY,
-    NombreVendedor NVARCHAR(100)
+    CodVendedor VARCHAR(200) PRIMARY KEY,
+    NombreVendedor VARCHAR(200)
 );
+
+SELECT * FROM Vendedor;
 
 -- Tabla de Dimensión: Producto
 CREATE TABLE Producto (
@@ -42,6 +47,14 @@ CREATE TABLE Sucursal (
 
 SELECT * FROM Sucursal;
 
+CREATE TABLE Producto_Venta (
+    CodProducto VARCHAR(200) PRIMARY KEY,
+    NombreProducto VARCHAR(200),
+    MarcaProducto VARCHAR(200),
+    Categoria VARCHAR(200)
+);
+
+SELECT * FROM Producto_Venta;
 
 -- Tabla de Hechos: Compra
 CREATE TABLE Hecho_Compra (
@@ -57,17 +70,13 @@ CREATE TABLE Hecho_Compra (
 SELECT * FROM Hecho_Compra;
 
 -- Tabla de Hechos: Venta
-CREATE TABLE Venta (
+CREATE TABLE Hecho_Venta (
     IdVenta INT IDENTITY(1,1) PRIMARY KEY,
-    Fecha DATE,
-    CodCliente NVARCHAR(10),
-    CodVendedor NVARCHAR(10),
-    CodProducto NVARCHAR(10),
-    CodSucursal NVARCHAR(10),
+    Fecha DATETIME,
+    CodCliente VARCHAR(200),
+    CodVendedor VARCHAR(200),
+    CodProducto VARCHAR(200),
+    CodSucursal VARCHAR(200),
     Unidades INT,
-    PrecioUnitario DECIMAL(18,2),
-    FOREIGN KEY (CodCliente) REFERENCES Cliente(CodCliente),
-    FOREIGN KEY (CodVendedor) REFERENCES Vendedor(CodVendedor),
-    FOREIGN KEY (CodProducto) REFERENCES Producto(CodProducto),
-    FOREIGN KEY (CodSucursal) REFERENCES Sucursal(CodSucursal)
+    PrecioUnitario DECIMAL(10,2),
 );
