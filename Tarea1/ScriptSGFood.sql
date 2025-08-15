@@ -7,6 +7,10 @@ CREATE TABLE Proveedor (
     NombreProveedor VARCHAR(200)
 );
 
+ALTER TABLE Proveedor 
+ADD CONSTRAINT FK_Proveedor_HechoCompra  
+FOREIGN KEY (CodProveedor) REFERENCES Hecho_Compra(CodProveedor);
+
 SELECT * FROM Proveedor;
 
 -- Tabla de Dimensión: Cliente
@@ -80,3 +84,5 @@ CREATE TABLE Hecho_Venta (
     Unidades INT,
     PrecioUnitario DECIMAL(10,2),
 );
+
+SELECT * FROM Hecho_Venta;
