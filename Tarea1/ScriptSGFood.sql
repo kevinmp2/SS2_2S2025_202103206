@@ -174,3 +174,71 @@ FULL OUTER JOIN
      GROUP BY YEAR(Fecha)) v
 ON c.Anio = v.Anio
 ORDER BY ISNULL(c.Anio, v.Anio);
+
+
+
+-- 2. Productos con pérdida (precio de venta menor al costo de compra)
+-- Identifica productos que generan pérdidas económicas
+
+
+
+-- 3. Top 5 productos más vendidos por unidades
+-- Determina los productos con mayor volumen de ventas
+
+SELECT TOP 5
+    p.CodProducto,
+    p.NombreProducto,
+    p.MarcaProducto,
+    p.Categoria,
+    SUM(v.Unidades) AS TotalUnidadesVendidas,
+    COUNT(*) AS NumeroTransacciones,
+    SUM(v.Unidades * v.PrecioUnitario) AS IngresoTotal
+FROM Producto p
+INNER JOIN Hecho_Venta v ON p.CodProducto = v.CodProducto
+GROUP BY p.CodProducto, p.NombreProducto, p.MarcaProducto, p.Categoria
+ORDER BY TotalUnidadesVendidas DESC;
+
+-- 4. Ingresos por región y año
+-- Evalúa el rendimiento financiero por región geográfica y temporal
+
+SELECT 
+    s.Region,
+    YEAR(v.Fecha) AS Anio,
+    COUNT(*) AS NumeroVentas,
+    SUM(v.Unidades) AS UnidadesVendidas,
+    SUM(v.Unidades * v.PrecioUnitario) AS IngresoTotal,
+    AVG(v.Unidades * v.PrecioUnitario) AS IngresoPromedioPorVenta
+FROM Sucursal s
+INNER JOIN Hecho_Venta v ON s.CodSucursal = v.CodSucursal
+GROUP BY s.Region, YEAR(v.Fecha)
+ORDER BY s.Region, Anio;
+
+
+-- Resumen por región (todos los años)
+SELECT 
+    s.Region,
+    COUNT(*) AS NumeroVentas,
+    SUM(v.Unidades) AS UnidadesVendidas,
+    SUM(v.Unidades * v.PrecioUnitario) AS IngresoTotal,
+    AVG(v.Unidades * v.PrecioUnitario) AS IngresoPromedioPorVenta
+FROM Sucursal s
+INNER JOIN Hecho_Venta v ON s.CodSucursal = v.CodSucursal
+GROUP BY s.Region
+ORDER BY IngresoTotal DESC;
+
+
+-- 5. Proveedores con mayor volumen de compras
+-- Reconoce a los proveedores estratégicos en función de unidades y costos totales
+
+SELECT 
+    pr.CodProveedor,
+    pr.NombreProveedor,
+    COUNT(*) AS NumeroCompras,
+    SUM(c.Unidades) AS TotalUnidadesCompradas,
+    SUM(c.Unidades * c.CostoUnitario) AS MontoTotalCompras,
+    AVG(c.Unidades * c.CostoUnitario) AS MontoPromedioPorCompra,
+    COUNT(DISTINCT c.CodProducto) AS ProductosDistintos
+FROM Proveedor pr
+INNER JOIN Hecho_Compra c ON pr.CodProveedor = c.CodProveedor
+GROUP BY pr.CodProveedor, pr.NombreProveedor
+ORDER BY TotalUnidadesCompradas DESC, MontoTotalCompras DESC;
