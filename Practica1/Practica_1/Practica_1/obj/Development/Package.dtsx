@@ -11,8 +11,8 @@
   DTS:LocaleID="3082"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="233"
-  DTS:VersionGUID="{0D37880A-6F47-4956-AA77-A5424A29A6BB}">
+  DTS:VersionBuild="243"
+  DTS:VersionGUID="{C62D6A61-6459-4C20-8D82-36D3C5CEF27F}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -318,15 +318,15 @@
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+      DTS:refId="Package.ConnectionManagers[Kev.SG_Food]"
       DTS:CreationName="OLEDB"
-      DTS:DTSID="{068E0256-2FF7-4BB1-AFC9-5D33243EE6B5}"
-      DTS:ObjectName="Kev\SQLEXPRESS.SG_Food">
+      DTS:DTSID="{640F645A-95E0-4219-9BE8-7F4DC16FB3DE}"
+      DTS:ObjectName="Kev.SG_Food">
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=Kev\SQLEXPRESS;Initial Catalog=SG_Food;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Package-{068E0256-2FF7-4BB1-AFC9-5D33243EE6B5}Kev\SQLEXPRESS.SG_Food;Auto Translate=False;" />
+          DTS:ConnectionString="Data Source=Kev;Initial Catalog=SG_Food;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Package-{640F645A-95E0-4219-9BE8-7F4DC16FB3DE}Kev.SG_Food;Auto Translate=False;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
   </DTS:ConnectionManagers>
@@ -2519,8 +2519,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -2678,8 +2678,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 1.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -2809,8 +2809,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 2.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -2968,8 +2968,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 3.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -3136,7 +3136,7 @@
                   dataType="System.Int32"
                   description="Especifica el modo utilizado para obtener acceso a la base de datos."
                   name="AccessMode"
-                  typeConverter="AccessMode">3</property>
+                  typeConverter="AccessMode">0</property>
                 <property
                   dataType="System.Boolean"
                   description="Indica si los valores proporcionados para columnas de identidad se van a copiar al destino. Si es False, los valores de las columnas de identidad se generan automáticamente en el destino. Solo se aplica si está activada la carga rápida."
@@ -3157,8 +3157,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 4.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -3303,8 +3303,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 5.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -3435,8 +3435,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 6.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -3595,8 +3595,8 @@
               <connections>
                 <connection
                   refId="Package\Tarea Flujo de datos\Destino de OLE DB 7.Connections[OleDbConnection]"
-                  connectionManagerID="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
-                  connectionManagerRefId="Package.ConnectionManagers[Kev\SQLEXPRESS.SG_Food]"
+                  connectionManagerID="Package.ConnectionManagers[Kev.SG_Food]"
+                  connectionManagerRefId="Package.ConnectionManagers[Kev.SG_Food]"
                   description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
                   name="OleDbConnection" />
               </connections>
@@ -13414,54 +13414,54 @@
               startId="Package\Tarea Flujo de datos\División condicional.Outputs[Registros Correctos]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada5]"
-              endId="Package\Tarea Flujo de datos\Unión de todo 1.Inputs[Entrada de Unión de todo 2]"
-              name="Salida de columna derivada"
-              startId="Package\Tarea Flujo de datos\Columna derivada 1.Outputs[Salida de columna derivada]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada4]"
-              endId="Package\Tarea Flujo de datos\Conversión de datos.Inputs[Entrada de conversión de datos]"
-              name="Salida de columna derivada"
-              startId="Package\Tarea Flujo de datos\Columna derivada 4.Outputs[Salida de columna derivada]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada3]"
               endId="Package\Tarea Flujo de datos\Conversión de datos 3.Inputs[Entrada de conversión de datos]"
               name="Salida de columna derivada"
               startId="Package\Tarea Flujo de datos\Columna derivada 4 1.Outputs[Salida de columna derivada]" />
             <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada1]"
-              endId="Package\Tarea Flujo de datos\Conversión de datos 1.Inputs[Entrada de conversión de datos]"
+              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada4]"
+              endId="Package\Tarea Flujo de datos\Unión de todo 1.Inputs[Entrada de Unión de todo 2]"
               name="Salida de columna derivada"
-              startId="Package\Tarea Flujo de datos\Columna derivada.Outputs[Salida de columna derivada]" />
+              startId="Package\Tarea Flujo de datos\Columna derivada 1.Outputs[Salida de columna derivada]" />
             <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada]"
+              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada3]"
+              endId="Package\Tarea Flujo de datos\Conversión de datos.Inputs[Entrada de conversión de datos]"
+              name="Salida de columna derivada"
+              startId="Package\Tarea Flujo de datos\Columna derivada 4.Outputs[Salida de columna derivada]" />
+            <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada1]"
               endId="Package\Tarea Flujo de datos\Conversión de datos 3 1.Inputs[Entrada de conversión de datos]"
               name="Salida de columna derivada"
               startId="Package\Tarea Flujo de datos\Columna derivada 3.Outputs[Salida de columna derivada]" />
             <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada2]"
+              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada]"
               endId="Package\Tarea Flujo de datos\Unión de todo 2.Inputs[Entrada de Unión de todo 1]"
               name="Salida de columna derivada"
               startId="Package\Tarea Flujo de datos\Columna derivada 2.Outputs[Salida de columna derivada]" />
             <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de columna derivada2]"
+              endId="Package\Tarea Flujo de datos\Conversión de datos 1.Inputs[Entrada de conversión de datos]"
+              name="Salida de columna derivada"
+              startId="Package\Tarea Flujo de datos\Columna derivada.Outputs[Salida de columna derivada]" />
+            <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos3]"
-              endId="Package\Tarea Flujo de datos\Unión de todo 3.Inputs[Entrada de Unión de todo 2]"
-              name="Salida de conversión de datos"
-              startId="Package\Tarea Flujo de datos\Conversión de datos 3.Outputs[Salida de conversión de datos]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos]"
-              endId="Package\Tarea Flujo de datos\Unión de todo 3.Inputs[Entrada de Unión de todo 1]"
-              name="Salida de conversión de datos"
-              startId="Package\Tarea Flujo de datos\Conversión de datos 3 1.Outputs[Salida de conversión de datos]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos1]"
               endId="Package\Tarea Flujo de datos\Unión de todo.Inputs[Entrada de Unión de todo 2]"
               name="Salida de conversión de datos"
               startId="Package\Tarea Flujo de datos\Conversión de datos 1.Outputs[Salida de conversión de datos]" />
             <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos2]"
+              refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos]"
               endId="Package\Tarea Flujo de datos\Unión de todo.Inputs[Entrada de Unión de todo 1]"
               name="Salida de conversión de datos"
               startId="Package\Tarea Flujo de datos\Conversión de datos.Outputs[Salida de conversión de datos]" />
+            <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos1]"
+              endId="Package\Tarea Flujo de datos\Unión de todo 3.Inputs[Entrada de Unión de todo 2]"
+              name="Salida de conversión de datos"
+              startId="Package\Tarea Flujo de datos\Conversión de datos 3.Outputs[Salida de conversión de datos]" />
+            <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos2]"
+              endId="Package\Tarea Flujo de datos\Unión de todo 3.Inputs[Entrada de Unión de todo 1]"
+              name="Salida de conversión de datos"
+              startId="Package\Tarea Flujo de datos\Conversión de datos 3 1.Outputs[Salida de conversión de datos]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos4]"
               endId="Package\Tarea Flujo de datos\Multidifusión 1.Inputs[Entrada de Multidifusión 1]"
@@ -13509,24 +13509,24 @@
               startId="Package\Tarea Flujo de datos\Multidifusión 1.Outputs[Salida de multidifusión 3]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación3]"
-              endId="Package\Tarea Flujo de datos\Destino de OLE DB 1.Inputs[Entrada de destino de OLE DB]"
+              endId="Package\Tarea Flujo de datos\Destino de OLE DB.Inputs[Entrada de destino de OLE DB]"
               name="Salida de ordenación"
-              startId="Package\Tarea Flujo de datos\Proveedor.Outputs[Salida de ordenación]" />
+              startId="Package\Tarea Flujo de datos\Producto.Outputs[Salida de ordenación]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación7]"
-              endId="Package\Tarea Flujo de datos\Destino de OLE DB 6.Inputs[Entrada de destino de OLE DB]"
+              endId="Package\Tarea Flujo de datos\Destino de OLE DB 3.Inputs[Entrada de destino de OLE DB]"
               name="Salida de ordenación"
-              startId="Package\Tarea Flujo de datos\ProductoVenta.Outputs[Salida de ordenación]" />
+              startId="Package\Tarea Flujo de datos\HechoCompra.Outputs[Salida de ordenación]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación6]"
-              endId="Package\Tarea Flujo de datos\Destino de OLE DB 2.Inputs[Entrada de destino de OLE DB]"
-              name="Salida de ordenación"
-              startId="Package\Tarea Flujo de datos\Sucursal.Outputs[Salida de ordenación]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación5]"
               endId="Package\Tarea Flujo de datos\Destino de OLE DB 4.Inputs[Entrada de destino de OLE DB]"
               name="Salida de ordenación"
               startId="Package\Tarea Flujo de datos\Cliente.Outputs[Salida de ordenación]" />
+            <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación5]"
+              endId="Package\Tarea Flujo de datos\Destino de OLE DB 2.Inputs[Entrada de destino de OLE DB]"
+              name="Salida de ordenación"
+              startId="Package\Tarea Flujo de datos\Sucursal.Outputs[Salida de ordenación]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación1]"
               endId="Package\Tarea Flujo de datos\Destino de OLE DB 7.Inputs[Entrada de destino de OLE DB]"
@@ -13539,14 +13539,14 @@
               startId="Package\Tarea Flujo de datos\Vendedor.Outputs[Salida de ordenación]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación]"
-              endId="Package\Tarea Flujo de datos\Destino de OLE DB 3.Inputs[Entrada de destino de OLE DB]"
+              endId="Package\Tarea Flujo de datos\Destino de OLE DB 6.Inputs[Entrada de destino de OLE DB]"
               name="Salida de ordenación"
-              startId="Package\Tarea Flujo de datos\HechoCompra.Outputs[Salida de ordenación]" />
+              startId="Package\Tarea Flujo de datos\ProductoVenta.Outputs[Salida de ordenación]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de ordenación4]"
-              endId="Package\Tarea Flujo de datos\Destino de OLE DB.Inputs[Entrada de destino de OLE DB]"
+              endId="Package\Tarea Flujo de datos\Destino de OLE DB 1.Inputs[Entrada de destino de OLE DB]"
               name="Salida de ordenación"
-              startId="Package\Tarea Flujo de datos\Producto.Outputs[Salida de ordenación]" />
+              startId="Package\Tarea Flujo de datos\Proveedor.Outputs[Salida de ordenación]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de origen de archivo plano1]"
               endId="Package\Tarea Flujo de datos\Columna derivada 4 1.Inputs[Entrada de columna derivada]"
@@ -13559,24 +13559,24 @@
               startId="Package\Tarea Flujo de datos\Origen de archivo plano.Outputs[Salida de origen de archivo plano]" />
             <path
               refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 11]"
-              endId="Package\Tarea Flujo de datos\División condicional 2.Inputs[Entrada de división condicional]"
-              name="Salida de Unión de todo 1"
-              startId="Package\Tarea Flujo de datos\Unión de todo 3.Outputs[Salida de Unión de todo 1]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 12]"
-              endId="Package\Tarea Flujo de datos\Multidifusión 2.Inputs[Entrada de Multidifusión 1]"
-              name="Salida de Unión de todo 1"
-              startId="Package\Tarea Flujo de datos\Unión de todo 2.Outputs[Salida de Unión de todo 1]" />
-            <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 1]"
               endId="Package\Tarea Flujo de datos\Multidifusión.Inputs[Entrada de Multidifusión 1]"
               name="Salida de Unión de todo 1"
               startId="Package\Tarea Flujo de datos\Unión de todo 1.Outputs[Salida de Unión de todo 1]" />
             <path
-              refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 13]"
+              refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 12]"
+              endId="Package\Tarea Flujo de datos\División condicional 2.Inputs[Entrada de división condicional]"
+              name="Salida de Unión de todo 1"
+              startId="Package\Tarea Flujo de datos\Unión de todo 3.Outputs[Salida de Unión de todo 1]" />
+            <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 1]"
               endId="Package\Tarea Flujo de datos\División condicional.Inputs[Entrada de división condicional]"
               name="Salida de Unión de todo 1"
               startId="Package\Tarea Flujo de datos\Unión de todo.Outputs[Salida de Unión de todo 1]" />
+            <path
+              refId="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 13]"
+              endId="Package\Tarea Flujo de datos\Multidifusión 2.Inputs[Entrada de Multidifusión 1]"
+              name="Salida de Unión de todo 1"
+              startId="Package\Tarea Flujo de datos\Unión de todo 2.Outputs[Salida de Unión de todo 1]" />
           </paths>
         </pipeline>
       </DTS:ObjectData>
@@ -13607,37 +13607,13 @@
       <GraphLayout
         Capacity="128" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 7"
-          TopLeft="398.571429419883,967.717646779981" />
-        <NodeLayout
-          Size="146.4,41.6"
-          Id="Package\Tarea Flujo de datos\Multidifusión 1"
-          TopLeft="762.857144481064,1175.96470542588" />
-        <NodeLayout
-          Size="147.2,41.6"
-          Id="Package\Tarea Flujo de datos\ProductoVenta"
-          TopLeft="213.571429026066,845.647058429396" />
-        <NodeLayout
-          Size="183.2,41.6"
-          Id="Package\Tarea Flujo de datos\Conversión de datos 1"
-          TopLeft="867.922079769654,408.352940818533" />
-        <NodeLayout
-          Size="200,41.6"
-          Id="Package\Tarea Flujo de datos\Origen de archivo plano 1"
-          TopLeft="296.42857205959,14.5294117519704" />
-        <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 3"
-          TopLeft="1110.00000236291,1473.44705857753" />
-        <NodeLayout
           Size="174.4,41.6"
           Id="Package\Tarea Flujo de datos\Conversión de datos"
           TopLeft="727.857144406559,169.764705733548" />
         <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 6"
-          TopLeft="200.714286141554,939.235293662516" />
+          Size="144.8,41.6"
+          Id="Package\Tarea Flujo de datos\Unión de todo"
+          TopLeft="799.285715987184,519.588235028011" />
         <NodeLayout
           Size="144,41.6"
           Id="Package\Tarea Flujo de datos\HechoCompra"
@@ -13648,40 +13624,40 @@
           TopLeft="715.714287237853,1328.63529394739" />
         <NodeLayout
           Size="172,41.6"
-          Id="Package\Tarea Flujo de datos\Columna derivada 3"
-          TopLeft="110.600000223517,288.952940966668" />
+          Id="Package\Tarea Flujo de datos\Columna derivada 4 1"
+          TopLeft="299.285714922815,114.705882252397" />
         <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 2"
-          TopLeft="916.428573379406,1480.38823502801" />
+          Size="153.6,41.6"
+          Id="Package\Tarea Flujo de datos\Unión de todo 2"
+          TopLeft="343.571429302802,638.823529191908" />
         <NodeLayout
-          Size="183.2,41.6"
-          Id="Package\Tarea Flujo de datos\Conversión de datos 3"
-          TopLeft="238.571429079285,181.235293958788" />
+          Size="200,41.6"
+          Id="Package\Tarea Flujo de datos\Origen de archivo plano 1"
+          TopLeft="296.42857205959,14.5294117519704" />
+        <NodeLayout
+          Size="172,41.6"
+          Id="Package\Tarea Flujo de datos\Columna derivada 4"
+          TopLeft="741.428573006878,98.6470587370614" />
+        <NodeLayout
+          Size="147.2,41.6"
+          Id="Package\Tarea Flujo de datos\ProductoVenta"
+          TopLeft="213.571429026066,845.647058429396" />
         <NodeLayout
           Size="179.2,41.6"
           Id="Package\Tarea Flujo de datos\División condicional 2"
           TopLeft="386.05714362957,473.364705574017" />
         <NodeLayout
-          Size="172,41.6"
-          Id="Package\Tarea Flujo de datos\Columna derivada 2"
-          TopLeft="127.400000266092,539.541176279555" />
-        <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 5"
-          TopLeft="636.42857278336,938.658822956981" />
-        <NodeLayout
           Size="146.4,41.6"
           Id="Package\Tarea Flujo de datos\Multidifusión 2"
           TopLeft="337.857143576352,728.752940841325" />
         <NodeLayout
-          Size="192,41.6"
-          Id="Package\Tarea Flujo de datos\Conversión de datos 3 1"
-          TopLeft="146.428571740279,377.764705551227" />
+          Size="172,41.6"
+          Id="Package\Tarea Flujo de datos\Columna derivada 3"
+          TopLeft="110.600000223517,288.952940966668" />
         <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 1"
-          TopLeft="707.857144363984,1482.3411761656" />
+          Size="146.4,41.6"
+          Id="Package\Tarea Flujo de datos\Multidifusión 1"
+          TopLeft="762.857144481064,1175.96470542588" />
         <NodeLayout
           Size="170.4,41.6"
           Id="Package\Tarea Flujo de datos\División condicional"
@@ -13691,17 +13667,21 @@
           Id="Package\Tarea Flujo de datos\Multidifusión"
           TopLeft="855.714287535876,976.305881842177" />
         <NodeLayout
+          Size="153.6,41.6"
+          Id="Package\Tarea Flujo de datos\Unión de todo 3"
+          TopLeft="432.857143778582,374.705882024497" />
+        <NodeLayout
           Size="172,41.6"
-          Id="Package\Tarea Flujo de datos\Columna derivada 1"
-          TopLeft="927.857144832307,697.929411239195" />
+          Id="Package\Tarea Flujo de datos\Columna derivada 2"
+          TopLeft="127.400000266092,539.541176279555" />
         <NodeLayout
-          Size="176.8,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB 4"
-          TopLeft="2.14285714741898,926.317646449527" />
+          Size="153.6,41.6"
+          Id="Package\Tarea Flujo de datos\Unión de todo 1"
+          TopLeft="851.428573241039,884.070587917575" />
         <NodeLayout
-          Size="190.4,41.6"
-          Id="Package\Tarea Flujo de datos\Origen de archivo plano"
-          TopLeft="712.142858658821,29.8235293856232" />
+          Size="183.2,41.6"
+          Id="Package\Tarea Flujo de datos\Conversión de datos 3"
+          TopLeft="238.571429079285,181.235293958788" />
         <NodeLayout
           Size="135.2,41.6"
           Id="Package\Tarea Flujo de datos\HechoVenta"
@@ -13711,21 +13691,13 @@
           Id="Package\Tarea Flujo de datos\Sucursal"
           TopLeft="886.428573315544,1318.55294105783" />
         <NodeLayout
-          Size="163.2,41.6"
-          Id="Package\Tarea Flujo de datos\Columna derivada"
-          TopLeft="860.71428754652,282.176470340897" />
-        <NodeLayout
           Size="183.2,41.6"
           Id="Package\Tarea Flujo de datos\Conversión de datos 2"
           TopLeft="743.571430154296,1079.68235247934" />
         <NodeLayout
-          Size="168,41.6"
-          Id="Package\Tarea Flujo de datos\Destino de OLE DB"
-          TopLeft="503.571429643399,1475.97647014718" />
-        <NodeLayout
-          Size="110.4,41.6"
-          Id="Package\Tarea Flujo de datos\Cliente"
-          TopLeft="48.5714286748245,818.988234879875" />
+          Size="172,41.6"
+          Id="Package\Tarea Flujo de datos\Columna derivada 1"
+          TopLeft="927.857144832307,697.929411239195" />
         <NodeLayout
           Size="123.2,41.6"
           Id="Package\Tarea Flujo de datos\Vendedor"
@@ -13734,32 +13706,52 @@
           Size="120,41.6"
           Id="Package\Tarea Flujo de datos\Producto"
           TopLeft="541.42857258113,1278.1882348343" />
+        <NodeLayout
+          Size="163.2,41.6"
+          Id="Package\Tarea Flujo de datos\Columna derivada"
+          TopLeft="860.71428754652,282.176470340897" />
+        <NodeLayout
+          Size="183.2,41.6"
+          Id="Package\Tarea Flujo de datos\Conversión de datos 1"
+          TopLeft="867.922079769654,408.352940818533" />
+        <NodeLayout
+          Size="192,41.6"
+          Id="Package\Tarea Flujo de datos\Conversión de datos 3 1"
+          TopLeft="146.428571740279,377.764705551227" />
+        <NodeLayout
+          Size="190.4,41.6"
+          Id="Package\Tarea Flujo de datos\Origen de archivo plano"
+          TopLeft="712.142858658821,29.8235293856232" />
+        <NodeLayout
+          Size="110.4,41.6"
+          Id="Package\Tarea Flujo de datos\Cliente"
+          TopLeft="48.5714286748245,818.988234879875" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación2]"
-          TopLeft="693.028572772717,859.05882311651">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 1]"
+          TopLeft="871.685715987184,561.188235028011">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="31.8000000106437,79.5999998404708"
+              EndConnector="-11.4857143374136,39.4352939246023"
               Start="0,0"
-              End="31.8000000106437,72.0999998404708">
+              End="-11.4857143374136,31.9352939246023">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,35.7999999202354" />
+                    End="0,15.7176469623012" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,35.7999999202354"
-                    Point2="0,39.7999999202354"
-                    Point3="4,39.7999999202354" />
+                    Point1="0,15.7176469623012"
+                    Point2="0,19.7176469623012"
+                    Point3="-4,19.7176469623012" />
                   <mssgle:LineSegment
-                    End="27.8000000106437,39.7999999202354" />
+                    End="-7.48571433741358,19.7176469623012" />
                   <mssgle:CubicBezierSegment
-                    Point1="27.8000000106437,39.7999999202354"
-                    Point2="31.8000000106437,39.7999999202354"
-                    Point3="31.8000000106437,43.7999999202354" />
+                    Point1="-7.48571433741358,19.7176469623012"
+                    Point2="-11.4857143374136,19.7176469623012"
+                    Point3="-11.4857143374136,23.7176469623012" />
                   <mssgle:LineSegment
-                    End="31.8000000106437,72.0999998404708" />
+                    End="-11.4857143374136,31.9352939246023" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -13769,31 +13761,19 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación3]"
-          TopLeft="778.514287237853,1370.23529394739">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 11]"
+          TopLeft="926.371430388458,925.670587917575">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="17.7428571261311,112.105882218212"
+              EndConnector="0,50.6352939246021"
               Start="0,0"
-              End="17.7428571261311,104.605882218212">
+              End="0,43.1352939246021">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,52.052941109106" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,52.052941109106"
-                    Point2="0,56.052941109106"
-                    Point3="4,56.052941109106" />
-                  <mssgle:LineSegment
-                    End="13.7428571261311,56.052941109106" />
-                  <mssgle:CubicBezierSegment
-                    Point1="13.7428571261311,56.052941109106"
-                    Point2="17.7428571261311,56.052941109106"
-                    Point3="17.7428571261311,60.052941109106" />
-                  <mssgle:LineSegment
-                    End="17.7428571261311,104.605882218212" />
+                    End="0,43.1352939246021" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -13803,31 +13783,31 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación4]"
-          TopLeft="601.42857258113,1319.7882348343">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 13]"
+          TopLeft="420.371429302802,680.423529191908">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-13.8571429377308,156.188235312886"
+              EndConnector="-9.31428572645001,48.3294116494168"
               Start="0,0"
-              End="-13.8571429377308,148.688235312886">
+              End="-9.31428572645001,40.8294116494168">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,74.094117656443" />
+                    End="0,20.1647058247084" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,74.094117656443"
-                    Point2="0,78.094117656443"
-                    Point3="-4,78.094117656443" />
+                    Point1="0,20.1647058247084"
+                    Point2="0,24.1647058247084"
+                    Point3="-4,24.1647058247084" />
                   <mssgle:LineSegment
-                    End="-9.85714293773083,78.094117656443" />
+                    End="-5.31428572645001,24.1647058247084" />
                   <mssgle:CubicBezierSegment
-                    Point1="-9.85714293773083,78.094117656443"
-                    Point2="-13.8571429377308,78.094117656443"
-                    Point3="-13.8571429377308,82.094117656443" />
+                    Point1="-5.31428572645001,24.1647058247084"
+                    Point2="-9.31428572645001,24.1647058247084"
+                    Point3="-9.31428572645001,28.1647058247084" />
                   <mssgle:LineSegment
-                    End="-13.8571429377308,148.688235312886" />
+                    End="-9.31428572645001,40.8294116494168" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -13837,31 +13817,31 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación5]"
-          TopLeft="103.771428674825,860.588234879875">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 12]"
+          TopLeft="509.657143778582,416.305882024497">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-13.2285715274055,65.7294115696513"
+              EndConnector="-34.0000001490122,57.0588235495201"
               Start="0,0"
-              End="-13.2285715274055,58.2294115696513">
+              End="-34.0000001490122,49.5588235495201">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,28.8647057848257" />
+                    End="0,24.52941177476" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,28.8647057848257"
-                    Point2="0,32.8647057848257"
-                    Point3="-4,32.8647057848257" />
+                    Point1="0,24.52941177476"
+                    Point2="0,28.52941177476"
+                    Point3="-4,28.52941177476" />
                   <mssgle:LineSegment
-                    End="-9.22857152740555,32.8647057848257" />
+                    End="-30.0000001490122,28.52941177476" />
                   <mssgle:CubicBezierSegment
-                    Point1="-9.22857152740555,32.8647057848257"
-                    Point2="-13.2285715274055,32.8647057848257"
-                    Point3="-13.2285715274055,36.8647057848257" />
+                    Point1="-30.0000001490122,28.52941177476"
+                    Point2="-34.0000001490122,28.52941177476"
+                    Point3="-34.0000001490122,32.52941177476" />
                   <mssgle:LineSegment
-                    End="-13.2285715274055,58.2294115696513" />
+                    End="-34.0000001490122,49.5588235495201" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -13871,19 +13851,31 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación7]"
-          TopLeft="288.14285758381,887.247058429396">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de origen de archivo plano]"
+          TopLeft="807.342858658821,71.4235293856232">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,51.9882352331202"
+              EndConnector="20.085714348057,27.2235293514382"
               Start="0,0"
-              End="0,44.4882352331202">
+              End="20.085714348057,19.7235293514382">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,44.4882352331202" />
+                    End="0,9.61176467571909" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,9.61176467571909"
+                    Point2="0,13.6117646757191"
+                    Point3="4,13.6117646757191" />
+                  <mssgle:LineSegment
+                    End="16.085714348057,13.6117646757191" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.085714348057,13.6117646757191"
+                    Point2="20.085714348057,13.6117646757191"
+                    Point3="20.085714348057,17.6117646757191" />
+                  <mssgle:LineSegment
+                    End="20.085714348057,19.7235293514382" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -13893,133 +13885,31 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación6]"
-          TopLeft="945.228573315544,1360.15294105783">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de origen de archivo plano1]"
+          TopLeft="396.42857205959,56.1294117519704">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="59.6000000638618,120.235293970183"
+              EndConnector="-11.1428571367748,58.5764705004267"
               Start="0,0"
-              End="59.6000000638618,112.735293970183">
+              End="-11.1428571367748,51.0764705004267">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,56.1176469850913" />
+                    End="0,25.2882352502133" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,56.1176469850913"
-                    Point2="0,60.1176469850913"
-                    Point3="4,60.1176469850913" />
+                    Point1="0,25.2882352502133"
+                    Point2="0,29.2882352502133"
+                    Point3="-4,29.2882352502133" />
                   <mssgle:LineSegment
-                    End="55.6000000638618,60.1176469850913" />
+                    End="-7.14285713677481,29.2882352502133" />
                   <mssgle:CubicBezierSegment
-                    Point1="55.6000000638618,60.1176469850913"
-                    Point2="59.6000000638618,60.1176469850913"
-                    Point3="59.6000000638618,64.1176469850913" />
+                    Point1="-7.14285713677481,29.2882352502133"
+                    Point2="-11.1428571367748,29.2882352502133"
+                    Point3="-11.1428571367748,33.2882352502133" />
                   <mssgle:LineSegment
-                    End="59.6000000638618,112.735293970183" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación1]"
-          TopLeft="477.257143693432,901.847058463581">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="9.71428572645061,65.8705883163996"
-              Start="0,0"
-              End="9.71428572645061,58.3705883163996">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,28.9352941581998" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,28.9352941581998"
-                    Point2="0,32.9352941581998"
-                    Point3="4,32.9352941581998" />
-                  <mssgle:LineSegment
-                    End="5.71428572645061,32.9352941581998" />
-                  <mssgle:CubicBezierSegment
-                    Point1="5.71428572645061,32.9352941581998"
-                    Point2="9.71428572645061,32.9352941581998"
-                    Point3="9.71428572645061,36.9352941581998" />
-                  <mssgle:LineSegment
-                    End="9.71428572645061,58.3705883163996" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación]"
-          TopLeft="1147.0000022884,1346.98823510777">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="51.4000000745064,126.458823469758"
-              Start="0,0"
-              End="51.4000000745064,118.958823469758">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,59.2294117348789" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,59.2294117348789"
-                    Point2="0,63.2294117348789"
-                    Point3="4,63.2294117348789" />
-                  <mssgle:LineSegment
-                    End="47.4000000745064,63.2294117348789" />
-                  <mssgle:CubicBezierSegment
-                    Point1="47.4000000745064,63.2294117348789"
-                    Point2="51.4000000745064,63.2294117348789"
-                    Point3="51.4000000745064,67.2294117348789" />
-                  <mssgle:LineSegment
-                    End="51.4000000745064,118.958823469758" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de multidifusión 3]"
-          TopLeft="424.897143576352,770.352940841325">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="52.3600001170801,89.8941176222563"
-              Start="0,0"
-              End="52.3600001170801,82.3941176222563">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,36.2543363160617" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,36.2543363160617"
-                    Point2="0,40.2543363160617"
-                    Point3="4,40.2543363160617" />
-                  <mssgle:LineSegment
-                    End="48.3600001170801,40.2543363160617" />
-                  <mssgle:CubicBezierSegment
-                    Point1="48.3600001170801,40.2543363160617"
-                    Point2="52.3600001170801,40.2543363160617"
-                    Point3="52.3600001170801,44.2543363160617" />
-                  <mssgle:LineSegment
-                    End="52.3600001170801,82.3941176222563" />
+                    End="-11.1428571367748,51.0764705004267" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14054,6 +13944,40 @@
                     Point3="269.422857807336,30.5279311624946" />
                   <mssgle:LineSegment
                     End="269.422857807336,80.323529681895" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de multidifusión 3]"
+          TopLeft="424.897143576352,770.352940841325">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="52.3600001170801,89.8941176222563"
+              Start="0,0"
+              End="52.3600001170801,82.3941176222563">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.2543363160617" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,36.2543363160617"
+                    Point2="0,40.2543363160617"
+                    Point3="4,40.2543363160617" />
+                  <mssgle:LineSegment
+                    End="48.3600001170801,40.2543363160617" />
+                  <mssgle:CubicBezierSegment
+                    Point1="48.3600001170801,40.2543363160617"
+                    Point2="52.3600001170801,40.2543363160617"
+                    Point3="52.3600001170801,44.2543363160617" />
+                  <mssgle:LineSegment
+                    End="52.3600001170801,82.3941176222563" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14199,42 +14123,6 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de error de conversión de datos1]"
-          TopLeft="815.057144406559,211.364705733548">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="127.257143139961,70.811764607349"
-              Start="0,0"
-              End="127.257143139961,63.311764607349">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,31.4058823036745" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,31.4058823036745"
-                    Point2="0,35.4058823036745"
-                    Point3="4,35.4058823036745" />
-                  <mssgle:LineSegment
-                    End="123.257143139961,35.4058823036745" />
-                  <mssgle:CubicBezierSegment
-                    Point1="123.257143139961,35.4058823036745"
-                    Point2="127.257143139961,35.4058823036745"
-                    Point3="127.257143139961,39.4058823036745" />
-                  <mssgle:LineSegment
-                    End="127.257143139961,63.311764607349" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-30.8026588987695,40.4058823036745,188.8624609375,16"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
           Id="Package\Tarea Flujo de datos.Paths[Salida de error de conversión de datos]"
           TopLeft="330.171429079285,222.835293958788">
           <EdgeLayout.Curve>
@@ -14271,6 +14159,42 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de error de conversión de datos1]"
+          TopLeft="815.057144406559,211.364705733548">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="127.257143139961,70.811764607349"
+              Start="0,0"
+              End="127.257143139961,63.311764607349">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,31.4058823036745" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,31.4058823036745"
+                    Point2="0,35.4058823036745"
+                    Point3="4,35.4058823036745" />
+                  <mssgle:LineSegment
+                    End="123.257143139961,35.4058823036745" />
+                  <mssgle:CubicBezierSegment
+                    Point1="123.257143139961,35.4058823036745"
+                    Point2="127.257143139961,35.4058823036745"
+                    Point3="127.257143139961,39.4058823036745" />
+                  <mssgle:LineSegment
+                    End="127.257143139961,63.311764607349" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-30.8026588987695,40.4058823036745,188.8624609375,16"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
           Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos4]"
           TopLeft="835.61428731768,1121.28235247934">
           <EdgeLayout.Curve>
@@ -14293,7 +14217,199 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos]"
+          TopLeft="787.323811073226,211.364705733548">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="84.361904913958,308.223529294463"
+              Start="0,0"
+              End="84.361904913958,300.723529294463">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,120.970630968482" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,120.970630968482"
+                    Point2="0,124.970630968482"
+                    Point3="4,124.970630968482" />
+                  <mssgle:LineSegment
+                    End="80.361904913958,124.970630968482" />
+                  <mssgle:CubicBezierSegment
+                    Point1="80.361904913958,124.970630968482"
+                    Point2="84.361904913958,124.970630968482"
+                    Point3="84.361904913958,128.970630968482" />
+                  <mssgle:LineSegment
+                    End="84.361904913958,300.723529294463" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos3]"
+          TopLeft="959.522079769654,449.952940818533">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-65.0363637824703,69.6352942094776"
+              Start="0,0"
+              End="-65.0363637824703,62.1352942094776">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,37.3245516456245" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,37.3245516456245"
+                    Point2="0,41.3245516456245"
+                    Point3="-4,41.3245516456245" />
+                  <mssgle:LineSegment
+                    End="-61.0363637824703,41.3245516456245" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-61.0363637824703,41.3245516456245"
+                    Point2="-65.0363637824703,41.3245516456245"
+                    Point3="-65.0363637824703,45.3245516456245" />
+                  <mssgle:LineSegment
+                    End="-65.0363637824703,62.1352942094776" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos2]"
+          TopLeft="338.428571740279,397.035293787862">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="94.4285720383036,0"
+              Start="0,0"
+              End="86.9285720383036,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="86.9285720383036,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos1]"
+          TopLeft="359.371429079285,222.835293958788">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="150.285714699297,151.870588065709"
+              Start="0,0"
+              End="150.285714699297,144.370588065709">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,57.5371733461055" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,57.5371733461055"
+                    Point2="0,61.5371733461055"
+                    Point3="4,61.5371733461055" />
+                  <mssgle:LineSegment
+                    End="146.285714699297,61.5371733461055" />
+                  <mssgle:CubicBezierSegment
+                    Point1="146.285714699297,61.5371733461055"
+                    Point2="150.285714699297,61.5371733461055"
+                    Point3="150.285714699297,65.5371733461055" />
+                  <mssgle:LineSegment
+                    End="150.285714699297,144.370588065709" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada]"
+          TopLeft="213.400000266092,581.141176279555">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="206.97142903671,57.6823529123535"
+              Start="0,0"
+              End="206.97142903671,50.1823529123535">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.8411764561768" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,24.8411764561768"
+                    Point2="0,28.8411764561768"
+                    Point3="4,28.8411764561768" />
+                  <mssgle:LineSegment
+                    End="202.97142903671,28.8411764561768" />
+                  <mssgle:CubicBezierSegment
+                    Point1="202.97142903671,28.8411764561768"
+                    Point2="206.97142903671,28.8411764561768"
+                    Point3="206.97142903671,32.8411764561768" />
+                  <mssgle:LineSegment
+                    End="206.97142903671,50.1823529123535" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
           Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada1]"
+          TopLeft="196.600000223517,330.552940966668">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="45.8285715167617,47.2117645845582"
+              Start="0,0"
+              End="45.8285715167617,39.7117645845582">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.6058822922791" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,19.6058822922791"
+                    Point2="0,23.6058822922791"
+                    Point3="4,23.6058822922791" />
+                  <mssgle:LineSegment
+                    End="41.8285715167617,23.6058822922791" />
+                  <mssgle:CubicBezierSegment
+                    Point1="41.8285715167617,23.6058822922791"
+                    Point2="45.8285715167617,23.6058822922791"
+                    Point3="45.8285715167617,27.6058822922791" />
+                  <mssgle:LineSegment
+                    End="45.8285715167617,39.7117645845582" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada2]"
           TopLeft="942.31428754652,323.776470340897">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -14327,37 +14443,177 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada]"
-          TopLeft="196.600000223517,330.552940966668">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada5]"
+          TopLeft="385.285714922815,156.305882252397">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="45.8285715167617,47.2117645845582"
+              EndConnector="-55.1142858435301,24.9294117063909"
               Start="0,0"
-              End="45.8285715167617,39.7117645845582">
+              End="-55.1142858435301,17.4294117063909">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,19.6058822922791" />
+                    End="0,8.46470585319543" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,19.6058822922791"
-                    Point2="0,23.6058822922791"
-                    Point3="4,23.6058822922791" />
+                    Point1="0,8.46470585319543"
+                    Point2="0,12.4647058531954"
+                    Point3="-4,12.4647058531954" />
                   <mssgle:LineSegment
-                    End="41.8285715167617,23.6058822922791" />
+                    End="-51.1142858435301,12.4647058531954" />
                   <mssgle:CubicBezierSegment
-                    Point1="41.8285715167617,23.6058822922791"
-                    Point2="45.8285715167617,23.6058822922791"
-                    Point3="45.8285715167617,27.6058822922791" />
+                    Point1="-51.1142858435301,12.4647058531954"
+                    Point2="-55.1142858435301,12.4647058531954"
+                    Point3="-55.1142858435301,16.4647058531954" />
                   <mssgle:LineSegment
-                    End="45.8285715167617,39.7117645845582" />
+                    End="-55.1142858435301,17.4294117063909" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada3]"
+          TopLeft="827.428573006878,140.247058737061">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-12.3714286003192,29.5176469964866"
+              Start="0,0"
+              End="-12.3714286003192,22.0176469964866">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,10.7588234982433" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,10.7588234982433"
+                    Point2="0,14.7588234982433"
+                    Point3="-4,14.7588234982433" />
+                  <mssgle:LineSegment
+                    End="-8.37142860031918,14.7588234982433" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-8.37142860031918,14.7588234982433"
+                    Point2="-12.3714286003192,14.7588234982433"
+                    Point3="-12.3714286003192,18.7588234982433" />
+                  <mssgle:LineSegment
+                    End="-12.3714286003192,22.0176469964866" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada4]"
+          TopLeft="1013.85714483231,739.529411239195">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-61.3619049246009,144.54117667838"
+              Start="0,0"
+              End="-61.3619049246009,137.04117667838">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,81.8306368729348" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,81.8306368729348"
+                    Point2="0,85.8306368729348"
+                    Point3="-4,85.8306368729348" />
+                  <mssgle:LineSegment
+                    End="-57.3619049246009,85.8306368729348" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-57.3619049246009,85.8306368729348"
+                    Point2="-61.3619049246009,85.8306368729348"
+                    Point3="-61.3619049246009,89.8306368729348" />
+                  <mssgle:LineSegment
+                    End="-61.3619049246009,137.04117667838" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Registros Correctos]"
+          TopLeft="833.133334983103,642.223528952613">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="70.8285715912693,241.847058964962"
+              Start="0,0"
+              End="70.8285715912693,234.347058964962">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,116.772045050973" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,116.772045050973"
+                    Point2="0,120.772045050973"
+                    Point3="4,120.772045050973" />
+                  <mssgle:LineSegment
+                    End="66.8285715912693,120.772045050973" />
+                  <mssgle:CubicBezierSegment
+                    Point1="66.8285715912693,120.772045050973"
+                    Point2="70.8285715912693,120.772045050973"
+                    Point3="70.8285715912693,124.772045050973" />
+                  <mssgle:LineSegment
+                    End="70.8285715912693,234.347058964962" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-7.84829232936536,125.772045050973,86.52515625,11.4677734375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Tarea Flujo de datos.Paths[Registro Exitoso]"
+          TopLeft="504.190476962903,514.964705574017">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-59.5523809934347,123.858823617891"
+              Start="0,0"
+              End="-59.5523809934347,116.358823617891">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,57.8169355797248" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,57.8169355797248"
+                    Point2="0,61.8169355797248"
+                    Point3="-4,61.8169355797248" />
+                  <mssgle:LineSegment
+                    End="-55.5523809934347,61.8169355797248" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-55.5523809934347,61.8169355797248"
+                    Point2="-59.5523809934347,61.8169355797248"
+                    Point3="-59.5523809934347,65.8169355797248" />
+                  <mssgle:LineSegment
+                    End="-59.5523809934347,116.358823617891" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-65.6482217467174,66.8169355797248,71.7440625,11.384765625"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -14428,7 +14684,7 @@
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="43.5159934662684,32.852941143291,66.62515625,11.384765625"
+              BoundingBox="43.5159934662685,32.852941143291,66.62515625,11.384765625"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -14535,103 +14791,35 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="144.8,41.6"
-          Id="Package\Tarea Flujo de datos\Unión de todo"
-          TopLeft="799.285715987184,519.588235028011" />
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 3"
+          TopLeft="1110.00000236291,1473.44705857753" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos2]"
-          TopLeft="787.323811073226,211.364705733548">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación7]"
+          TopLeft="1147.0000022884,1346.98823510777">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="84.361904913958,308.223529294463"
+              EndConnector="51.4000000745064,126.458823469758"
               Start="0,0"
-              End="84.361904913958,300.723529294463">
+              End="51.4000000745064,118.958823469758">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,120.970630968482" />
+                    End="0,59.2294117348789" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,120.970630968482"
-                    Point2="0,124.970630968482"
-                    Point3="4,124.970630968482" />
+                    Point1="0,59.2294117348789"
+                    Point2="0,63.2294117348789"
+                    Point3="4,63.2294117348789" />
                   <mssgle:LineSegment
-                    End="80.361904913958,124.970630968482" />
+                    End="47.4000000745064,63.2294117348789" />
                   <mssgle:CubicBezierSegment
-                    Point1="80.361904913958,124.970630968482"
-                    Point2="84.361904913958,124.970630968482"
-                    Point3="84.361904913958,128.970630968482" />
+                    Point1="47.4000000745064,63.2294117348789"
+                    Point2="51.4000000745064,63.2294117348789"
+                    Point3="51.4000000745064,67.2294117348789" />
                   <mssgle:LineSegment
-                    End="84.361904913958,300.723529294463" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos1]"
-          TopLeft="959.522079769654,449.952940818533">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-65.0363637824703,69.6352942094776"
-              Start="0,0"
-              End="-65.0363637824703,62.1352942094776">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,37.3245516456245" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,37.3245516456245"
-                    Point2="0,41.3245516456245"
-                    Point3="-4,41.3245516456245" />
-                  <mssgle:LineSegment
-                    End="-61.0363637824703,41.3245516456245" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-61.0363637824703,41.3245516456245"
-                    Point2="-65.0363637824703,41.3245516456245"
-                    Point3="-65.0363637824703,45.3245516456245" />
-                  <mssgle:LineSegment
-                    End="-65.0363637824703,62.1352942094776" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 13]"
-          TopLeft="871.685715987184,561.188235028011">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-11.4857143374136,39.4352939246023"
-              Start="0,0"
-              End="-11.4857143374136,31.9352939246023">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,15.7176469623012" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,15.7176469623012"
-                    Point2="0,19.7176469623012"
-                    Point3="-4,19.7176469623012" />
-                  <mssgle:LineSegment
-                    End="-7.48571433741358,19.7176469623012" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-7.48571433741358,19.7176469623012"
-                    Point2="-11.4857143374136,19.7176469623012"
-                    Point3="-11.4857143374136,23.7176469623012" />
-                  <mssgle:LineSegment
-                    End="-11.4857143374136,31.9352939246023" />
+                    End="51.4000000745064,118.958823469758" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14641,93 +14829,35 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="153.6,41.6"
-          Id="Package\Tarea Flujo de datos\Unión de todo 1"
-          TopLeft="851.428573241039,884.070587917575" />
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 2"
+          TopLeft="915.7142876636,1481.15294090969" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Registros Correctos]"
-          TopLeft="833.133334983103,642.223528952613">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación5]"
+          TopLeft="945.228573315544,1360.15294105783">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="70.8285715912693,241.847058964962"
+              EndConnector="58.8857143480558,120.999999851863"
               Start="0,0"
-              End="70.8285715912693,234.347058964962">
+              End="58.8857143480558,113.499999851863">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,116.772045050973" />
+                    End="0,56.4999999259314" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,116.772045050973"
-                    Point2="0,120.772045050973"
-                    Point3="4,120.772045050973" />
+                    Point1="0,56.4999999259314"
+                    Point2="0,60.4999999259314"
+                    Point3="4,60.4999999259314" />
                   <mssgle:LineSegment
-                    End="66.8285715912693,120.772045050973" />
+                    End="54.8857143480558,60.4999999259314" />
                   <mssgle:CubicBezierSegment
-                    Point1="66.8285715912693,120.772045050973"
-                    Point2="70.8285715912693,120.772045050973"
-                    Point3="70.8285715912693,124.772045050973" />
+                    Point1="54.8857143480558,60.4999999259314"
+                    Point2="58.8857143480558,60.4999999259314"
+                    Point3="58.8857143480558,64.4999999259314" />
                   <mssgle:LineSegment
-                    End="70.8285715912693,234.347058964962" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-7.84829232936534,125.772045050973,86.52515625,11.4677734375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada5]"
-          TopLeft="1013.85714483231,739.529411239195">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-61.3619049246009,144.54117667838"
-              Start="0,0"
-              End="-61.3619049246009,137.04117667838">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,81.8306368729348" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,81.8306368729348"
-                    Point2="0,85.8306368729348"
-                    Point3="-4,85.8306368729348" />
-                  <mssgle:LineSegment
-                    End="-57.3619049246009,85.8306368729348" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-57.3619049246009,85.8306368729348"
-                    Point2="-61.3619049246009,85.8306368729348"
-                    Point3="-61.3619049246009,89.8306368729348" />
-                  <mssgle:LineSegment
-                    End="-61.3619049246009,137.04117667838" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 1]"
-          TopLeft="926.371430388458,925.670587917575">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,50.6352939246021"
-              Start="0,0"
-              End="0,43.1352939246021">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,43.1352939246021" />
+                    End="58.8857143480558,113.499999851863" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14737,69 +14867,35 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="172,41.6"
-          Id="Package\Tarea Flujo de datos\Columna derivada 4"
-          TopLeft="741.428573006878,98.6470587370614" />
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 1"
+          TopLeft="707.142858648178,1483.10588204728" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de origen de archivo plano]"
-          TopLeft="807.342858658821,71.4235293856232">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación4]"
+          TopLeft="778.514287237853,1370.23529394739">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="20.085714348057,27.2235293514382"
+              EndConnector="17.0285714103248,112.870588099893"
               Start="0,0"
-              End="20.085714348057,19.7235293514382">
+              End="17.0285714103248,105.370588099893">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,9.61176467571909" />
+                    End="0,52.4352940499464" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,9.61176467571909"
-                    Point2="0,13.6117646757191"
-                    Point3="4,13.6117646757191" />
+                    Point1="0,52.4352940499464"
+                    Point2="0,56.4352940499464"
+                    Point3="4,56.4352940499464" />
                   <mssgle:LineSegment
-                    End="16.085714348057,13.6117646757191" />
+                    End="13.0285714103248,56.4352940499464" />
                   <mssgle:CubicBezierSegment
-                    Point1="16.085714348057,13.6117646757191"
-                    Point2="20.085714348057,13.6117646757191"
-                    Point3="20.085714348057,17.6117646757191" />
+                    Point1="13.0285714103248,56.4352940499464"
+                    Point2="17.0285714103248,56.4352940499464"
+                    Point3="17.0285714103248,60.4352940499464" />
                   <mssgle:LineSegment
-                    End="20.085714348057,19.7235293514382" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada4]"
-          TopLeft="827.428573006878,140.247058737061">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-12.3714286003192,29.5176469964866"
-              Start="0,0"
-              End="-12.3714286003192,22.0176469964866">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,10.7588234982433" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,10.7588234982433"
-                    Point2="0,14.7588234982433"
-                    Point3="-4,14.7588234982433" />
-                  <mssgle:LineSegment
-                    End="-8.37142860031918,14.7588234982433" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-8.37142860031918,14.7588234982433"
-                    Point2="-12.3714286003192,14.7588234982433"
-                    Point3="-12.3714286003192,18.7588234982433" />
-                  <mssgle:LineSegment
-                    End="-12.3714286003192,22.0176469964866" />
+                    End="17.0285714103248,105.370588099893" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14809,69 +14905,35 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="172,41.6"
-          Id="Package\Tarea Flujo de datos\Columna derivada 4 1"
-          TopLeft="299.285714922815,114.705882252397" />
+          Size="168,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB"
+          TopLeft="503.571429643399,1475.97647014718" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de origen de archivo plano1]"
-          TopLeft="396.42857205959,56.1294117519704">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación3]"
+          TopLeft="601.42857258113,1319.7882348343">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-11.1428571367748,58.5764705004267"
+              EndConnector="-13.8571429377308,156.188235312886"
               Start="0,0"
-              End="-11.1428571367748,51.0764705004267">
+              End="-13.8571429377308,148.688235312886">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,25.2882352502133" />
+                    End="0,74.094117656443" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,25.2882352502133"
-                    Point2="0,29.2882352502133"
-                    Point3="-4,29.2882352502133" />
+                    Point1="0,74.094117656443"
+                    Point2="0,78.094117656443"
+                    Point3="-4,78.094117656443" />
                   <mssgle:LineSegment
-                    End="-7.14285713677481,29.2882352502133" />
+                    End="-9.85714293773083,78.094117656443" />
                   <mssgle:CubicBezierSegment
-                    Point1="-7.14285713677481,29.2882352502133"
-                    Point2="-11.1428571367748,29.2882352502133"
-                    Point3="-11.1428571367748,33.2882352502133" />
+                    Point1="-9.85714293773083,78.094117656443"
+                    Point2="-13.8571429377308,78.094117656443"
+                    Point3="-13.8571429377308,82.094117656443" />
                   <mssgle:LineSegment
-                    End="-11.1428571367748,51.0764705004267" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada3]"
-          TopLeft="385.285714922815,156.305882252397">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-55.1142858435301,24.9294117063909"
-              Start="0,0"
-              End="-55.1142858435301,17.4294117063909">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,8.46470585319543" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,8.46470585319543"
-                    Point2="0,12.4647058531954"
-                    Point3="-4,12.4647058531954" />
-                  <mssgle:LineSegment
-                    End="-51.1142858435301,12.4647058531954" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-51.1142858435301,12.4647058531954"
-                    Point2="-55.1142858435301,12.4647058531954"
-                    Point3="-55.1142858435301,16.4647058531954" />
-                  <mssgle:LineSegment
-                    End="-55.1142858435301,17.4294117063909" />
+                    End="-13.8571429377308,148.688235312886" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14881,57 +14943,35 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="153.6,41.6"
-          Id="Package\Tarea Flujo de datos\Unión de todo 3"
-          TopLeft="432.857143778582,374.705882024497" />
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 5"
+          TopLeft="636.42857278336,938.658822956981" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos]"
-          TopLeft="338.428571740279,397.035293787862">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación2]"
+          TopLeft="693.028572772717,859.05882311651">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="94.4285720383036,0"
+              EndConnector="31.8000000106437,79.5999998404708"
               Start="0,0"
-              End="86.9285720383036,0">
+              End="31.8000000106437,72.0999998404708">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="86.9285720383036,0" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 11]"
-          TopLeft="509.657143778582,416.305882024497">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-34.0000001490122,57.0588235495201"
-              Start="0,0"
-              End="-34.0000001490122,49.5588235495201">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,24.52941177476" />
+                    End="0,35.7999999202354" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,24.52941177476"
-                    Point2="0,28.52941177476"
-                    Point3="-4,28.52941177476" />
+                    Point1="0,35.7999999202354"
+                    Point2="0,39.7999999202354"
+                    Point3="4,39.7999999202354" />
                   <mssgle:LineSegment
-                    End="-30.0000001490122,28.52941177476" />
+                    End="27.8000000106437,39.7999999202354" />
                   <mssgle:CubicBezierSegment
-                    Point1="-30.0000001490122,28.52941177476"
-                    Point2="-34.0000001490122,28.52941177476"
-                    Point3="-34.0000001490122,32.52941177476" />
+                    Point1="27.8000000106437,39.7999999202354"
+                    Point2="31.8000000106437,39.7999999202354"
+                    Point3="31.8000000106437,43.7999999202354" />
                   <mssgle:LineSegment
-                    End="-34.0000001490122,49.5588235495201" />
+                    End="31.8000000106437,72.0999998404708" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14941,35 +14981,35 @@
           </EdgeLayout.Labels>
         </EdgeLayout>
         <NodeLayout
-          Size="153.6,41.6"
-          Id="Package\Tarea Flujo de datos\Unión de todo 2"
-          TopLeft="343.571429302802,638.823529191908" />
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 7"
+          TopLeft="398.571429419883,967.717646779981" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de columna derivada2]"
-          TopLeft="213.400000266092,581.141176279555">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación1]"
+          TopLeft="477.257143693432,901.847058463581">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="206.97142903671,57.6823529123535"
+              EndConnector="9.71428572645061,65.8705883163996"
               Start="0,0"
-              End="206.97142903671,50.1823529123535">
+              End="9.71428572645061,58.3705883163996">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,24.8411764561768" />
+                    End="0,28.9352941581998" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,24.8411764561768"
-                    Point2="0,28.8411764561768"
-                    Point3="4,28.8411764561768" />
+                    Point1="0,28.9352941581998"
+                    Point2="0,32.9352941581998"
+                    Point3="4,32.9352941581998" />
                   <mssgle:LineSegment
-                    End="202.97142903671,28.8411764561768" />
+                    End="5.71428572645061,32.9352941581998" />
                   <mssgle:CubicBezierSegment
-                    Point1="202.97142903671,28.8411764561768"
-                    Point2="206.97142903671,28.8411764561768"
-                    Point3="206.97142903671,32.8411764561768" />
+                    Point1="5.71428572645061,32.9352941581998"
+                    Point2="9.71428572645061,32.9352941581998"
+                    Point3="9.71428572645061,36.9352941581998" />
                   <mssgle:LineSegment
-                    End="206.97142903671,50.1823529123535" />
+                    End="9.71428572645061,58.3705883163996" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -14978,68 +15018,24 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
+        <NodeLayout
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 6"
+          TopLeft="200.714286141554,939.235293662516" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Registro Exitoso]"
-          TopLeft="504.190476962903,514.964705574017">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación]"
+          TopLeft="288.14285758381,887.247058429396">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-59.5523809934347,123.858823617891"
+              EndConnector="0,51.9882352331202"
               Start="0,0"
-              End="-59.5523809934347,116.358823617891">
+              End="0,44.4882352331202">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,57.8169355797248" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,57.8169355797248"
-                    Point2="0,61.8169355797248"
-                    Point3="-4,61.8169355797248" />
-                  <mssgle:LineSegment
-                    End="-55.5523809934347,61.8169355797248" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-55.5523809934347,61.8169355797248"
-                    Point2="-59.5523809934347,61.8169355797248"
-                    Point3="-59.5523809934347,65.8169355797248" />
-                  <mssgle:LineSegment
-                    End="-59.5523809934347,116.358823617891" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-65.6482217467173,66.8169355797248,71.7440625,11.384765625"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de Unión de todo 12]"
-          TopLeft="420.371429302802,680.423529191908">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-9.31428572645001,48.3294116494168"
-              Start="0,0"
-              End="-9.31428572645001,40.8294116494168">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,20.1647058247084" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,20.1647058247084"
-                    Point2="0,24.1647058247084"
-                    Point3="-4,24.1647058247084" />
-                  <mssgle:LineSegment
-                    End="-5.31428572645001,24.1647058247084" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-5.31428572645001,24.1647058247084"
-                    Point2="-9.31428572645001,24.1647058247084"
-                    Point3="-9.31428572645001,28.1647058247084" />
-                  <mssgle:LineSegment
-                    End="-9.31428572645001,40.8294116494168" />
+                    End="0,44.4882352331202" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -15048,32 +15044,36 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
+        <NodeLayout
+          Size="176.8,41.6"
+          Id="Package\Tarea Flujo de datos\Destino de OLE DB 4"
+          TopLeft="1.42857143161274,927.847058212892" />
         <EdgeLayout
-          Id="Package\Tarea Flujo de datos.Paths[Salida de conversión de datos3]"
-          TopLeft="359.371429079285,222.835293958788">
+          Id="Package\Tarea Flujo de datos.Paths[Salida de ordenación6]"
+          TopLeft="103.771428674825,860.588234879875">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="150.285714699297,151.870588065709"
+              EndConnector="-13.9428572432118,67.2588233330173"
               Start="0,0"
-              End="150.285714699297,144.370588065709">
+              End="-13.9428572432118,59.7588233330173">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,57.5371733461055" />
+                    End="0,29.6294116665086" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,57.5371733461055"
-                    Point2="0,61.5371733461055"
-                    Point3="4,61.5371733461055" />
+                    Point1="0,29.6294116665086"
+                    Point2="0,33.6294116665086"
+                    Point3="-4,33.6294116665086" />
                   <mssgle:LineSegment
-                    End="146.285714699297,61.5371733461055" />
+                    End="-9.94285724321176,33.6294116665086" />
                   <mssgle:CubicBezierSegment
-                    Point1="146.285714699297,61.5371733461055"
-                    Point2="150.285714699297,61.5371733461055"
-                    Point3="150.285714699297,65.5371733461055" />
+                    Point1="-9.94285724321176,33.6294116665086"
+                    Point2="-13.9428572432118,33.6294116665086"
+                    Point3="-13.9428572432118,37.6294116665086" />
                   <mssgle:LineSegment
-                    End="150.285714699297,144.370588065709" />
+                    End="-13.9428572432118,59.7588233330173" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -15086,33 +15086,7 @@
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 7">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
     design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 3">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 6">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -15138,19 +15112,6 @@
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 5">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
     design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 1">
     <Properties>
       <Property>
@@ -15164,7 +15125,7 @@
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 4">
+    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -15177,7 +15138,46 @@
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB">
+    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 5">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 7">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 6">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Tarea Flujo de datos\Destino de OLE DB 4">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>

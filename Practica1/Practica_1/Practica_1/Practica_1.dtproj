@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">KEV</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAD8l3DUsJ4ku19ZExtGUrCQAAAAACAAAAAAAQZgAAAAEAACAAAABRpJh/TZiloSrVkIzqTVWzxpDLDjeTZ5V/53viPwA9XAAAAAAOgAAAAAIAACAAAAAqgS6C1jH/A9oqbyoJSXcT5JQcFyODOMkTdNLBF6hRCpAAAAAdL3vvJv14W2ykHF8/l3pLARXYqFtxi41JuSzWJZkt5WTrXMjGn80rK6uWVMfpL3YXQuc3A/rLn7ypeFKWpk/DmaxB0Gf6D275pFjwpztvqvZYl3AvfTYC5n8SiqZh6r+gzBRxs+XBl/5329XLuW5u5GjkGZ9tmNDSE0DNDKnsKxNv3xBbVhyeY6ZXbd5hmXdAAAAAtIJyZW/VNIzfGZuAgkkoWQ0vux2kzeiiNjN2cLAlAdDbv+qGX3KWaQvaf/2j8Lz2yYOr2GDWPyPCVfjCvpg8hg==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAD8l3DUsJ4ku19ZExtGUrCQAAAAACAAAAAAAQZgAAAAEAACAAAACE1LPhWnNKBc+1p1lSQpuqZ0kSy9Q6iABx7vJPNPX6rgAAAAAOgAAAAAIAACAAAAB9+IF5jdM13QLF++24NtwkxU+Qen9TDRy4HNr1/GjYwZAAAAAFhrlZMFF9l5W/dFqDXLwkgmPsomvvJhj94cj+zzzT6TkeJhquqQm7LkK3mrV5ZjiFI+9d/X24aAlm+hOp1gs5Q24VaT7M4X3u08GeYtlza3Nry1csMvuefU86K6ttkxT68Ql5txWV7R+j4fsnqikFwFI2JdU6dh2ZGsVm9Te+DYzeQVLDyf1bjY1tq2X2N9ZAAAAABlyfyWkoYQmqK2yp/C82LFgoTRsQkCNv9L0+BXU+diIioyo7y9tTRBahrmKHfFPAoUDRU3c9CPbtc2l8xuq9lg==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -42,10 +42,10 @@
                 <SSIS:Property SSIS:Name="Name">Package</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">225</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">243</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{01DB3431-31B5-4FFE-9F43-CDE1118CAA33}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{C62D6A61-6459-4C20-8D82-36D3C5CEF27F}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -214,6 +214,8 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">
+                    </SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -409,6 +411,8 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">
+                    </SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -442,7 +446,7 @@
                     <SSIS:Property SSIS:Name="DataType">3</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.ConnectByProxy">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.ConnectByProxy">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -457,7 +461,7 @@
                     <SSIS:Property SSIS:Name="DataType">3</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.ConnectionString">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.ConnectionString">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -468,11 +472,11 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=Kev\SQLEXPRESS;Initial Catalog=SG_Food;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Package-{068E0256-2FF7-4BB1-AFC9-5D33243EE6B5}Kev\SQLEXPRESS.SG_Food;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=Kev;Initial Catalog=SG_Food;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Package-{640F645A-95E0-4219-9BE8-7F4DC16FB3DE}Kev.SG_Food;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.ConnectRetryCount">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.ConnectRetryCount">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -487,7 +491,7 @@
                     <SSIS:Property SSIS:Name="DataType">9</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.ConnectRetryInterval">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.ConnectRetryInterval">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -502,7 +506,7 @@
                     <SSIS:Property SSIS:Name="DataType">9</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.ConnectUsingManagedIdentity">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.ConnectUsingManagedIdentity">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -517,7 +521,7 @@
                     <SSIS:Property SSIS:Name="DataType">3</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.InitialCatalog">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.InitialCatalog">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -532,7 +536,7 @@
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.Password">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.Password">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -546,7 +550,7 @@
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.RetainSameConnection">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.RetainSameConnection">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -561,7 +565,7 @@
                     <SSIS:Property SSIS:Name="DataType">3</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.ServerName">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.ServerName">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
@@ -572,11 +576,11 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Kev\SQLEXPRESS</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Kev</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
-                <SSIS:Parameter SSIS:Name="CM.Kev\SQLEXPRESS.SG_Food.UserName">
+                <SSIS:Parameter SSIS:Name="CM.Kev.SG_Food.UserName">
                   <SSIS:Properties>
                     <SSIS:Property SSIS:Name="ID">
                     </SSIS:Property>
