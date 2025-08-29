@@ -1,6 +1,6 @@
 ﻿<Infos>
   <Item name="SG Food.cube">
-    <Time>638919198644521192</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>129</b>
       <b>228</b>
@@ -25,7 +25,7 @@
     </Hash>
   </Item>
   <Item name="SG Food.partitions">
-    <Time>638919198644665493</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>238</b>
       <b>221</b>
@@ -50,7 +50,7 @@
     </Hash>
   </Item>
   <Item name="Producto.dim">
-    <Time>638919198220397001</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>47</b>
       <b>87</b>
@@ -75,7 +75,7 @@
     </Hash>
   </Item>
   <Item name="SG Food.dsv">
-    <Time>638919197470134633</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>151</b>
       <b>17</b>
@@ -100,7 +100,7 @@
     </Hash>
   </Item>
   <Item name="Vendedor.dim">
-    <Time>638919198083995326</Time>
+    <Time>638919922982191926</Time>
     <Hash length="20">
       <b>180</b>
       <b>200</b>
@@ -125,7 +125,7 @@
     </Hash>
   </Item>
   <Item name="Proveedor.dim">
-    <Time>638919197793212023</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>62</b>
       <b>6</b>
@@ -149,33 +149,33 @@
       <b>141</b>
     </Hash>
   </Item>
-  <Item name="PracticaDos.database">
-    <Time>638919196240656312</Time>
+  <Item name="SG Food.ds">
+    <Time>638919965816089697</Time>
     <Hash length="20">
-      <b>158</b>
+      <b>6</b>
+      <b>97</b>
+      <b>188</b>
       <b>233</b>
-      <b>217</b>
-      <b>34</b>
-      <b>90</b>
-      <b>123</b>
-      <b>186</b>
-      <b>243</b>
-      <b>211</b>
-      <b>208</b>
-      <b>253</b>
-      <b>135</b>
-      <b>181</b>
-      <b>100</b>
-      <b>52</b>
-      <b>205</b>
-      <b>36</b>
-      <b>76</b>
-      <b>224</b>
-      <b>5</b>
+      <b>178</b>
+      <b>190</b>
+      <b>227</b>
+      <b>155</b>
+      <b>239</b>
+      <b>59</b>
+      <b>107</b>
+      <b>236</b>
+      <b>48</b>
+      <b>96</b>
+      <b>64</b>
+      <b>252</b>
+      <b>218</b>
+      <b>177</b>
+      <b>194</b>
+      <b>206</b>
     </Hash>
   </Item>
   <Item name="Sucursal.dim">
-    <Time>638919198346652784</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>196</b>
       <b>18</b>
@@ -200,7 +200,7 @@
     </Hash>
   </Item>
   <Item name="Cliente.dim">
-    <Time>638919197972903679</Time>
+    <Time>638919922982048335</Time>
     <Hash length="20">
       <b>228</b>
       <b>35</b>
@@ -224,29 +224,29 @@
       <b>214</b>
     </Hash>
   </Item>
-  <Item name="SG Food.ds">
-    <Time>638919260674866125</Time>
+  <Item name="PracticaDos.database">
+    <Time>638919922982048335</Time>
     <Hash length="20">
-      <b>107</b>
-      <b>154</b>
-      <b>52</b>
-      <b>194</b>
-      <b>15</b>
-      <b>196</b>
-      <b>129</b>
-      <b>66</b>
-      <b>7</b>
-      <b>35</b>
-      <b>226</b>
-      <b>62</b>
-      <b>209</b>
-      <b>151</b>
-      <b>14</b>
-      <b>106</b>
-      <b>114</b>
-      <b>27</b>
-      <b>47</b>
+      <b>158</b>
+      <b>233</b>
+      <b>217</b>
+      <b>34</b>
       <b>90</b>
+      <b>123</b>
+      <b>186</b>
+      <b>243</b>
+      <b>211</b>
+      <b>208</b>
+      <b>253</b>
+      <b>135</b>
+      <b>181</b>
+      <b>100</b>
+      <b>52</b>
+      <b>205</b>
+      <b>36</b>
+      <b>76</b>
+      <b>224</b>
+      <b>5</b>
     </Hash>
   </Item>
 </Infos>

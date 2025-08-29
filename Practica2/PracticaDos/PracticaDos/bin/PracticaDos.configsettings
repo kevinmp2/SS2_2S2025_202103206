@@ -3,7 +3,8 @@
     <DataSources>
       <DataSource>
         <ID>SG Food</ID>
-        <ConnectionString>Provider=SQLOLEDB.1;Data Source=Kev;Integrated Security=SSPI;Initial Catalog=SG_Food</ConnectionString>
+        <ConnectionString>Data Source=DESKTOP-NLB4BS2;Initial Catalog=SG_Food;Integrated Security=True;Encrypt=False</ConnectionString>
+        <ManagedProvider>System.Data.SqlClient</ManagedProvider>
         <ImpersonationInfo>
           <ImpersonationMode xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">ImpersonateServiceAccount</ImpersonationMode>
           <ImpersonationInfoSecurity xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">Unchanged</ImpersonationInfoSecurity>

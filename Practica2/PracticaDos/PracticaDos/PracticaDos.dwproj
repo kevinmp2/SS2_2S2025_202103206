@@ -60,13 +60,14 @@
           <ConfigurationSetting>
             <Id>SG Food</Id>
             <Name>SG Food</Name>
-            <Value xsi:type="xsd:string">Provider=SQLOLEDB.1;Data Source=Kev;Integrated Security=SSPI;Initial Catalog=SG_Food</Value>
+            <Value xsi:type="xsd:string">Data Source=DESKTOP-NLB4BS2;Initial Catalog=SG_Food;Integrated Security=True;Encrypt=False</Value>
           </ConfigurationSetting>
         </ConnectionMappings>
         <ConnectionProviderMappings>
           <ConfigurationSetting>
             <Id>SG Food</Id>
             <Name>SG Food</Name>
+            <Value xsi:type="xsd:string">System.Data.SqlClient</Value>
           </ConfigurationSetting>
         </ConnectionProviderMappings>
         <ConnectionSecurityMappings>

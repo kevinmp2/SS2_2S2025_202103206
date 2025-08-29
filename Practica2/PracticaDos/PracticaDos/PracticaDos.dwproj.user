@@ -3,7 +3,7 @@
     <Configuration>
       <Name>Development</Name>
       <Options>
-        <TargetServer>KEV</TargetServer>
+        <TargetServer>DESKTOP-NLB4BS2</TargetServer>
         <TargetDatabase>PracticaDos</TargetDatabase>
         <StartObject>
           <ObjectId></ObjectId>
