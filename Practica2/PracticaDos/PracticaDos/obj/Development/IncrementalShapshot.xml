@@ -19,56 +19,56 @@
     <ObjectSnapshots>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
-        <TimeStamp>BmG86bK+45vvO2vsMGBA/Nqxws4=8/28/2025 4:49:41 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>BmG86bK+45vvO2vsMGBA/Nqxws4=8/29/2025 7:12:03 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>SG Food</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.DataSourceView</Type>
-        <TimeStamp>lxFnCBtwrpM33Zdy1CrqRbEZAh4=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>lxFnCBtwrpM33Zdy1CrqRbEZAh4=8/29/2025 7:12:03 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>SG Food</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>PgaPvC4+ecnxjayWQcPRpDIVso0=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>+yOttmHb7L6d8sw3osdaWoLSgf8=8/29/2025 7:23:04 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>Proveedor</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>5CM5Lv+1all1L310Z52xTrXCSdY=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>mJDh6V3XwU7fNftAiEYv0gME+KQ=8/29/2025 7:22:37 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>Cliente</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>tMhPBOyHjwAp2yojpDuxgC+pWqE=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>jf981m2+Knl1VE4S0BGjva/Y3UY=8/29/2025 7:23:11 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>Vendedor</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>L1cceowLRpSbsavOIPs/CTUptp4=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>G/WQVTTsnc4FxSyhSU4mfnmQF/E=8/29/2025 7:19:27 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>Producto</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>xBL9eKkmUIhNeGu23Eb1bZZwB+c=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>2lfCOT44aFtLs4VVxgva9mb9yAE=8/29/2025 7:18:07 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>Sucursal</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Cube</Type>
-        <TimeStamp>geQG9Y5PT6sx464QTRdxxeWDmqA=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM7t0sPhmnfqBuI1QNGW7iwxHAuJU=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+        <TimeStamp>53e9eN1PS3q22UgrNwWH9r0EkVw=8/29/2025 7:23:04 PM8/29/2025 7:12:03 PM7t0sPhmnfqBuI1QNGW7iwxHAuJU=8/29/2025 7:12:03 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>SG Food</String>
         </ID>
@@ -76,7 +76,7 @@
     </ObjectSnapshots>
     <DatabaseSnapshot>
       <Type>Microsoft.AnalysisServices.Database</Type>
-      <TimeStamp>nunZIlp7uvPT0P2HtWQ0zSRM4AU=8/28/2025 3:38:18 PM8/28/2025 3:38:18 PM</TimeStamp>
+      <TimeStamp>nunZIlp7uvPT0P2HtWQ0zSRM4AU=8/29/2025 7:12:03 PM8/29/2025 7:12:03 PM</TimeStamp>
       <ID>
         <String>PracticaDos</String>
       </ID>
@@ -85,5 +85,5 @@
   </Snapshot>
   <AssemblyLocations />
   <ProcessingComplete>true</ProcessingComplete>
-  <LastDeployed>2025-08-28T22:49:49.246667Z</LastDeployed>
+  <LastDeployed>2025-08-30T01:23:58.513333Z</LastDeployed>
 </DeploymentSnapshot>

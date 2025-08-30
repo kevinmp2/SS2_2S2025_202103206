@@ -1,10 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\",
+  "WorkspaceRootPath": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\SG Food.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "AbsoluteMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\SG Food.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
       "RelativeMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|solutionrelative:PracticaDos\\SG Food.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Vendedor.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|solutionrelative:PracticaDos\\Vendedor.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Proveedor.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|solutionrelative:PracticaDos\\Proveedor.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Cliente.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0769DACD-9D7E-D552-1BCA-0CFB49ABEDE6}|PracticaDos\\PracticaDos.dwproj|solutionrelative:PracticaDos\\Cliente.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,23 +26,59 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{7cc9e714-2774-4fc6-8631-a07eee703286}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "SG Food.cube [Design]",
-              "DocumentMoniker": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\SG Food.cube",
+              "DocumentMoniker": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\SG Food.cube",
               "RelativeDocumentMoniker": "PracticaDos\\SG Food.cube",
-              "ToolTip": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\SG Food.cube [Design]",
+              "ToolTip": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\SG Food.cube [Design]",
               "RelativeToolTip": "PracticaDos\\SG Food.cube [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-08-28T01:31:04.498Z",
+              "WhenOpened": "2025-08-30T01:23:37.033Z",
               "EditorCaption": " [Design]"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{7cc9e714-2774-4fc6-8631-a07eee703286}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Proveedor.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Proveedor.dim",
+              "RelativeDocumentMoniker": "PracticaDos\\Proveedor.dim",
+              "ToolTip": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Proveedor.dim [Design]",
+              "RelativeToolTip": "PracticaDos\\Proveedor.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-30T01:22:40.982Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Cliente.dim",
+              "RelativeDocumentMoniker": "PracticaDos\\Cliente.dim",
+              "ToolTip": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Cliente.dim [Design]",
+              "RelativeToolTip": "PracticaDos\\Cliente.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-30T01:20:47.442Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vendedor.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Vendedor.dim",
+              "RelativeDocumentMoniker": "PracticaDos\\Vendedor.dim",
+              "ToolTip": "C:\\Users\\kewin\\Documents\\Seminario2\\SS2_2S2025_202103206\\SS2_2S2025_202103206\\Practica2\\PracticaDos\\PracticaDos\\Vendedor.dim [Design]",
+              "RelativeToolTip": "PracticaDos\\Vendedor.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-30T01:19:54.716Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }
