@@ -26,7 +26,7 @@
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.DataSourceView</Type>
-        <TimeStamp>nYWwMxvCKLm4EiQrhMHrMaNOjMg=8/29/2025 7:28:38 PM8/29/2025 7:12:03 PM</TimeStamp>
+        <TimeStamp>fdLiinjr8ZNzrhccI8Qk08KLFa0=8/29/2025 8:39:49 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>SG Food</String>
         </ID>
@@ -61,14 +61,14 @@
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Dimension</Type>
-        <TimeStamp>2lfCOT44aFtLs4VVxgva9mb9yAE=8/29/2025 7:18:07 PM8/29/2025 7:12:03 PM</TimeStamp>
+        <TimeStamp>2lfCOT44aFtLs4VVxgva9mb9yAE=8/29/2025 8:39:01 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>Sucursal</String>
         </ID>
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Cube</Type>
-        <TimeStamp>uB2MfLQNA7iPJbJ5g9lIl5x4HC4=8/29/2025 8:02:26 PM8/29/2025 7:12:03 PMlELPyJl3EaznWe8t6kFlJqK90Io=8/29/2025 7:30:03 PM8/29/2025 7:12:03 PM</TimeStamp>
+        <TimeStamp>WsPTsLCazdkFozus8tKQQjiMJHA=8/29/2025 9:46:46 PM8/29/2025 7:12:03 PMlELPyJl3EaznWe8t6kFlJqK90Io=8/29/2025 7:30:03 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>SG Food</String>
         </ID>
@@ -85,5 +85,5 @@
   </Snapshot>
   <AssemblyLocations />
   <ProcessingComplete>true</ProcessingComplete>
-  <LastDeployed>2025-08-30T02:02:35.886667Z</LastDeployed>
+  <LastDeployed>2025-08-30T03:46:52.696667Z</LastDeployed>
 </DeploymentSnapshot>
