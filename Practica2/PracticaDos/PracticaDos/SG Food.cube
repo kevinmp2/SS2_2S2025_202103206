@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4142ecfc-9c92-4b4f-96e4-d1cb55b5fee9" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="a112a356-22f7-4e05-8899-5addd7e8ce2b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>SG Food</ID>
   <Name>SG Food</Name>
   <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
@@ -8,7 +8,7 @@
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
       <Value>
         <dds xmlns="">
-          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="15" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-7508" scrolltop="-987" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="19664" y="11303" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="30" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-7508" scrolltop="1808" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="24236" y="11303" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
             <font>
               <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
             </font>
@@ -19,7 +19,7 @@
           <layoutmanager>
             <ddsxmlobj />
           </layoutmanager>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Sucursal" left="11170" top="540" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3302" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Sucursal" left="11170" top="540" logicalid="15" controlid="1" masterid="0" hint1="0" hint2="0" width="3302" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000e60c000003090000" />
             </control>
@@ -30,7 +30,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Producto" left="20" top="540" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3344" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Producto" left="20" top="540" logicalid="16" controlid="2" masterid="0" hint1="0" hint2="0" width="3344" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000100d000003090000" />
             </control>
@@ -41,7 +41,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Hecho_Compra" left="5764" top="0" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3006" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Hecho_Compra" left="5764" top="0" logicalid="17" controlid="3" masterid="0" hint1="0" hint2="0" width="3006" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000be0b00003b0d0000" />
             </control>
@@ -52,7 +52,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Vendedor" left="11146" top="10854" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3450" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Vendedor" left="11146" top="10854" logicalid="18" controlid="4" masterid="0" hint1="0" hint2="0" width="3450" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e00007a0d000034060000" />
             </control>
@@ -63,7 +63,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Proveedor" left="5500" top="5787" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3535" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Proveedor" left="5500" top="5787" logicalid="19" controlid="5" masterid="0" hint1="0" hint2="0" width="3535" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000cf0d000034060000" />
             </control>
@@ -74,7 +74,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Cliente" left="5722" top="15922" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="3048" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Cliente" left="5722" top="15922" logicalid="20" controlid="6" masterid="0" hint1="0" hint2="0" width="3048" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000e80b00009b070000" />
             </control>
@@ -85,7 +85,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Hecho_Venta" left="5746" top="9775" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Hecho_Venta" left="5746" top="9775" logicalid="21" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="3747" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000a30e0000" />
             </control>
@@ -96,7 +96,7 @@
             </layoutobject>
             <shape groupshapeid="0" groupnode="0" />
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8470" top="1294" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8470" top="1294" logicalid="22" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -114,7 +114,7 @@
               <point x="8770" y="1693" />
             </connector>
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7496" top="2348" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="5725" height="7727" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7496" top="2348" logicalid="23" controlid="9" masterid="0" hint1="0" hint2="0" width="5725" height="7727" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -134,7 +134,7 @@
               <point x="7796" y="9775" />
             </connector>
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3064" top="1294" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3064" top="1294" logicalid="24" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -152,7 +152,7 @@
               <point x="5764" y="1693" />
             </connector>
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1293" top="2348" logicalid="11" controlid="11" masterid="0" hint1="0" hint2="0" width="5153" height="7727" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1293" top="2348" logicalid="25" controlid="11" masterid="0" hint1="0" hint2="0" width="5153" height="7727" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -172,7 +172,7 @@
               <point x="6146" y="9775" />
             </connector>
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6868" top="3087" logicalid="12" controlid="12" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6868" top="3087" logicalid="26" controlid="12" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -190,7 +190,7 @@
               <point x="7267" y="3387" />
             </connector>
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8446" top="11249" logicalid="13" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8446" top="11249" logicalid="27" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -208,7 +208,7 @@
               <point x="8746" y="11648" />
             </connector>
           </ddscontrol>
-          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6847" top="13222" logicalid="14" controlid="14" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6847" top="13222" logicalid="28" controlid="14" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
             <control>
               <ddsxmlobj>
                 <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
@@ -247,7 +247,7 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-      <Value>-987</Value>
+      <Value>1808</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
@@ -265,114 +265,114 @@
   <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="9bbb8bf2-595c-40ef-a0ee-bd30554e998d">
+    <Dimension dwd:design-time-name="00ee1090-01fc-4d02-b02b-7721aa4b0df6">
       <ID>Proveedor</ID>
       <Name>Proveedor</Name>
       <DimensionID>Proveedor</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="9282de37-ae10-4ecc-ab5e-02e66d599629">
+        <Attribute dwd:design-time-name="24102d24-165a-44da-9df3-a8901b1c28a5">
           <AttributeID>Cod Proveedor</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c4a9b997-d17a-440e-abe5-fcb1bd93f1d6">
+        <Attribute dwd:design-time-name="814c9956-2bba-49ed-8a34-3d262a527213">
           <AttributeID>Nombre Proveedor</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="014e9283-1741-4b2e-bce3-f9c22b3be0a0">
+        <Hierarchy dwd:design-time-name="530f4592-e922-4868-b207-57211ef5227d">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="e95359ae-8d17-4dd6-98c8-790ad4d99ce5">
+    <Dimension dwd:design-time-name="93063cac-9179-402e-9f8e-c7e6b812637b">
       <ID>Producto</ID>
       <Name>Producto</Name>
       <DimensionID>Producto</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="dce3d163-ddd6-4080-950e-9a2cdca62d1a">
+        <Attribute dwd:design-time-name="bbbc771f-f81c-4737-b858-23e55cdb5515">
           <AttributeID>Cod Producto</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="9bf02775-7edf-4221-93c0-883e51529d17">
+        <Attribute dwd:design-time-name="b9b44adc-e58d-42eb-ae76-0abc44cd1b83">
           <AttributeID>Nombre Producto</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="0a3eae71-9351-4ae9-b075-f063d72848ba">
+        <Attribute dwd:design-time-name="9d57a822-03a5-405d-ab3e-cc16aaaec785">
           <AttributeID>Marca Producto</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="3b097079-5a91-48da-8afa-8527dc4c5ebb">
+        <Attribute dwd:design-time-name="25f69afc-0707-4497-a34d-38b8af5ffb3d">
           <AttributeID>Categoria</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="067b8951-44f4-4771-ac1c-b4ad4a4a343f">
+        <Hierarchy dwd:design-time-name="622eec35-e597-499d-9bf2-e13f18a9b46e">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="7a7460bb-d6b8-498b-952f-76cbdab60aa4">
+    <Dimension dwd:design-time-name="5bae9f6a-2774-4a85-81a7-d1613df6cf2c">
       <ID>Sucursal</ID>
       <Name>Sucursal</Name>
       <DimensionID>Sucursal</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="dead6829-f40c-4010-ba0d-c4f6c079072f">
+        <Attribute dwd:design-time-name="db806065-a2ec-4cfb-8f2a-e2d910351e9c">
           <AttributeID>Cod Sucursal</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="f2dcce29-e13e-4680-852c-93eb5436d752">
+        <Attribute dwd:design-time-name="4f37f763-81d3-4ca4-b3d2-7edfba9deb05">
           <AttributeID>Nombre Sucursal</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c3405ab6-8453-4a3b-8c4a-7cefc89e959b">
+        <Attribute dwd:design-time-name="134c5c66-bf91-4818-98d7-efad6b33658e">
           <AttributeID>Region</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="320fd89c-b4f4-4a1a-9bc6-2383a8a464a1">
+        <Attribute dwd:design-time-name="8a90923c-09b0-40a3-894f-c3f766a73682">
           <AttributeID>Departamento</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="fabc2c1d-7757-462e-9fb0-6e7e6027f272">
+        <Hierarchy dwd:design-time-name="0674710d-3b27-48ba-8bfc-19643053c074">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="7882ef65-6b2c-4bf5-9ba0-4f35283f63ad">
+    <Dimension dwd:design-time-name="ca79dc61-ce8a-4aa3-9671-75701dfd27b6">
       <ID>Cliente</ID>
       <Name>Cliente</Name>
       <DimensionID>Cliente</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="b8b81f0b-3515-49d9-a833-b85bd61a7dd5">
+        <Attribute dwd:design-time-name="3a5ce069-39fe-4d1f-a39c-5ce70340ac97">
           <AttributeID>Cod Cliente</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="08353949-8e1c-4fc9-bdff-00f4189e70c2">
+        <Attribute dwd:design-time-name="ca8d3dc2-e142-4c80-8ab1-df79757457d5">
           <AttributeID>Nombre Cliente</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="6a9ceafc-aeb7-4a96-91f8-bacb820ab228">
+        <Attribute dwd:design-time-name="57cc9077-30c3-48d8-aa67-a4e6f013c753">
           <AttributeID>Tipo Cliente</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="58f7ac98-549a-4664-88ab-53f346b23017">
+        <Hierarchy dwd:design-time-name="31f13dda-ba97-46a3-8894-7b64c22d4fc3">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
-    <Dimension dwd:design-time-name="a0a08c4c-1b89-4fe6-97f7-2a683892c283">
+    <Dimension dwd:design-time-name="665ad266-3301-4316-b891-05fe1310e94f">
       <ID>Vendedor</ID>
       <Name>Vendedor</Name>
       <DimensionID>Vendedor</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="a536353d-41dc-4b94-b24b-b924303a1a63">
+        <Attribute dwd:design-time-name="01565f09-7c5f-4b72-9f41-c3815b4a0fcd">
           <AttributeID>Cod Vendedor</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="0981de73-89d8-4cc9-b124-cd8938ed2180">
+        <Attribute dwd:design-time-name="47c41cdd-7e0b-4732-b97a-c3ebb342b440">
           <AttributeID>Nombre Vendedor</AttributeID>
         </Attribute>
       </Attributes>
       <Hierarchies>
-        <Hierarchy dwd:design-time-name="75c184a5-f598-4f92-ba8a-d2e040750543">
+        <Hierarchy dwd:design-time-name="689aa58d-806b-4ea6-b0a9-eac28093e0c6">
           <HierarchyID>Hierarchy</HierarchyID>
         </Hierarchy>
       </Hierarchies>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="cceeb06f-575b-4956-bea5-7286f422d54d">
+    <MeasureGroup dwd:design-time-name="70618119-3123-48da-a6f9-dda6c89e2e11">
       <ID>Hecho Compra</ID>
       <Name>Hecho Compra</Name>
       <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
@@ -380,37 +380,48 @@
       <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="c3b7dcb0-5b0b-4c08-b158-cb9112e93662">
+        <Measure dwd:design-time-name="b50b15e7-301f-411d-8a19-a8baf91b675f">
           <ID>Unidades</ID>
           <Name>Unidades</Name>
-          <Source dwd:design-time-name="e606048c-7c5c-4b74-868d-80313ecaf6ff">
+          <Source dwd:design-time-name="5b8147e7-22f3-41d0-b05a-0513678b362f">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="0e911f00-2adc-441f-af5c-734ce35c6db5">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ed2c4c77-f143-4ad1-8462-972e03dd05cd">
               <TableID>dbo_Hecho_Compra</TableID>
               <ColumnID>Unidades</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="edb2d06e-52ab-48b9-a3c4-1bbf0a81937e">
+        <Measure dwd:design-time-name="6cd283b2-17f8-4748-bf36-d3e577198b75">
           <ID>Costo Unitario</ID>
           <Name>Costo Unitario</Name>
-          <Source dwd:design-time-name="d1db4205-90b9-441c-9f95-dbe4cbb78ac4">
+          <Source dwd:design-time-name="15eba798-53c3-4436-b7fc-4d2320974c50">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="723ed5c8-98c8-4fe8-86f9-55f44caa15f9">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b4f4d061-899f-464f-bfdc-026aff63416d">
               <TableID>dbo_Hecho_Compra</TableID>
               <ColumnID>CostoUnitario</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="32abac94-430b-4531-aac1-601d5b447c75">
+        <Measure dwd:design-time-name="8c7841b3-3233-45f3-aa96-169a5f8662fa">
           <ID>Hecho Compra Count</ID>
           <Name>Hecho Compra Count</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="380b1083-d568-43b3-9a7f-3108e539496f">
+          <Source dwd:design-time-name="e41c74f6-479a-48e4-a5ea-1c413b5ccfaa">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="c654edc0-a3b4-4101-8c40-970a353c16a7">
+            <Source xsi:type="RowBinding" dwd:design-time-name="df2b8c6c-7760-412f-b6b4-94f5ea945834">
               <TableID>dbo_Hecho_Compra</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="63f640d6-07a6-4076-b474-524d5cbb351b">
+          <ID>Total Compras</ID>
+          <Name>Total Compras</Name>
+          <Source dwd:design-time-name="ed544e5b-adb1-4d54-b451-10c6cc62983a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3817c5cd-7aec-4116-ab2c-ae583afae960">
+              <TableID>dbo_Hecho_Compra</TableID>
+              <ColumnID>TotalCompras</ColumnID>
             </Source>
           </Source>
         </Measure>
@@ -418,17 +429,17 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="74b040da-af59-4d15-a473-078a2f3b80af">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="90aefc9e-eed1-427a-91ee-aaedfe70f390">
           <CubeDimensionID>Proveedor</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="172e6b36-4a86-4818-a715-b558bf39fd61">
+            <Attribute dwd:design-time-name="dc43926a-cca7-42ae-a1e0-c283024d0e94">
               <AttributeID>Cod Proveedor</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="6cb91084-61c3-4914-8a14-4da558cac87e">
+                <KeyColumn dwd:design-time-name="9830ae17-3153-4752-b330-a20c3afeb452">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7a6a9e6b-b7a6-4e65-9d93-ab2dd5f03f59">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="92d24f76-e30f-4be4-8fd3-ba454f27dff6">
                     <TableID>dbo_Hecho_Compra</TableID>
                     <ColumnID>CodProveedor</ColumnID>
                   </Source>
@@ -438,17 +449,17 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="47ae5843-d66e-4de0-b6f5-da9219ee89a5">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="886c6194-a3d1-47c3-b0ec-ec8f27bc8712">
           <CubeDimensionID>Producto</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="4ff9054e-1d05-4ab0-962a-b9b078cdfb2b">
+            <Attribute dwd:design-time-name="68e1e89d-cc9d-4d4f-8575-89d8084c0fb0">
               <AttributeID>Cod Producto</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="8ac0a08c-b2c5-4757-87ef-0ff9f98bbf5d">
+                <KeyColumn dwd:design-time-name="4094558d-f4e1-4db5-b7c3-b1ce18a53f0e">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ddc9cedf-ba77-4d7c-8a8a-b3c00de6d58b">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7ccf4c11-e1df-467c-9c91-ee878166466b">
                     <TableID>dbo_Hecho_Compra</TableID>
                     <ColumnID>CodProducto</ColumnID>
                   </Source>
@@ -458,17 +469,17 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="19e4eca0-3c1a-4ed5-9895-8926c40ead38">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="0399a324-db45-4537-b332-ec27820cc755">
           <CubeDimensionID>Sucursal</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="2e319334-71dc-4cd0-a110-546f39e51d9e">
+            <Attribute dwd:design-time-name="c116e66d-4ac4-4b69-af84-03b11dda1405">
               <AttributeID>Cod Sucursal</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="81415b22-a763-4fa1-8213-e921d00b8527">
+                <KeyColumn dwd:design-time-name="7a7a729c-28a6-4d68-affd-e8cf79f2d15e">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bab7e822-cb3f-45c0-8331-a9335e81a092">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="58dc2cf9-0fe5-4931-aa8b-ba0f910a13fa">
                     <TableID>dbo_Hecho_Compra</TableID>
                     <ColumnID>CodSucursal</ColumnID>
                   </Source>
@@ -481,7 +492,7 @@
       </Dimensions>
       <Partitions />
     </MeasureGroup>
-    <MeasureGroup dwd:design-time-name="c4b1e1fe-1f9b-42ce-9104-3c14e42f61ad">
+    <MeasureGroup dwd:design-time-name="d1643393-eb22-4784-be6d-1b3ba571b856">
       <ID>Hecho Venta</ID>
       <Name>Hecho Venta</Name>
       <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
@@ -489,37 +500,48 @@
       <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="4d5440de-a5ec-4c5c-a668-effa04a08f9f">
+        <Measure dwd:design-time-name="f9c27557-bf35-40cc-9c26-6d5d6c9fb7aa">
           <ID>Unidades - Hecho Venta</ID>
           <Name>Unidades - Hecho Venta</Name>
-          <Source dwd:design-time-name="3152d888-cdb5-417b-9e19-10c9bb204cb5">
+          <Source dwd:design-time-name="19473b9f-dca6-43a5-b180-4a5576511ca7">
             <DataType>Integer</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="53bb58a1-9b62-48b5-b08b-418f3b53585b">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="942f412a-35f2-4327-b507-0a4051c31dfd">
               <TableID>dbo_Hecho_Venta</TableID>
               <ColumnID>Unidades</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="2cebc68f-986d-47be-ad5a-eea089bdd011">
+        <Measure dwd:design-time-name="b4841a8e-4803-426c-bfd4-fe450fb459ba">
           <ID>Precio Unitario</ID>
           <Name>Precio Unitario</Name>
-          <Source dwd:design-time-name="fb0e09a9-fa06-495e-8471-c873560b357d">
+          <Source dwd:design-time-name="323b6d65-c315-4a8d-a899-515e6009482f">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="170d6203-690c-4214-9665-6d598669e851">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3b873790-a37b-452e-a7d9-1e7b3ba7cd02">
               <TableID>dbo_Hecho_Venta</TableID>
               <ColumnID>PrecioUnitario</ColumnID>
             </Source>
           </Source>
         </Measure>
-        <Measure dwd:design-time-name="7c77b6c2-676c-46c5-8bde-8367c0458297">
+        <Measure dwd:design-time-name="2c7f3f2a-4e67-45aa-8d59-abfa80509edd">
           <ID>Hecho Venta Count</ID>
           <Name>Hecho Venta Count</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="09b74f6a-cec5-49d7-a1af-3aa6bcaddee2">
+          <Source dwd:design-time-name="5659017f-72ba-498c-90dd-f2888e752c49">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="0adb2434-60dd-4b2f-af68-b1e7c1920293">
+            <Source xsi:type="RowBinding" dwd:design-time-name="00f33ffc-f687-4a6c-8cd1-b4f9396db388">
               <TableID>dbo_Hecho_Venta</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5b2fcf23-e24c-4b83-8790-7780f056b68a">
+          <ID>Total Ventas</ID>
+          <Name>Total Ventas</Name>
+          <Source dwd:design-time-name="736cbce9-7514-4755-bcb7-d6f90aae4344">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f63cfe30-ceb0-4de8-a6ad-23e1de869be7">
+              <TableID>dbo_Hecho_Venta</TableID>
+              <ColumnID>TotalVentas</ColumnID>
             </Source>
           </Source>
         </Measure>
@@ -527,17 +549,17 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="08ccd9ae-586d-4790-a035-2f47c6d570a5">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2a943ab7-5769-4d16-a5d4-8224b3bcdcf3">
           <CubeDimensionID>Cliente</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="897d3b59-86be-4845-9fcf-6bdca844c624">
+            <Attribute dwd:design-time-name="157f4a3e-2664-4e8c-833d-7b6199d83230">
               <AttributeID>Cod Cliente</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="b57738fd-c135-438b-8b80-9f1a076c6b3c">
+                <KeyColumn dwd:design-time-name="bac22b5c-0e95-45d3-9da7-0f608ed2863b">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d48d890f-4c60-4308-b4e9-13faa72ab096">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="62fa9d11-1ef3-4d0a-8653-5dd1f99b8c1d">
                     <TableID>dbo_Hecho_Venta</TableID>
                     <ColumnID>CodCliente</ColumnID>
                   </Source>
@@ -547,17 +569,17 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="53808069-b818-4f32-bae2-703b1ff14a91">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="61c0ffdf-420e-4812-844b-92fd105badc8">
           <CubeDimensionID>Vendedor</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="24b5d53a-9f32-4378-b465-e66f9a0b09f9">
+            <Attribute dwd:design-time-name="52dadf5d-e9e9-48a2-88be-bf5744a88f1c">
               <AttributeID>Cod Vendedor</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="755815d1-7da5-42d7-9cb5-aacf59e27da9">
+                <KeyColumn dwd:design-time-name="faba4812-a18e-4ce9-b19f-d7b5a453e672">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="34723a67-7106-4d2c-ab79-10447b1c67ca">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ac3d2653-c2dd-42ae-a757-f9208be7ebc3">
                     <TableID>dbo_Hecho_Venta</TableID>
                     <ColumnID>CodVendedor</ColumnID>
                   </Source>
@@ -567,17 +589,17 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e35b50c3-3c2b-4325-a65b-a7dcc583c9b9">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4a9ba6b8-7f34-492c-9a03-a1de121d2926">
           <CubeDimensionID>Producto</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="0d2e039c-f1a8-427c-9d09-2615d900644c">
+            <Attribute dwd:design-time-name="e5b6c49e-743e-4557-a9cb-acdd875b94d8">
               <AttributeID>Cod Producto</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="89b52a9c-e101-40bb-9fe2-2b982ef43d18">
+                <KeyColumn dwd:design-time-name="75b712a2-ee7e-4824-aec1-4b93fc5ba876">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e961bec5-5a2f-4cbf-bdf8-4ddc85e0b848">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c140fe74-c65e-4320-b730-0905505c5fd1">
                     <TableID>dbo_Hecho_Venta</TableID>
                     <ColumnID>CodProducto</ColumnID>
                   </Source>
@@ -587,17 +609,17 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="88d48a29-a1e0-4cb3-babf-7fb4f289d86f">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5d800924-e60a-41b6-a418-4b3ed4de3c8a">
           <CubeDimensionID>Sucursal</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="1d2ad8a1-a478-4ab9-bb7c-5d24c98609df">
+            <Attribute dwd:design-time-name="96198e84-c074-49ed-9c9c-3dbbe29e08df">
               <AttributeID>Cod Sucursal</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="39dd2e0c-c17e-4142-924e-02141ecff10e">
+                <KeyColumn dwd:design-time-name="cabfbf25-017b-4fb5-afb2-549d78867ed1">
                   <DataType>WChar</DataType>
                   <DataSize>200</DataSize>
                   <NullProcessing>UnknownMember</NullProcessing>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="57fc9cee-5015-456c-88e0-d8c6aab956c4">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7d46427d-f488-454d-ae4e-42753b26065b">
                     <TableID>dbo_Hecho_Venta</TableID>
                     <ColumnID>CodSucursal</ColumnID>
                   </Source>
@@ -611,7 +633,7 @@
       <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="3b11aede-d726-41d1-ba05-2fa2b7eabd55">
+  <Source dwd:design-time-name="7b2e1e32-22bc-45f1-ade6-d840081f91a6">
     <DataSourceViewID>SG Food</DataSourceViewID>
   </Source>
 </Cube>
