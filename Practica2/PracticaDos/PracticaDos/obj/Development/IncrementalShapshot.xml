@@ -68,7 +68,7 @@
       </ObjectSnapshot>
       <ObjectSnapshot>
         <Type>Microsoft.AnalysisServices.Cube</Type>
-        <TimeStamp>bIb1/cGFzsuJ4edBF/LkyFJTzY4=8/29/2025 7:30:03 PM8/29/2025 7:12:03 PMlELPyJl3EaznWe8t6kFlJqK90Io=8/29/2025 7:30:03 PM8/29/2025 7:12:03 PM</TimeStamp>
+        <TimeStamp>fi5+ZnxQfXkF13bYpZj9P8Bw9rI=8/29/2025 7:42:35 PM8/29/2025 7:12:03 PMlELPyJl3EaznWe8t6kFlJqK90Io=8/29/2025 7:30:03 PM8/29/2025 7:12:03 PM</TimeStamp>
         <ID>
           <String>SG Food</String>
         </ID>
@@ -85,5 +85,5 @@
   </Snapshot>
   <AssemblyLocations />
   <ProcessingComplete>true</ProcessingComplete>
-  <LastDeployed>2025-08-30T01:30:11.853333Z</LastDeployed>
+  <LastDeployed>2025-08-30T01:42:42.88Z</LastDeployed>
 </DeploymentSnapshot>

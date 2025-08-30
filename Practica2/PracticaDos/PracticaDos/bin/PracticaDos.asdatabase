@@ -363,7 +363,7 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2065" scrolltop="-4857" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7620" y="11303" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2065" scrolltop="-4857" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8975" y="11303" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
                   <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
                 </font>
@@ -374,7 +374,7 @@
               <layoutmanager>
                 <ddsxmlobj />
               </layoutmanager>
-              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Vendedor" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3450" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+              <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Vendedor" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3450" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
                 <control>
                   <ddsxmlobjectstreaminitwrapper binary="000e00007a0d000034060000" />
                 </control>
@@ -962,7 +962,7 @@
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
           <Value>
             <dds xmlns="">
-              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="30" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-7508" scrolltop="-987" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="24236" y="11303" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+              <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="30" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-7508" scrolltop="-5000" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="24236" y="11303" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
                 <font>
                   <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
                 </font>
@@ -1201,7 +1201,7 @@
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-          <Value>-987</Value>
+          <Value>-5000</Value>
         </Annotation>
         <Annotation>
           <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
@@ -1622,6 +1622,38 @@
       <Source>
         <DataSourceViewID>SG Food</DataSourceViewID>
       </Source>
+      <MdxScripts>
+        <MdxScript>
+          <ID>MdxScript</ID>
+          <Name>MdxScript</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <Commands>
+            <Command>
+              <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE; 
+CREATE MEMBER CURRENTCUBE.[Measures].[%Margen]
+ AS (([Measures].[Total Ventas]-[Measures].[Total Compras])/([Measures].[Total Ventas])), 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1  ; </Text>
+            </Command>
+          </Commands>
+        </MdxScript>
+      </MdxScripts>
+      <Kpis>
+        <Kpi>
+          <ID>KPI</ID>
+          <Name>KPIMarge</Name>
+          <Value>[Measures].[%Margen]</Value>
+          <Goal>0.15</Goal>
+          <TrendGraphic>Standard Arrow</TrendGraphic>
+          <StatusGraphic>Gauge - Ascending</StatusGraphic>
+        </Kpi>
+      </Kpis>
     </Cube>
   </Cubes>
   <DataSources>
@@ -1893,7 +1925,7 @@
                       </connector>
                     </ddscontrol>
                   </dds>
-</DiagramLayout>
+                </DiagramLayout>
                 <ShowRelationshipNames>False</ShowRelationshipNames>
                 <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
                 <DiagramViewPortLeft>-9010</DiagramViewPortLeft>
@@ -1912,7 +1944,7 @@
           <xs:element name="SG_x0020_Food" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="2567be36-30f5-4878-a29b-f95206cbc8d0">
             <xs:complexType>
               <xs:choice minOccurs="0" maxOccurs="unbounded">
-                <xs:element name="dbo_Proveedor" msprop:design-time-name="276d68c4-338b-44c8-950f-0c29a3cb7543" msprop:FriendlyName="Proveedor" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Proveedor">
+                <xs:element name="dbo_Proveedor" msprop:DbSchemaName="dbo" msprop:design-time-name="276d68c4-338b-44c8-950f-0c29a3cb7543" msprop:FriendlyName="Proveedor" msprop:TableType="Table" msprop:DbTableName="Proveedor">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="CodProveedor" msprop:FriendlyName="CodProveedor" msprop:DbColumnName="CodProveedor" msprop:design-time-name="7f28fe40-46e9-4a9a-acc1-7edb5f66bf61">
@@ -1932,7 +1964,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Cliente" msprop:design-time-name="5b46c56b-8191-40dd-a2bc-eeb40ff1e74d" msprop:FriendlyName="Cliente" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Cliente">
+                <xs:element name="dbo_Cliente" msprop:DbSchemaName="dbo" msprop:design-time-name="5b46c56b-8191-40dd-a2bc-eeb40ff1e74d" msprop:FriendlyName="Cliente" msprop:TableType="Table" msprop:DbTableName="Cliente">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="CodCliente" msprop:FriendlyName="CodCliente" msprop:DbColumnName="CodCliente" msprop:design-time-name="f10af4ba-b05c-4a3f-94e6-a9f9e7d14df2">
@@ -1959,7 +1991,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Vendedor" msprop:design-time-name="ba5f817f-02ad-47cb-960d-77200213b180" msprop:FriendlyName="Vendedor" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Vendedor">
+                <xs:element name="dbo_Vendedor" msprop:DbSchemaName="dbo" msprop:design-time-name="ba5f817f-02ad-47cb-960d-77200213b180" msprop:FriendlyName="Vendedor" msprop:TableType="Table" msprop:DbTableName="Vendedor">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="CodVendedor" msprop:FriendlyName="CodVendedor" msprop:DbColumnName="CodVendedor" msprop:design-time-name="74719f5d-d75d-4c57-9bc5-118384b7358f">
@@ -1979,7 +2011,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Producto" msprop:design-time-name="13240664-9c08-491c-8020-cb38c56bea60" msprop:FriendlyName="Producto" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Producto">
+                <xs:element name="dbo_Producto" msprop:DbSchemaName="dbo" msprop:design-time-name="13240664-9c08-491c-8020-cb38c56bea60" msprop:FriendlyName="Producto" msprop:TableType="Table" msprop:DbTableName="Producto">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="CodProducto" msprop:FriendlyName="CodProducto" msprop:DbColumnName="CodProducto" msprop:design-time-name="a3ad53fb-2c3c-40a5-bf09-a32cdb595bd8">
@@ -2013,7 +2045,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Sucursal" msprop:design-time-name="d009b78a-6171-4563-8b33-b669bbe5a2d9" msprop:FriendlyName="Sucursal" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Sucursal">
+                <xs:element name="dbo_Sucursal" msprop:DbSchemaName="dbo" msprop:design-time-name="d009b78a-6171-4563-8b33-b669bbe5a2d9" msprop:FriendlyName="Sucursal" msprop:TableType="Table" msprop:DbTableName="Sucursal">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="CodSucursal" msprop:FriendlyName="CodSucursal" msprop:DbColumnName="CodSucursal" msprop:design-time-name="7bb9b360-9a43-48af-8c09-ea2a28560433">
@@ -2047,7 +2079,7 @@
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Hecho_Compra" msprop:design-time-name="9c625a8b-9b86-4c56-a2dd-00315884e6f2" msprop:FriendlyName="Hecho_Compra" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Hecho_Compra">
+                <xs:element name="dbo_Hecho_Compra" msprop:DbSchemaName="dbo" msprop:design-time-name="9c625a8b-9b86-4c56-a2dd-00315884e6f2" msprop:FriendlyName="Hecho_Compra" msprop:TableType="Table" msprop:DbTableName="Hecho_Compra">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="IdCompra" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="IdCompra" msprop:DbColumnName="IdCompra" msprop:design-time-name="97fdeedb-d141-4e0c-9478-40b3b80ecff7" type="xs:int" />
@@ -2075,11 +2107,11 @@
                       </xs:element>
                       <xs:element name="Unidades" msprop:FriendlyName="Unidades" msprop:DbColumnName="Unidades" msprop:design-time-name="7ae77084-c157-4a47-b766-df1bc03b8cba" type="xs:int" minOccurs="0" />
                       <xs:element name="CostoUnitario" msprop:FriendlyName="CostoUnitario" msprop:DbColumnName="CostoUnitario" msprop:design-time-name="a772afb8-dfc6-45dd-a479-c424e01c4b14" type="xs:decimal" minOccurs="0" />
-                      <xs:element name="TotalCompras" msdata:ReadOnly="true" msprop:DbColumnName="TotalCompras" msprop:IsLogical="True" msprop:ComputedColumnExpression="Unidades * CostoUnitario" msprop:design-time-name="b3664ea8-b335-4be1-85df-8cefdb963da4" msprop:Description="" type="xs:decimal" minOccurs="0" />
+                      <xs:element name="TotalCompras" msdata:ReadOnly="true" msprop:DbColumnName="TotalCompras" msprop:IsLogical="True" msprop:design-time-name="b3664ea8-b335-4be1-85df-8cefdb963da4" msprop:Description="" msprop:ComputedColumnExpression="Unidades * CostoUnitario" type="xs:decimal" minOccurs="0" />
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
-                <xs:element name="dbo_Hecho_Venta" msprop:design-time-name="7f6efac3-7276-4845-abbf-28be40035cc8" msprop:FriendlyName="Hecho_Venta" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:DbTableName="Hecho_Venta">
+                <xs:element name="dbo_Hecho_Venta" msprop:DbSchemaName="dbo" msprop:design-time-name="7f6efac3-7276-4845-abbf-28be40035cc8" msprop:FriendlyName="Hecho_Venta" msprop:TableType="Table" msprop:DbTableName="Hecho_Venta">
                   <xs:complexType>
                     <xs:sequence>
                       <xs:element name="IdVenta" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="IdVenta" msprop:DbColumnName="IdVenta" msprop:design-time-name="1ff28b3f-48e3-474d-bd7b-b105dc2f3dc8" type="xs:int" />
@@ -2114,7 +2146,7 @@
                       </xs:element>
                       <xs:element name="Unidades" msprop:FriendlyName="Unidades" msprop:DbColumnName="Unidades" msprop:design-time-name="3363bbd1-b91c-49bc-b75d-616069b48bd1" type="xs:int" minOccurs="0" />
                       <xs:element name="PrecioUnitario" msprop:FriendlyName="PrecioUnitario" msprop:DbColumnName="PrecioUnitario" msprop:design-time-name="c5f8799f-a80e-4598-8830-ab0bcc6cc43d" type="xs:decimal" minOccurs="0" />
-                      <xs:element name="TotalVentas" msdata:ReadOnly="true" msprop:DbColumnName="TotalVentas" msprop:IsLogical="True" msprop:ComputedColumnExpression="Unidades * PrecioUnitario" msprop:design-time-name="49aa2b48-c2d9-49a8-a59d-37e62d32f5b4" msprop:Description="" type="xs:decimal" minOccurs="0" />
+                      <xs:element name="TotalVentas" msdata:ReadOnly="true" msprop:DbColumnName="TotalVentas" msprop:IsLogical="True" msprop:design-time-name="49aa2b48-c2d9-49a8-a59d-37e62d32f5b4" msprop:Description="" msprop:ComputedColumnExpression="Unidades * PrecioUnitario" type="xs:decimal" minOccurs="0" />
                     </xs:sequence>
                   </xs:complexType>
                 </xs:element>
